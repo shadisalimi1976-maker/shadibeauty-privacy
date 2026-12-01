@@ -40,7 +40,7 @@ Fingertips glide slowly through the oil, the black makeup dissolves into it, war
 
 ## Shot 5 (13-17s) Invitation - real photo
 - Real product photo (box + bottle), slow zoom in CapCut.
-- CapCut text: «روغن پاک‌کننده وینوکلین کدلی، ساخت فرانسه» then «برای سفارش، کلمه «وینو» رو دایرکت بفرست»
+- CapCut text: «روغن پاک‌کننده وینوکلین کدلی، ۷۵ میلی‌لیتر، ساخت فرانسه» then «برای سفارش، کلمه «وینو» رو دایرکت بفرست»
 - Watermark @shadibeautyy in CapCut.
 - ASMR: `Cap clicking shut, a soft bottle set down on the counter.`
 
@@ -54,5 +54,7 @@ Text: «دایرکت بده «وینو»، قیمت و ارسال رو برات 
 Add a Link sticker or DM button. Use a countdown/scarcity line ONLY if stock is really limited.
 
 ## Notes
-- Check size before posting: the text says 75 ml, the photo shows 150 ml.
+- Real size is 75 ml. The supplier photo shows the 150 ml bottle, so do not use it.
+  Take your own photo of the real 75 ml bottle and use it for the Soul reference and Shot 5.
+  Never write a size in the prompts.
 - Do not claim it "grows" or "strengthens" lashes; say "gentle on the eyes, lashes feel soft".
