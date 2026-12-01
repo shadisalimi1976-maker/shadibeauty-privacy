@@ -12,13 +12,13 @@ Arc: feel the problem -> calm and pleasure -> invitation to order.
 ## Shot 2 (2-5s) Product hero - AI
 Soul (upload the real product photo as reference):
 ```
-Photorealistic product shot of the attached Caudalie Vinoclean cleansing oil bottle, exact label and shape unchanged, standing on wet pale green stone, fresh green grapes and sweet almonds around it, soft morning window light, water droplets, calm spa mood, sage green and cream palette, shallow depth of field, vertical 9:16, no text
+Photorealistic product shot of the attached Caudalie Vinoclean cleansing oil bottle, exact label, shape and clear pump dispenser unchanged, standing on wet pale green stone, fresh green grapes and sweet almonds around it, soft morning window light, water droplets, calm spa mood, sage green and cream palette, shallow depth of field, vertical 9:16, no text
 ```
 Kling / Veo (motion only):
 ```
-Slow push-in toward the bottle, the pump sprays a fine golden mist that catches the light, a water droplet slides down the bottle, grapes sway slightly
+Slow push-in toward the bottle, the pump head presses down slowly and a glossy drop of clear oil gathers at the nozzle and falls, a water droplet slides down the bottle, grapes sway slightly
 ```
-- ASMR: `Soft pump spray, a gentle water drip on stone.`
+- ASMR: `Soft pump click, a drop of oil landing on wet stone.`
 
 ## Shot 3 (5-8s) Texture melt - AI
 Soul (use the real swatch from the product photo as reference):
@@ -39,7 +39,7 @@ Fingertips glide slowly through the oil, the black makeup dissolves into it, war
 - ASMR: `Slow fingertip massage, warm water splash, a relieved soft sigh.`
 
 ## Shot 5 (13-17s) Invitation - real photo
-- Real product photo (box + bottle), slow zoom in CapCut.
+- Real photo: content/photos/vinoclean-75ml-real.jpg (Shadi's hand holding the 75 ml bottle). Crop to 9:16, soften the background with blur in CapCut, slow zoom in.
 - CapCut text: «روغن پاک‌کننده وینوکلین کدلی، ۷۵ میلی‌لیتر، ساخت فرانسه» then «برای سفارش، کلمه «وینو» رو دایرکت بفرست»
 - Watermark @shadibeautyy in CapCut.
 - ASMR: `Cap clicking shut, a soft bottle set down on the counter.`
@@ -55,6 +55,7 @@ Add a Link sticker or DM button. Use a countdown/scarcity line ONLY if stock is 
 
 ## Notes
 - Real size is 75 ml. The supplier photo shows the 150 ml bottle, so do not use it.
-  Take your own photo of the real 75 ml bottle and use it for the Soul reference and Shot 5.
+  Real photo saved: content/photos/vinoclean-75ml-real.jpg. Use it for the Soul reference (remove background first) and Shot 5.
+  The 75 ml bottle has a PUMP, not a spray, so no mist in any shot.
   Never write a size in the prompts.
 - Do not claim it "grows" or "strengthens" lashes; say "gentle on the eyes, lashes feel soft".
