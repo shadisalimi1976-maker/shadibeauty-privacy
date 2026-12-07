@@ -2,32 +2,43 @@
 # سری روزانه: استادان هنر معاصر ایران
 
 Page: @artdxb1975 (Shadi Art). Art tone only. No skincare, no @shadibeautyy.
-Length: 35 to 45 s · 9:16 · hook in the first 2 seconds · one artist per day.
+Length: 15 s · 9:16 · 8 shots · hook in the first 2 seconds · one artist per day.
 
 ---
 
-## 1. The fixed edit (same look every day) · ادیت ثابت هر روز
+## 1. The fixed edit (matched to Shadi's reference reel) · ادیت ثابت، مطابق ریلز نمونه
 
-| Time | What you see | Edit |
-|---|---|---|
-| 0–2 s | Extreme close-up of one famous work (texture, brushstroke, mirror, bronze) | Slow punch-in, hook text in 2 lines, big |
-| 2–6 s | Pull back to the full work | Lower third: title · year · collection |
-| 6–12 s | Archival portrait of the artist (black and white if possible) | Name in kinetic type, years counting up (1937 → today) |
-| 12–30 s | 3 short beats: life · turning point · signature works | Ken Burns on each work, map pin for the city, date stamps |
-| 30–36 s | "Why it matters" card | Museums that hold the work / a verified auction moment / the movement |
-| 36–42 s | Grid of 4 works | "Save this · Follow @artdxb1975 · Tomorrow: [next artist]" |
+Reference: 15 s, 8 cuts, one every ~1.8 s, music only (no voiceover), no text on screen,
+one soft colour world, and every shot is a painting that "breathes": one small motion per shot.
 
-- Palette: black background, off-white text, one gold accent for names and years.
-- Fonts: one serif for names (Playfair / Cormorant), one clean sans for facts. Persian lines in Vazirmatn.
-- Music: soft setar or santur instrumental from the Instagram library, low under the voiceover.
-- Transitions: only slow fades and one zoom-blur at the "turning point". No glitch effects (art audience).
-- Every image credited on screen, small, bottom left: "© Artist / Estate · courtesy [museum or gallery]".
+| Shot | Time | What you see | Motion (only one) |
+|---|---|---|---|
+| 1 | 0–2 s | Hook: macro detail of the most famous work | Slow push-in, light moves across the surface |
+| 2 | 2–4 s | The full work | Gentle parallax, camera drifts |
+| 3 | 4–6 s | Real archival photo of the artist | Slow push-in, subtle film grain |
+| 4 | 6–8 s | Second signature work | The medium moves: ink flows, mirror glints, bronze catches light |
+| 5 | 8–10 s | Detail of hands, tools or studio (real photo) | Slow tilt |
+| 6 | 10–12 s | Third work | Light sweep or dust in the light |
+| 7 | 12–13.5 s | The artist's signature or a close crop | Push-in |
+| 8 | 13.5–15 s | Hero work, wide | Slow pull-back, hold |
+
+- Text on screen: only shot 3, small and elegant: name + years (e.g. "Parviz Tanavoli · b.1937"). Everything else goes in the caption.
+- Music: one track from start to end, cut on the beat. Soft setar, santur or ambient strings.
+- Colour: grade all shots to one palette per artist (taken from their own work).
+- Transitions: straight cuts on the beat, no effects.
+- Credit line in the caption, plus tiny "© artist / courtesy" on screen if the gallery asks for it.
+
+### How to make each shot · ساخت هر شات
+1. Start frame = a REAL photo of the real artwork or the real portrait (never generated).
+2. Upscale in Higgsfield if the photo is small, then crop to 9:16 with Outpaint only on plain background, never inventing parts of the artwork.
+3. Animate in Kling / Veo with a motion-only prompt (below). Keep the motion small so the artwork is not changed.
+4. Public-domain works (Kamal-ol-Molk and older): stronger "living painting" motion is fine.
+   Living artists and recent estates (Tanavoli, Monir, ...): camera and light motion only, do not make the artwork's content move, unless the gallery or estate says yes.
 
 ### Image rules · قانون عکس‌ها
-- Use only real photos of the real works and real portraits: museum collection pages, the gallery that represents the artist, auction-house lot pages, Wikimedia Commons for public-domain works.
-- Never make AI versions of paintings or AI portraits of artists. It misleads collectors and hurts the page.
-- AI (Higgsfield) only for neutral filler if needed: an empty gallery wall, a frame, paper texture.
-- Living artists and recent estates are under copyright: credit every image; for sensitive cases ask the gallery for press images (they usually say yes, it is free publicity).
+- Real photos only: museum collection pages, the artist's gallery, auction-house lot pages, Wikimedia Commons for public-domain works.
+- Never AI-generate a painting "in the style of" an artist, or an AI portrait of an artist.
+- Credit every work in the caption.
 
 ---
 
@@ -81,75 +92,75 @@ Dates marked here are checked again on the day each reel is made. Day 11 years l
 
 ## 3. Full packages · بسته کامل روزها
 
-### Day 1 · Kamal-ol-Molk
+Motion prompts are in English and describe motion only. Facts for Days 1–3 are to be re-checked before posting.
 
-**Hook text (0–2 s):** He painted a room made of mirrors. Then he walked away from the court.
+### Day 1 · Kamal-ol-Molk (public domain)
 
-**Voiceover (English):**
-1. Mohammad Ghaffari, known as Kamal-ol-Molk, was born in Kashan around 1847, into a family of painters.
-2. At the court of Naser al-Din Shah he became the royal painter, and the title Kamal-ol-Molk means "perfection of the realm".
-3. His most famous work, the Hall of Mirrors, took him about five years and made his name.
-4. In Europe he copied Rembrandt and Titian in the museums, and came back changed.
-5. In 1911 he founded a school of fine arts in Tehran and trained a generation of painters.
-6. He spent his last years far from power, in a village near Nishapur, and died in 1940.
-7. Every Iranian realist painting of the 20th century starts with him.
+| Shot | Real image (start frame) | Motion prompt |
+|---|---|---|
+| 1 | Macro crop of the Hall of Mirrors painting (mirrors, chandelier) | `slow push-in, reflections in the mirrors shimmer softly, candlelight flickers gently, static composition` |
+| 2 | Hall of Mirrors, full painting | `slow cinematic dolly forward, subtle parallax, warm light breathes` |
+| 3 | Archival photo of Kamal-ol-Molk | `very slow push-in, soft film grain, no change to the face` |
+| 4 | "Fortune teller of Baghdad" | `smoke from the pipe drifts slowly upward, fabric moves faintly, camera still` |
+| 5 | His self-portrait, crop on the hand or brush | `slow tilt down, gentle light shift` |
+| 6 | A landscape or interior by him | `dust motes float in a beam of light, slow drift right` |
+| 7 | His signature on a canvas | `slow push-in, light glides across the paint` |
+| 8 | Hall of Mirrors, wide | `slow pull-back, hold on the final frame` |
 
-**Why it matters card:** "The father of modern Iranian painting · Founder of Tehran's first fine arts school (1911) · Works in Golestan Palace and Kamal-ol-Molk Museum"
-
-**Images to collect:** Hall of Mirrors (Talar-e Aineh), self-portrait, "Fortune teller of Baghdad", portrait photo. All public domain on Wikimedia Commons; credit "Golestan Palace" where held.
+On-screen (shot 3): Kamal-ol-Molk · c.1847–1940
+Music: slow santur, cut on the beat.
 
 **Caption:**
-He painted a room made of mirrors and then walked away from the palace.
-Kamal-ol-Molk, born around 1847 in Kashan, was court painter to Naser al-Din Shah. His Hall of Mirrors made him famous. Europe changed him. In 1911 he opened a fine arts school in Tehran and taught the painters who came next.
-Day 1 of 30: Masters of Modern Iranian Art.
-Save this for your collection notes. Tomorrow: Parviz Tanavoli.
+He painted a room of mirrors, then left the palace behind.
+Mohammad Ghaffari, Kamal-ol-Molk, born around 1847 in Kashan, was court painter to Naser al-Din Shah. Europe changed his eye. In 1911 he opened a fine arts school in Tehran and trained the painters who came next.
+Day 1 of 30 · Masters of Modern Iranian Art. Tomorrow: Parviz Tanavoli.
+Works: Golestan Palace collection (public domain).
 #iranianart #persianart #arthistory
 
 ---
 
-### Day 2 · Parviz Tanavoli
+### Day 2 · Parviz Tanavoli (living artist: camera and light motion only)
 
-**Hook text (0–2 s):** He turned the word "nothing" into a sculpture.
+| Shot | Real image | Motion prompt |
+|---|---|---|
+| 1 | Macro of a bronze Heech curve | `slow push-in, a soft light sweep glides along the bronze surface` |
+| 2 | A full Heech sculpture | `slow orbit of the camera, sculpture stays still` |
+| 3 | Portrait photo of Tanavoli | `very slow push-in, soft grain, no change to the face` |
+| 4 | "The Wall (Oh Persepolis)" | `slow vertical pan, light moves across the relief` |
+| 5 | Studio or hands photo (real) | `slow tilt` |
+| 6 | A "Poet" sculpture or lock work | `dust in the light, slow drift` |
+| 7 | Close crop of the Heech letterform | `slow push-in` |
+| 8 | Heech sculpture, wide | `slow pull-back, hold` |
 
-**Voiceover (English):**
-1. Parviz Tanavoli, born in Tehran in 1937, studied sculpture in Milan.
-2. Back in Iran he became a key figure of Saqqakhaneh, the movement that mixed folk and religious objects with modern art.
-3. His best-known form is "Heech", the Persian word for nothing, written as a shape you can walk around.
-4. Bronze, locks, grilles, poets and lovers keep coming back in his work.
-5. In 2008 at Christie's Dubai, his work "The Wall (Oh Persepolis)" set a record for a living Middle Eastern artist at the time.
-6. His Heech sculptures are in major museum collections today.
-
-**Why it matters card:** "Key name of Saqqakhaneh · Heech series since the 1960s · 2008 Christie's Dubai record"
-
-**Images to collect:** a Heech bronze, "The Wall (Oh Persepolis)", a portrait of Tanavoli. Living artist: credit "© Parviz Tanavoli" and the source page.
+On-screen (shot 3): Parviz Tanavoli · b.1937
 
 **Caption:**
-He turned "nothing" into one of the most recognised shapes in Middle Eastern art.
-Parviz Tanavoli, born 1937, made Heech, the Persian word for nothing, into bronze. In 2008 his "The Wall (Oh Persepolis)" set a record at Christie's Dubai.
+He turned "nothing" into one of the best-known shapes in Middle Eastern art.
+Parviz Tanavoli, born 1937 in Tehran, a central name of the Saqqakhaneh movement. Heech means nothing in Persian. In 2008 his "The Wall (Oh Persepolis)" set a record at Christie's Dubai.
 Day 2 of 30. Tomorrow: Monir Farmanfarmaian.
+© Parviz Tanavoli · images courtesy [source].
 #iranianart #tanavoli #middleeasternart
 
 ---
 
-### Day 3 · Monir Shahroudy Farmanfarmaian
+### Day 3 · Monir Shahroudy Farmanfarmaian (estate: camera and light motion only)
 
-**Hook text (0–2 s):** Warhol's friend. Then exile. Then her own museum in Tehran.
+| Shot | Real image | Motion prompt |
+|---|---|---|
+| 1 | Macro of a mirror mosaic | `slow push-in, light glints across the mirror facets` |
+| 2 | A full mirror sculpture | `slow orbit, reflections shift with the camera` |
+| 3 | Portrait photo of Monir | `very slow push-in, soft grain, no change to the face` |
+| 4 | A geometric drawing on paper | `light passes slowly over the paper` |
+| 5 | Photo of her hands with mirror pieces (real) | `slow tilt` |
+| 6 | Mirror ball or polygon work | `slow rotation of the camera, sparkles move` |
+| 7 | Close crop of glass and pattern | `slow push-in` |
+| 8 | Installation view, wide | `slow pull-back, hold` |
 
-**Voiceover (English):**
-1. Monir was born in Qazvin in 1922 and moved to New York in the 1940s.
-2. She studied in New York, worked in fashion illustration, and knew the city's artists, Warhol among them.
-3. Back in Iran, a visit to the Shah Cheragh shrine in Shiraz changed everything: mirror mosaic.
-4. She turned that old craft into modern geometric sculpture.
-5. After 1979 she lived in exile for more than twenty years and worked mostly on paper.
-6. In 2015 the Guggenheim gave her a retrospective. In 2017 Tehran opened a museum in her name.
-7. She died in 2019, at 96.
-
-**Why it matters card:** "Guggenheim retrospective 2015 · Monir Museum, Tehran 2017 · Mirror mosaic as modern abstraction"
-
-**Images to collect:** a mirror mosaic sculpture, a geometric drawing, portrait with her mirrors. Credit "© Estate of Monir Shahroudy Farmanfarmaian" and the museum or gallery.
+On-screen (shot 3): Monir Shahroudy Farmanfarmaian · 1922–2019
 
 **Caption:**
 Mirror work from a shrine in Shiraz, turned into modern geometry.
-Monir Shahroudy Farmanfarmaian (1922–2019): New York in the 40s, exile after 1979, a Guggenheim retrospective in 2015 and a museum in Tehran in 2017.
+Monir Shahroudy Farmanfarmaian (1922–2019): New York in the 1940s, exile after 1979, a Guggenheim retrospective in 2015 and a museum in Tehran in 2017.
 Day 3 of 30. Tomorrow: Marcos Grigorian.
+© Estate of Monir Shahroudy Farmanfarmaian · images courtesy [source].
 #iranianart #monir #mirrorwork
