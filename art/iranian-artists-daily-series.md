@@ -231,14 +231,14 @@ Day 5 of 30 · Masters of Modern Iranian Art. Tomorrow: Sohrab Sepehri.
 
 ---
 
-### Day 1 · Voiceover (Shadi's own voice, timed to the finished 7-shot reel)
+### Day 1 · Voiceover (Shadi's own voice, timed to the finished 8-shot reel)
 
 | Time | Shot | Persian | English |
 |---|---|---|---|
-| 0–2.5 s | Hall of Mirrors | اتاقی از آینه را نقاشی کرد... | He painted a room made of mirrors... |
-| 2.5–4.5 s | Golestan pool hall | و بعد، از قصر رفت. | then he walked away from the palace. |
-| 4.5–7 s | Portrait | کمال‌الملک. نقاش دربار ناصرالدین‌شاه. | Kamal-ol-Molk. Court painter to Naser al-Din Shah. |
-| 7–9 s | Beggar Girls | در اروپا از رامبراند نسخه برداشت. | In Europe, he copied Rembrandt. |
-| 9–11 s | Damavand village | برگشت و مردم و روستاها را کشید. | Back home, he painted people and villages. |
-| 11–13 s | Profile self-portrait | مدرسه‌ای ساخت و یک نسل نقاش تربیت کرد. | He opened a school and trained a generation. |
-| 13–15 s | Hall of Mirrors, wide | نقاشی مدرن ایران از همین‌جا شروع شد. | Modern Iranian painting starts here. |
+| 0–2 s | Hall of Mirrors | اتاقی از آینه را نقاشی کرد... | He painted a room made of mirrors... |
+| 2–4 s | Golestan pool hall | و بعد، از قصر رفت. | then he walked away from the palace. |
+| 4–6 s | Portrait | کمال‌الملک، نقاش دربار ناصرالدین‌شاه. | Kamal-ol-Molk, court painter to Naser al-Din Shah. |
+| 6–8 s | Baghdadi goldsmith | در اروپا رامبراند را آموخت... | He studied Rembrandt in Europe... |
+| 8–10 s | Beggar Girls | و آدم‌های معمولی را کشید. | and painted ordinary people. |
+| 10–12 s | Damavand village | مدرسه‌ای ساخت و یک نسل نقاش تربیت کرد. | He opened a school and trained a generation. |
+| 12–15 s | Self-portrait, Hall of Mirrors wide | نقاشی مدرن ایران از همین‌جا شروع شد. | Modern Iranian painting starts here. |

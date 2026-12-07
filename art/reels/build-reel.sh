@@ -3,11 +3,12 @@
 set -e
 D=$1; NAME=$2; YEARS=$3
 DUR=(2 2 2 2 2 2 1.5 1.5)
+CX=(0.5 0.5 0.5 0.72 0.5 0.5 0.5 0.5)
 FONT=/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf
 FONTI=/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf
 for i in 1 2 3 4 5 6 7 8; do
   d=${DUR[$((i-1))]}
-  VF="scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,eq=saturation=0.92:contrast=1.03"
+  VF="scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*${CX[$((i-1))]}:0,setsar=1,fps=30,eq=saturation=0.92:contrast=1.03"
   if [ $i = 3 ]; then
     VF="$VF,drawbox=x=0:y=ih*0.77:w=iw:h=ih*0.23:color=black@0.5:t=fill,drawtext=fontfile=$FONT:text='$NAME':fontcolor=0xF3EEE4:fontsize=76:x=(w-tw)/2:y=h*0.83:alpha='min(1,t/0.4)':shadowcolor=black@0.6:shadowx=2:shadowy=2,drawtext=fontfile=$FONTI:text='$YEARS':fontcolor=0xC9A96E:fontsize=46:x=(w-tw)/2:y=h*0.83+95:alpha='min(1,t/0.4)':shadowcolor=black@0.6:shadowx=2:shadowy=2"
   fi
