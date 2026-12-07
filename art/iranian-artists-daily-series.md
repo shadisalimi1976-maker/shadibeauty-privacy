@@ -49,7 +49,7 @@ Weekly arcs so the page builds a series, not one-off posts.
 **Week 1 · The founders** (پیشگامان)
 | Day | Artist | Hook (first 2 s) |
 |---|---|---|
-| 1 | Kamal-ol-Molk (c.1847–1940) | "He painted a room made of mirrors and gave up the court." |
+| 1 | Kamal-ol-Molk (d.1940) | "He painted a room of mirrors, then left the palace behind." |
 | 2 | Parviz Tanavoli (b.1937) | "He turned the word 'nothing' into a sculpture worth millions." |
 | 3 | Monir Shahroudy Farmanfarmaian (1922–2019) | "Warhol's friend. Then exile. Then a museum in Tehran." |
 | 4 | Marcos Grigorian (1925–2007) | "He made art from dried earth and bread." |
@@ -92,7 +92,7 @@ Dates marked here are checked again on the day each reel is made. Day 11 years l
 
 ## 3. Full packages · بسته کامل روزها
 
-Motion prompts are in English and describe motion only. Facts for Days 1–3 are to be re-checked before posting.
+Motion prompts are in English and describe motion only. Facts for Days 1–3 checked on 7 Dec 2026 (Wikipedia, Encyclopaedia Iranica, Christie's, Guggenheim, monirff.com, Artforum).
 
 ### Day 1 · Kamal-ol-Molk (public domain)
 
@@ -101,20 +101,21 @@ Motion prompts are in English and describe motion only. Facts for Days 1–3 are
 | 1 | Macro crop of the Hall of Mirrors painting (mirrors, chandelier) | `slow push-in, reflections in the mirrors shimmer softly, candlelight flickers gently, static composition` |
 | 2 | Hall of Mirrors, full painting | `slow cinematic dolly forward, subtle parallax, warm light breathes` |
 | 3 | Archival photo of Kamal-ol-Molk | `very slow push-in, soft film grain, no change to the face` |
-| 4 | "Fortune teller of Baghdad" | `smoke from the pipe drifts slowly upward, fabric moves faintly, camera still` |
+| 4 | "Baghdad Jewish Fortune Tellers" (painted during his years in Iraq) | `fabric moves faintly, warm light flickers softly, camera still` |
 | 5 | His self-portrait, crop on the hand or brush | `slow tilt down, gentle light shift` |
 | 6 | A landscape or interior by him | `dust motes float in a beam of light, slow drift right` |
 | 7 | His signature on a canvas | `slow push-in, light glides across the paint` |
 | 8 | Hall of Mirrors, wide | `slow pull-back, hold on the final frame` |
 
-On-screen (shot 3): Kamal-ol-Molk · c.1847–1940
+On-screen (shot 3): Kamal-ol-Molk · died 1940
+(Birth year left out on purpose: sources give anything from 1845 to 1859.)
 Music: slow santur, cut on the beat.
 
 **Caption:**
 He painted a room of mirrors, then left the palace behind.
-Mohammad Ghaffari, Kamal-ol-Molk, born around 1847 in Kashan, was court painter to Naser al-Din Shah. Europe changed his eye. In 1911 he opened a fine arts school in Tehran and trained the painters who came next.
+Mohammad Ghaffari, Kamal-ol-Molk, came from a family of painters in Kashan and became court painter to Naser al-Din Shah. He spent about five years on the Hall of Mirrors. In Europe he copied Rembrandt and studied Titian and Raphael. After the Constitutional Revolution he founded a fine arts school in Tehran and trained the painters who came next. He died in Nishapur in 1940 and is buried near the tomb of the poet Attar.
 Day 1 of 30 · Masters of Modern Iranian Art. Tomorrow: Parviz Tanavoli.
-Works: Golestan Palace collection (public domain).
+Works: public domain, images via Wikimedia Commons.
 #iranianart #persianart #arthistory
 
 ---
@@ -136,7 +137,7 @@ On-screen (shot 3): Parviz Tanavoli · b.1937
 
 **Caption:**
 He turned "nothing" into one of the best-known shapes in Middle Eastern art.
-Parviz Tanavoli, born 1937 in Tehran, a central name of the Saqqakhaneh movement. Heech means nothing in Persian. In 2008 his "The Wall (Oh Persepolis)" set a record at Christie's Dubai.
+Parviz Tanavoli, born 1937 in Tehran, a central name of the Saqqakhaneh movement. Heech means nothing in Persian. In 2008 his "The Wall (Oh Persepolis)" sold for $2.84 million at Christie's Dubai, an auction record at the time for an artist of Middle Eastern origin. His Heech works are in the British Museum and the Met.
 Day 2 of 30. Tomorrow: Monir Farmanfarmaian.
 © Parviz Tanavoli · images courtesy [source].
 #iranianart #tanavoli #middleeasternart
