@@ -53,7 +53,7 @@ Weekly arcs so the page builds a series, not one-off posts.
 | 2 | Parviz Tanavoli (b.1937) | "He turned the word 'nothing' into a sculpture worth millions." |
 | 3 | Monir Shahroudy Farmanfarmaian (1922–2019) | "Warhol's friend. Then exile. Then a museum in Tehran." |
 | 4 | Marcos Grigorian (1925–2007) | "He stopped painting the village wall. He put it on the canvas." |
-| 5 | Behjat Sadr (1924–2009) | "She painted with a knife, not a brush." |
+| 5 | Behjat Sadr (1924–2009) | "She poured the paint, then carved it with a knife." |
 | 6 | Sohrab Sepehri (1928–1980) | "The poet you know painted trees you don't." |
 | 7 | Recap carousel / reel: 6 founders in 30 s | "Six names every collector of Iranian art should know." |
 
@@ -195,3 +195,36 @@ Today his work is in MoMA, the Met and the Tehran Museum of Contemporary Art. In
 Day 4 of 30 · Masters of Modern Iranian Art. Tomorrow: Behjat Sadr.
 © Estate of Marcos Grigorian · images courtesy The Metropolitan Museum of Art and MoMA.
 #iranianart #grigorian #earthworks
+
+---
+
+### Day 5 · Behjat Sadr (estate: camera and light motion only)
+
+Facts checked 7 Dec 2026: Wikipedia (sourced to Encyclopaedia Iranica and ArtAsiaPacific), Centre Pompidou collection page, Whitechapel Gallery 2023 guide.
+Note: most sources give 1924 as her birth year, ArtAsiaPacific gives 1925. We use 1924.
+Rights: her estate is managed by the Fonds de Dotation Behjat Sadr (set up 2020). Ask them or her gallery, Balice Hertling (Paris), for press images.
+
+| Shot | Real image | Motion prompt |
+|---|---|---|
+| 1 | Macro of the black knife-carved paint ridges in *Untitled*, 1974 (Centre Pompidou: centrepompidou.fr/en/ressources/oeuvre/cGbB7eX) | `extreme slow push-in over the glossy black paint ridges, a thin line of light slides along the knife marks, nothing else moves` |
+| 2 | The same work, full frame | `slow dolly back, soft parallax, cool gallery light` |
+| 3 | Portrait photo of Behjat Sadr (Wikimedia Commons: File:Behjat_Sadr_(cropped).jpg, check its licence line and credit it) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | A painting from her Rome years, late 1950s (estate or gallery image) | `slow vertical pan, light moves across the curving strokes` |
+| 5 | Photo of her painted Venetian-blind work, late 1960s (estate or gallery image) | `slow lateral slide so the slats shift in perspective, light flickers between them` |
+| 6 | A work on metal or aluminium (estate or gallery image) | `slow light sweep across the metallic surface` |
+| 7 | Close crop of the edge where black paint meets the bare support | `slow push-in` |
+| 8 | Installation view from a museum show, wide (e.g. Whitechapel 2023) | `slow pull-back, hold` |
+
+On-screen (shot 3): Behjat Sadr · 1924–2009
+Music: slow low strings with a soft sea-wave texture at the end (she wished to die at sea).
+Grade: deep black, cool grey, a little ochre, taken from her own canvases.
+
+**Caption:**
+She poured the paint onto the floor and then carved it away with a knife.
+Behjat Sadr (1924–2009), born in Arak, studied fine arts in Tehran and then in Rome and Naples. Italy turned her to abstraction, and in 1956 she showed at the Venice Biennale.
+She came back to teach at the University of Tehran for almost twenty years and won the Royal Grand Prize at the Tehran Biennial in 1962. In the late 1960s she was making optical works from painted Venetian blinds.
+From 1980 she lived in Paris. She died in 2009 while swimming off Corsica. She had written that she wanted to die at sea.
+Today her work is in the Centre Pompidou, and in 2023 it hung in Whitechapel Gallery's survey of women in global abstraction.
+Day 5 of 30 · Masters of Modern Iranian Art. Tomorrow: Sohrab Sepehri.
+© Fonds de Dotation Behjat Sadr · images courtesy [source].
+#iranianart #behjatsadr #abstractart
