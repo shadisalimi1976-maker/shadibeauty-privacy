@@ -52,7 +52,7 @@ Weekly arcs so the page builds a series, not one-off posts.
 | 1 | Kamal-ol-Molk (d.1940) | "He painted a room of mirrors, then left the palace behind." |
 | 2 | Parviz Tanavoli (b.1937) | "He turned the word 'nothing' into a sculpture worth millions." |
 | 3 | Monir Shahroudy Farmanfarmaian (1922–2019) | "Warhol's friend. Then exile. Then a museum in Tehran." |
-| 4 | Marcos Grigorian (1925–2007) | "He made art from dried earth and bread." |
+| 4 | Marcos Grigorian (1925–2007) | "He stopped painting the village wall. He put it on the canvas." |
 | 5 | Behjat Sadr (1924–2009) | "She painted with a knife, not a brush." |
 | 6 | Sohrab Sepehri (1928–1980) | "The poet you know painted trees you don't." |
 | 7 | Recap carousel / reel: 6 founders in 30 s | "Six names every collector of Iranian art should know." |
@@ -165,3 +165,33 @@ Monir Shahroudy Farmanfarmaian (1922–2019): New York in the 1940s, exile after
 Day 3 of 30. Tomorrow: Marcos Grigorian.
 © Estate of Monir Shahroudy Farmanfarmaian · images courtesy [source].
 #iranianart #monir #mirrorwork
+
+---
+
+### Day 4 · Marcos Grigorian (estate: camera and light motion only)
+
+Facts checked 7 Dec 2026: Wikipedia (sourced to Encyclopaedia Iranica), The Met and MoMA collection pages.
+
+| Shot | Real image | Motion prompt |
+|---|---|---|
+| 1 | Macro of the straw and cracked clay surface of an Earthworks piece (Met, *Untitled*, 1970s: metmuseum.org/art/collection/search/457798) | `extreme slow push-in over the cracked clay and straw, low raking light moves across the texture, nothing else moves` |
+| 2 | The same work, full frame | `slow dolly back, soft parallax, warm desert light` |
+| 3 | Portrait photo of Grigorian (from the Iranica entry or a press photo, credited) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Midsummer Night #10*, 1991 (Met: metmuseum.org/art/collection/search/457799) | `slow vertical pan, shadows in the clay deepen as the light shifts` |
+| 5 | A real photo of a kahgel (mud and straw) village wall in Iran | `slow tilt along the wall, dust in the sunlight` |
+| 6 | *Untitled*, 1963 (MoMA: moma.org/collection/works/78617) | `slow drift right, light sweep across the surface` |
+| 7 | Close crop of the straw fibres | `slow push-in` |
+| 8 | An Earthworks piece, wide | `slow pull-back, hold` |
+
+On-screen (shot 3): Marcos Grigorian · 1925–2007
+Music: low ambient strings with a soft daf pulse, cut on the beat.
+Grade: warm ochre and clay brown, taken from the works themselves.
+
+**Caption:**
+He stopped painting the village wall and put the wall itself on the canvas.
+Marcos Grigorian (1925–2007), born to an Armenian family and raised in Tehran, studied at the Accademia di Belle Arti in Rome. Back in Tehran he opened Galerie Esthétique, and in 1958 he organised the first Tehran Biennial.
+His Earthworks used kahgel, the clay and straw of Iranian village houses, fixed straight onto canvas. He was one of the first artists in Iran to work with the land itself.
+Today his work is in MoMA, the Met and the Tehran Museum of Contemporary Art. In 1993 he founded the Museum of the Middle East in Yerevan, mostly from his own collection.
+Day 4 of 30 · Masters of Modern Iranian Art. Tomorrow: Behjat Sadr.
+© Estate of Marcos Grigorian · images courtesy The Metropolitan Museum of Art and MoMA.
+#iranianart #grigorian #earthworks
