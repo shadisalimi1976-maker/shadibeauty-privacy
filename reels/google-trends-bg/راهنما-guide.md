@@ -66,3 +66,31 @@
 - The ASMR sound is now inside the videos: ticks while numbers count, a soft "tok" when a number stops, a "pop" for cream pictures and boxes, a "ding" for the gold frames.
 - فایل جدای صدا هم هست (`sound1-products-asmr.wav`، `sound2-ingredients-asmr.wav`) اگر خواستی در CapCut صدایش را کم و زیاد کنی.
 - Separate sound files are also included in case you want to adjust the volume in CapCut.
+
+## وویس‌اور کلیپ ۱ (۱۷ ثانیه)
+## Voiceover clip 1 (17 seconds)
+- ۰–۲: «می‌دونی امسال مردم بیشتر از همه چی سرچ کردن؟»
+- 0–2: "Do you know what people searched for most this year?"
+- ۲–۶.۵: «ضدآفتاب اوله، با ۲۴ درصد رشد. ولی پاک‌کننده ۹ درصد کم شده.»
+- 2–6.5: "Sunscreen is first, up 24 percent. But cleanser dropped 9 percent."
+- ۶.۵–۱۰: «جالبش اینجاست: مرطوب‌کننده و رتینول حسابی رشد کردن.»
+- 6.5–10: "Here's the interesting part: moisturizer and retinol really grew."
+- ۱۰–۱۴: «یعنی مردم فهمیدن: شب رتینول برای جوانسازی، روز مرطوب‌کننده برای رطوبت پوست، و ضدآفتاب.»
+- 10–14: "So people learned: retinol at night for anti-aging, moisturizer by day for hydration, plus sunscreen."
+- ۱۴–۱۷: «نمی‌دونی کدوم به پوستت می‌خوره؟ دایرکت بده.»
+- 14–17: "Not sure which one suits your skin? Send me a DM."
+
+## وویس‌اور کلیپ ۲ (۱۸ ثانیه)
+## Voiceover clip 2 (18 seconds)
+- ۰–۲: «می‌دونی امسال کدوم ماده‌های پوستی بیشتر سرچ شدن؟»
+- 0–2: "Do you know which skincare ingredients were searched most this year?"
+- ۲–۸: «ویتامین C هنوز اوله. بعدش رتینول، با ۱۴ درصد رشد.»
+- 2–8: "Vitamin C is still first. Then retinol, up 14 percent."
+- ۸–۹.۵: «ولی ستاره امسال آزلائیک اسیده: ۲۶ درصد رشد!»
+- 8–9.5: "But this year's star is azelaic acid: up 26 percent!"
+- ۹.۵–۱۳: «یک ماده، سه کار: کمک به کنترل چربی، کم‌رنگ کردن لک، منافذ کوچک‌تر.»
+- 9.5–13: "One ingredient, three jobs: helps control oil, fades spots, smaller-looking pores."
+- ۱۳–۱۶: «چرا؟ چون مردم به هم می‌گن چی روی پوستشون جواب داده، بقیه هم می‌رن دنبالش.»
+- 13–16: "Why? People tell each other what worked on their skin, and others go looking for it."
+- ۱۶–۱۸: «می‌خوای بدونی برای پوست تو خوبه؟ دایرکت بده.»
+- 16–18: "Want to know if it's right for your skin? Send me a DM."
