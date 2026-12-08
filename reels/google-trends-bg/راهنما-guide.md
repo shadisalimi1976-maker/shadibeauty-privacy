@@ -1,0 +1,57 @@
+# بک‌گراند جستجوی گوگل / Google search backgrounds
+
+## فایل‌ها
+## Files
+- `bg1-products-9x16.mp4` : محصولات پوستی، ۱۵ ثانیه
+- `bg1-products-9x16.mp4` : skincare products, 15 seconds
+- `bg2-ingredients-9x16.mp4` : مواد مؤثره، ۱۶ ثانیه، آخرش آزلائیک اسید برجسته می‌شود
+- `bg2-ingredients-9x16.mp4` : active ingredients, 16 seconds, ends with azelaic acid highlighted
+
+## فیلمبرداری خودت
+## Filming yourself
+- جلوی یک دیوار ساده و یک‌رنگ بایست (پرده سبز بهتر است). نور روبه‌رو، نزدیک پنجره.
+- Stand in front of a plain single-color wall (a green screen is best). Light from the front, near a window.
+- گوشی عمودی، از کمر به بالا، کمی بالاتر از چشم.
+- Phone vertical, waist up, slightly above eye level.
+- با دست به سمت چپ و راست اشاره کن، چون عددها کنار تو ظاهر می‌شوند.
+- Point left and right with your hand, because the numbers appear beside you.
+
+## متنی که می‌گویی (ویدیو ۱)
+## What you say (video 1)
+- ۰ تا ۲ ثانیه: «می‌دونی امسال مردم بیشتر از همه دنبال کدوم کرم بودن؟»
+- 0 to 2 s: "Do you know which cream people searched for most this year?"
+- «ضدآفتاب، با ۲۴ درصد رشد. بعدش مرطوب‌کننده.»
+- "Sunscreen, up 24 percent. Then moisturizer."
+- «جالبه، پاک‌کننده ۹ درصد کمتر جستجو شده.»
+- "Interesting: cleanser searches dropped 9 percent."
+- آخر: «اگه نمی‌دونی کدومش به پوستت می‌خوره، دایرکت بده.»
+- End: "If you're not sure which one suits your skin, send me a DM."
+
+## متنی که می‌گویی (ویدیو ۲)
+## What you say (video 2)
+- ۰ تا ۲ ثانیه: «یه ماده هست که از همه سریع‌تر داره بالا میاد.»
+- 0 to 2 s: "There's one ingredient rising faster than all the others."
+- «ویتامین C هنوز اوله، ولی رشد آزلائیک اسید ۲۶ درصد بوده.»
+- "Vitamin C is still first, but azelaic acid grew 26 percent."
+- «یک ماده، سه کار: کمک به کنترل چربی، کم‌رنگ کردن لک، منافذ کوچک‌تر به چشم. برای قرمزی و جوش هم خیلی‌ها دنبالشن.»
+- "One ingredient, three jobs: helps control oil, fades spots, makes pores look smaller. Lots of people look for it for redness and breakouts too."
+- آخر: «اگه می‌خوای بدونی برای پوست تو خوبه یا نه، دایرکت بده.»
+- End: "If you want to know whether it's right for your skin, send me a DM."
+
+## تدوین در CapCut
+## Editing in CapCut
+1. ویدیو بک‌گراند را لایه اصلی بگذار.
+1. Put the background video as the main layer.
+2. ویدیوی خودت را Overlay کن، بعد Remove Background یا Chroma Key.
+2. Add your video as an overlay, then Remove Background or Chroma Key.
+3. خودت را پایین وسط بگذار و کوچک کن تا عددهای چپ و راست دیده شوند.
+3. Place yourself bottom-center and scale down so the numbers on both sides stay visible.
+4. واترمارک @shadibeautyy را اضافه کن.
+4. Add the @shadibeautyy watermark.
+
+## صدای ASMR
+## ASMR sound
+- Shot 1 (title appears): `soft whoosh, gentle chime as the title lands`
+- Shot 2 (rows slide in): `light paper swipe for each card, soft tick-tick of numbers counting up`
+- Shot 3 (highlight): `warm sparkle shimmer, soft bell ding`
+- Shot 4 (call-out box, video 2): `three soft pops, one for each benefit`

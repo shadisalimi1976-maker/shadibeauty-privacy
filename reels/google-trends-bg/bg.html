@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: V; src: url(vazir.woff2) format("woff2"); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; }
+body { font-family: V, sans-serif; color: #3a2530; position: relative;
+  background: radial-gradient(120% 70% at 50% 0%, #fff4ef 0%, #f7dcd6 45%, #e9b9b4 100%); }
+.blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .55; }
+#title { position: absolute; top: 90px; left: 60px; right: 60px; text-align: center; }
+#title .k { display: inline-block; font-size: 30px; font-weight: 600; color: #fff; background: #b4536a;
+  padding: 8px 26px; border-radius: 40px; letter-spacing: 0; }
+#title h1 { font-size: 66px; font-weight: 900; line-height: 1.25; margin-top: 18px; color: #5a2338; }
+#title h1 span { color: #c0476a; }
+#rows { position: absolute; left: 50px; right: 50px; }
+.row { position: absolute; left: 0; right: 0; border-radius: 34px; overflow: hidden;
+  background: rgba(255,255,255,.62); border: 2px solid rgba(255,255,255,.9);
+  box-shadow: 0 18px 40px rgba(120,40,60,.15); }
+.bar { position: absolute; top: 0; bottom: 0; right: 0; background: linear-gradient(270deg, rgba(232,140,160,.35), rgba(232,140,160,.05)); }
+.side-r { position: absolute; right: 26px; top: 0; bottom: 0; display: flex; align-items: center; gap: 20px; }
+.side-l { position: absolute; left: 30px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; direction: ltr; }
+.icon { width: 120px; height: 150px; flex: none; }
+.name { font-size: 40px; font-weight: 800; color: #4a1d2e; line-height: 1.15; }
+.en { font-size: 24px; font-weight: 500; color: #a0606f; direction: ltr; text-align: right; }
+.ben { font-size: 23px; font-weight: 500; color: #6d4552; margin-top: 6px; max-width: 330px; line-height: 1.35; }
+.pct { font-size: 74px; font-weight: 900; color: #5a2338; line-height: 1; direction: rtl; }
+.pct small { font-size: 22px; font-weight: 600; color: #a0606f; display: block; margin-top: 4px; }
+.chip { margin-top: 12px; font-size: 28px; font-weight: 800; padding: 6px 18px; border-radius: 30px; direction: rtl; }
+.up { background: #2f9e6a; color: #fff; }
+.down { background: #d64b4b; color: #fff; }
+.flat { background: #8b8b9a; color: #fff; }
+.crown { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); font-size: 24px; font-weight: 800;
+  background: #ffcf5a; color: #5a2338; padding: 4px 18px; border-radius: 20px; white-space: nowrap; }
+#call { position: absolute; left: 60px; right: 60px; top: 110px; border-radius: 36px; padding: 26px 34px;
+  background: linear-gradient(135deg, #b4536a, #e07b8f); color: #fff; box-shadow: 0 20px 50px rgba(120,40,60,.35); }
+#call h2 { font-size: 40px; font-weight: 900; }
+#call .items { display: flex; gap: 14px; margin-top: 14px; }
+#call .it { flex: 1; background: rgba(255,255,255,.22); border-radius: 22px; padding: 14px 10px; text-align: center; font-size: 27px; font-weight: 700; line-height: 1.3; }
+#src { position: absolute; bottom: 26px; left: 0; right: 0; text-align: center; font-size: 22px; color: #7a4a58; opacity: .8; }
+</style>
+</head>
+<body>
+<div class="blob" style="width:520px;height:520px;background:#ffd6c9;left:-160px;top:300px" id="b1"></div>
+<div class="blob" style="width:600px;height:600px;background:#f3a9bb;right:-220px;top:1100px" id="b2"></div>
+<div id="title"></div>
+<div id="rows"></div>
+<div id="call" style="opacity:0"></div>
+<div id="src"></div>
+<script>
+const fa = n => Math.round(n).toLocaleString('fa-IR');
+const ease = x => x<=0?0:x>=1?1:1-Math.pow(1-x,3);
+const back = x => { if(x<=0) return 0; if(x>=1) return 1; const c=1.70158; return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2); };
+
+// simple drawn product / ingredient icons (generic, not real brands)
+const ICON = {
+  tube: c => `<svg class="icon" viewBox="0 0 120 150"><rect x="44" y="6" width="32" height="20" rx="4" fill="#4a1d2e"/><path d="M30 26h60l-6 112H36z" fill="${c}"/><path d="M30 26h60l-1 12H31z" fill="#fff" opacity=".5"/><circle cx="60" cy="80" r="16" fill="#fff" opacity=".85"/><text x="60" y="86" font-size="14" text-anchor="middle" fill="${c}" font-family="sans-serif" font-weight="700">SPF</text></svg>`,
+  jar: c => `<svg class="icon" viewBox="0 0 120 150"><rect x="18" y="52" width="84" height="22" rx="8" fill="#4a1d2e"/><rect x="14" y="72" width="92" height="62" rx="14" fill="${c}"/><rect x="26" y="88" width="68" height="14" rx="7" fill="#fff" opacity=".7"/><path d="M42 50c4-14 32-14 36 0" fill="#fff"/></svg>`,
+  pump: c => `<svg class="icon" viewBox="0 0 120 150"><rect x="54" y="4" width="34" height="10" rx="4" fill="#4a1d2e"/><rect x="54" y="10" width="10" height="26" fill="#4a1d2e"/><rect x="44" y="34" width="32" height="14" rx="3" fill="#4a1d2e"/><rect x="32" y="46" width="56" height="94" rx="14" fill="${c}"/><rect x="40" y="70" width="40" height="40" rx="8" fill="#fff" opacity=".7"/></svg>`,
+  drop: c => `<svg class="icon" viewBox="0 0 120 150"><rect x="50" y="2" width="20" height="26" rx="10" fill="#4a1d2e"/><rect x="46" y="26" width="28" height="12" rx="3" fill="#4a1d2e"/><rect x="34" y="38" width="52" height="102" rx="12" fill="${c}"/><rect x="42" y="66" width="36" height="46" rx="6" fill="#fff" opacity=".7"/></svg>`,
+  mol: (c,l) => `<svg class="icon" viewBox="0 0 120 150"><path d="M60 14C60 14 22 64 22 92a38 38 0 0 0 76 0C98 64 60 14 60 14z" fill="${c}"/><text x="60" y="104" font-size="${l.length>2?22:28}" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="800">${l}</text></svg>`,
+};
+
+const SCENES = {
+  products: {
+    dur: 15,
+    kicker: 'جستجوی گوگل · یک سال گذشته',
+    title: 'بیشترین جستجوی <span>محصولات پوستی</span> در گوگل',
+    unit: 'علاقه جستجو',
+    rows: [
+      { name: 'کرم ضدآفتاب', en: 'Sunscreen', v: 100, g: 24, icon: ICON.tube('#f2a541'), crown: 'رتبه اول' },
+      { name: 'مرطوب‌کننده', en: 'Moisturizer', v: 73, g: 21, icon: ICON.jar('#e88ba0') },
+      { name: 'پاک‌کننده صورت', en: 'Cleanser', v: 41, g: -9, icon: ICON.pump('#7bbfd6') },
+      { name: 'محصولات رتینول', en: 'Retinol', v: 31, g: 14, icon: ICON.drop('#b07cc9') },
+    ],
+    top: 400, h: 300, gap: 40, step: 1.5, start: 1.3, focus: 0, focusAt: 8.2,
+  },
+  ingredients: {
+    dur: 16,
+    kicker: 'جستجوی گوگل · یک سال گذشته',
+    title: 'پرجستجوترین <span>مواد مؤثره</span> پوستی',
+    unit: 'علاقه جستجو',
+    rows: [
+      { name: 'ویتامین C', en: 'Vitamin C', v: 100, g: 7, ben: 'روشن‌کننده و آنتی‌اکسیدان', icon: ICON.mol('#f2a541','C') },
+      { name: 'رتینول', en: 'Retinol', v: 52, g: 14, ben: 'ضدپیری و کمک به کلاژن‌سازی', icon: ICON.mol('#b07cc9','A') },
+      { name: 'هیالورونیک اسید', en: 'Hyaluronic Acid', v: 42, g: 0, ben: 'آبرسانی عمیق', icon: ICON.mol('#6fb3d9','HA') },
+      { name: 'نیاسینامید', en: 'Niacinamide', v: 37, g: 13, ben: 'تنظیم چربی و منافذ', icon: ICON.mol('#5fbf9a','B3') },
+      { name: 'سالیسیلیک اسید', en: 'Salicylic Acid', v: 30, g: 9, ben: 'لایه‌برداری ملایم منافذ', icon: ICON.mol('#e88ba0','BHA') },
+      { name: 'آزلائیک اسید', en: 'Azelaic Acid', v: 22, g: 26, ben: 'قرمزی، جوش و لک', icon: ICON.mol('#c0476a','AZ'), crown: 'بیشترین رشد' },
+    ],
+    top: 380, h: 205, gap: 22, step: 1.15, start: 1.3, focus: 5, focusAt: 9,
+    call: { at: 10.2, h: 'آزلائیک اسید: یک ماده، سه کار', items: ['کمک به کنترل چربی', 'کم‌رنگ کردن لک', 'منافذ کوچک‌تر به چشم'] },
+  },
+};
+
+const S = SCENES[location.hash.slice(1) || 'products'];
+document.getElementById('title').innerHTML = `<div class="k">${S.kicker}</div><h1>${S.title}</h1>`;
+const rowsEl = document.getElementById('rows');
+rowsEl.style.top = S.top + 'px';
+const R = S.rows.map((r, i) => {
+  const d = document.createElement('div');
+  d.className = 'row';
+  d.style.top = (i * (S.h + S.gap)) + 'px';
+  d.style.height = S.h + 'px';
+  const chipCls = r.g > 0 ? 'up' : r.g < 0 ? 'down' : 'flat';
+  d.innerHTML = `<div class="bar"></div>
+    <div class="side-r">${r.icon}<div><div class="name">${r.name}</div><div class="en">${r.en}</div>${r.ben ? `<div class="ben">${r.ben}</div>` : ''}</div></div>
+    <div class="side-l"><div class="pct"><span class="num">۰</span>٪<small>${S.unit}</small></div><div class="chip ${chipCls}"></div></div>
+    ${r.crown ? `<div class="crown" style="opacity:0">⭐ ${r.crown}</div>` : ''}`;
+  rowsEl.appendChild(d);
+  return { el: d, bar: d.querySelector('.bar'), num: d.querySelector('.num'), chip: d.querySelector('.chip'), crown: d.querySelector('.crown'), r };
+});
+if (S.h < 260) R.forEach(o => { o.el.querySelector('.pct').style.fontSize = '60px'; o.el.querySelector('.icon').style.width='96px'; o.el.querySelector('.icon').style.height='120px'; o.el.querySelector('.name').style.fontSize='34px'; });
+const call = document.getElementById('call');
+if (S.call) call.innerHTML = `<h2>${S.call.h}</h2><div class="items">${S.call.items.map(x => `<div class="it">${x}</div>`).join('')}</div>`;
+
+window.render = t => {
+  // title
+  const ti = ease(t / 0.9);
+  const T = document.getElementById('title');
+  const tOut = S.call ? Math.min(1, Math.max(0, (t - S.call.at) / 0.4)) : 0;
+  T.style.opacity = ti * (1 - tOut); T.style.transform = `translateY(${(1 - ti) * -40}px) scale(${0.9 + 0.1 * back(t / 0.9)})`;
+  document.getElementById('b1').style.transform = `translate(${Math.sin(t*.5)*40}px,${Math.cos(t*.4)*50}px)`;
+  document.getElementById('b2').style.transform = `translate(${Math.cos(t*.45)*50}px,${Math.sin(t*.35)*40}px)`;
+  const fT = (t - S.focusAt);
+  R.forEach((o, i) => {
+    const t0 = S.start + i * S.step;
+    const a = back((t - t0) / 0.6);
+    const x = Math.min(1, Math.max(0, (t - t0) / 0.6));
+    const cnt = ease((t - t0 - 0.2) / 1.1);
+    o.el.style.opacity = Math.min(1, x * 1.5);
+    let sc = 0.85 + 0.15 * a, dim = 1, ty = (1 - a) * 60;
+    // gentle idle float
+    if (t > t0 + 1.5) ty += Math.sin(t * 1.6 + i) * 3;
+    if (fT > 0) {
+      const f = ease(fT / 0.7);
+      if (i === S.focus) { sc *= 1 + 0.05 * f + Math.sin(fT * 3) * 0.01 * f; o.el.style.boxShadow = `0 0 ${50*f}px rgba(255,190,80,${0.9*f}), 0 18px 40px rgba(120,40,60,.2)`; o.el.style.borderColor = `rgba(255,200,90,${f})`; }
+      else dim = 1 - 0.45 * f;
+    }
+    o.el.style.transform = `translateY(${ty}px) scale(${sc})`;
+    o.el.style.filter = dim < 1 ? `saturate(${dim}) opacity(${dim})` : '';
+    o.bar.style.width = (cnt * o.r.v * 0.94 + 4) + '%';
+    o.num.textContent = fa(cnt * o.r.v);
+    const cp = back((t - t0 - 1.2) / 0.5);
+    o.chip.style.opacity = Math.min(1, Math.max(0, (t - t0 - 1.2) / 0.3));
+    o.chip.style.transform = `scale(${0.4 + 0.6 * cp})`;
+    const gv = Math.abs(o.r.g) * ease((t - t0 - 1.2) / 0.8);
+    o.chip.textContent = o.r.g > 0 ? `▲ رشد ${fa(gv)}٪` : o.r.g < 0 ? `▼ کاهش ${fa(gv)}٪` : '● ثابت';
+    if (o.crown) { const c = back(fT / 0.5); o.crown.style.opacity = fT > 0 ? Math.min(1, fT / 0.3) : 0; o.crown.style.transform = `translateX(-50%) scale(${0.3 + 0.7 * c})`; }
+  });
+  if (S.call) {
+    const c = t - S.call.at;
+    call.style.opacity = c > 0 ? Math.min(1, c / 0.4) : 0;
+    call.style.transform = `translateY(${(1 - back(c / 0.7)) * 200}px)`;
+    call.querySelectorAll('.it').forEach((el, k) => { const e = back((c - 0.6 - k * 0.7) / 0.5); el.style.opacity = Math.min(1, Math.max(0, (c - 0.6 - k * 0.7) / 0.3)); el.style.transform = `scale(${0.5 + 0.5 * e})`; });
+  }
+};
+window.DUR = S.dur;
+render(0);
+</script>
+</body>
+</html>
