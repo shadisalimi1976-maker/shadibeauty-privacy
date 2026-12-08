@@ -242,3 +242,34 @@ Day 5 of 30 · Masters of Modern Iranian Art. Tomorrow: Sohrab Sepehri.
 | 8–10 s | Beggar Girls | و آدم‌های معمولی را کشید. | and painted ordinary people. |
 | 10–12 s | Damavand village | مدرسه‌ای ساخت و یک نسل نقاش تربیت کرد. | He opened a school and trained a generation. |
 | 12–15 s | Self-portrait, Hall of Mirrors wide | نقاشی مدرن ایران از همین‌جا شروع شد. | Modern Iranian painting starts here. |
+
+---
+
+### Day 6 · Sohrab Sepehri (estate, in copyright: camera and light motion only)
+
+Facts checked 8 Dec 2026: Wikipedia (sourced to Encyclopaedia Iranica), Leila Heller Gallery and Artsy exhibition pages, MutualArt biography.
+
+| Shot | Real image | Motion prompt |
+|---|---|---|
+| 1 | Macro of the bark texture in one of his tree-trunk paintings (from the 1960s series; gallery or museum image) | `extreme slow push-in along the painted bark, soft morning light moves across the texture, nothing else moves` |
+| 2 | The full tree-trunk painting | `slow vertical tilt up the trunks, gentle parallax` |
+| 3 | Photo of Sepehri, 1975 (Wikimedia Commons: File:Sohrab_Sepehri_(1975).jpg, low resolution, credit it) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | A desert landscape watercolour (gallery or museum image) | `slow drift right, warm light shifts over the dunes` |
+| 5 | Page from his poetry book *Hasht Ketab* (Eight Books), 1976, real photo | `slow tilt down the page, light falls across the paper` |
+| 6 | A second tree painting, different colour | `slow push-in, light sweep across the canvas` |
+| 7 | Close crop of his signature on a canvas | `slow push-in` |
+| 8 | Installation view from the 2016 Leila Heller Gallery show in Dubai (gallery press image) | `slow pull-back, hold` |
+
+On-screen (shot 3): Sohrab Sepehri · 1928–1980
+Music: very soft setar, slow, with long silences between phrases.
+Grade: warm ochre, sand, soft green, taken from his own canvases.
+Rights: his work is still in copyright. Leila Heller Gallery (Dubai and New York) has shown his estate's work. Ask them for press images.
+
+**Caption:**
+The poet you know painted trees you don't.
+Sohrab Sepehri (1928–1980) grew up in Kashan and studied at the Faculty of Fine Arts in Tehran. Most Iranians know him for The Water's Footfall. Collectors know him for his paintings: tree trunks rising in a row and quiet desert landscapes, mostly from the 1960s and 70s.
+He travelled to India, China and Japan, studied woodblock printing in Japan, and took a lithography course in Paris. You can feel the East in how much empty space he leaves on the canvas.
+His paintings are in the Tehran Museum of Contemporary Art and the Metropolitan Museum of Art. In 2016 Leila Heller Gallery showed his work right here in Dubai.
+Day 6 of 30 · Masters of Modern Iranian Art. Tomorrow: a recap of the six founders.
+© Estate of Sohrab Sepehri · images courtesy [source].
+#iranianart #sohrabsepehri #persianart
