@@ -59,3 +59,10 @@
 - Shot 2 (rows slide in): `light paper swipe for each card, soft tick-tick of numbers counting up`
 - Shot 3 (highlight): `warm sparkle shimmer, soft bell ding`
 - Shot 4 (call-out box, video 2): `three soft pops, one for each benefit`
+
+## صدای داخل ویدیو
+## Sound inside the videos
+- صدای ASMR حالا داخل خود ویدیوهاست: تیک‌تیک وقتی عددها می‌شمارند، «تق» نرم وقتی عدد می‌ایستد، «پاپ» برای عکس کرم‌ها و کادرها، «زینگ» برای قاب طلایی.
+- The ASMR sound is now inside the videos: ticks while numbers count, a soft "tok" when a number stops, a "pop" for cream pictures and boxes, a "ding" for the gold frames.
+- فایل جدای صدا هم هست (`sound1-products-asmr.wav`، `sound2-ingredients-asmr.wav`) اگر خواستی در CapCut صدایش را کم و زیاد کنی.
+- Separate sound files are also included in case you want to adjust the volume in CapCut.
