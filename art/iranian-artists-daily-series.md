@@ -274,14 +274,14 @@ Day 6 of 30 · Masters of Modern Iranian Art. Tomorrow: a recap of the six found
 © Estate of Sohrab Sepehri · images courtesy [source].
 #iranianart #sohrabsepehri #persianart
 
-#### Day 6 voiceover (Shadi records, English, ~19 s, one line per shot)
+#### Day 6 voiceover (Shadi records, English, ~19 s, about the man, no gallery)
 | Shot | Picture | Line |
 |---|---|---|
 | 1 | bark close-up | The poet you know painted trees you don't. |
-| 2 | gallery clip | These trunks are by Sohrab Sepehri. |
-| 3 | studio photo + name | He grew up in Kashan and studied fine arts in Tehran. |
-| 4 | yellow watercolor | He painted quiet desert hills and rows of trees. |
-| 5 | autumn watercolor | He studied woodblock printing in Japan. You can feel it in the empty space. |
-| 6 | Hasht Ketab cover | Iran knows him for his poems, Hasht Ketab. |
-| 7 | painted portrait | Collectors know him for his paintings. |
-| 8 | gallery wide | Today his work is in the Met. |
+| 2 | branches detail | Sohrab Sepehri was a quiet man who loved being alone. |
+| 3 | studio photo + name | He grew up in Kashan, at the edge of the desert. |
+| 4 | yellow watercolor | He never married. His life was poetry and painting. |
+| 5 | autumn watercolor | He travelled to India and Japan, looking for calm. |
+| 6 | Hasht Ketab cover | He wrote: we must wash our eyes and see another way. |
+| 7 | painted portrait | He died in 1980. He was only fifty-one. |
+| 8 | full canvas | His trees still stand, quiet, like him. |
