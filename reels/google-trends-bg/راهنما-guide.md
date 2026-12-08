@@ -2,10 +2,10 @@
 
 ## فایل‌ها
 ## Files
-- `bg1-products-9x16.mp4` : محصولات پوستی، ۱۵ ثانیه
-- `bg1-products-9x16.mp4` : skincare products, 15 seconds
-- `bg2-ingredients-9x16.mp4` : مواد مؤثره، ۱۶ ثانیه، آخرش آزلائیک اسید برجسته می‌شود
-- `bg2-ingredients-9x16.mp4` : active ingredients, 16 seconds, ends with azelaic acid highlighted
+- `google1-products-9x16.mp4` : محصولات پوستی، ۱۵ ثانیه
+- `google1-products-9x16.mp4` : skincare products, 15 seconds
+- `google2-ingredients-9x16.mp4` : مواد مؤثره، ۱۶ ثانیه، آخرش آزلائیک اسید برجسته می‌شود
+- `google2-ingredients-9x16.mp4` : active ingredients, 16 seconds, ends with azelaic acid highlighted
 
 ## فیلمبرداری خودت
 ## Filming yourself
