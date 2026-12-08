@@ -273,3 +273,15 @@ His paintings are in the Tehran Museum of Contemporary Art and the Metropolitan 
 Day 6 of 30 · Masters of Modern Iranian Art. Tomorrow: a recap of the six founders.
 © Estate of Sohrab Sepehri · images courtesy [source].
 #iranianart #sohrabsepehri #persianart
+
+#### Day 6 voiceover (Shadi records, English, ~19 s, one line per shot)
+| Shot | Picture | Line |
+|---|---|---|
+| 1 | bark close-up | The poet you know painted trees you don't. |
+| 2 | gallery clip | These trunks are by Sohrab Sepehri. |
+| 3 | studio photo + name | He grew up in Kashan and studied fine arts in Tehran. |
+| 4 | yellow watercolor | He painted quiet desert hills and rows of trees. |
+| 5 | autumn watercolor | He studied woodblock printing in Japan. You can feel it in the empty space. |
+| 6 | Hasht Ketab cover | Iran knows him for his poems, Hasht Ketab. |
+| 7 | painted portrait | Collectors know him for his paintings. |
+| 8 | gallery wide | Today his work is in the Met. |
