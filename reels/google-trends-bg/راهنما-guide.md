@@ -2,10 +2,10 @@
 
 ## فایل‌ها
 ## Files
-- `google1-products-9x16.mp4` : محصولات پوستی، ۱۵ ثانیه
-- `google1-products-9x16.mp4` : skincare products, 15 seconds
-- `google2-ingredients-9x16.mp4` : مواد مؤثره، ۱۶ ثانیه، آخرش آزلائیک اسید برجسته می‌شود
-- `google2-ingredients-9x16.mp4` : active ingredients, 16 seconds, ends with azelaic acid highlighted
+- `google1-products-9x16.mp4` : محصولات پوستی، ۱۷ ثانیه
+- `google1-products-9x16.mp4` : skincare products, 17 seconds
+- `google2-ingredients-9x16.mp4` : مواد مؤثره، ۱۸ ثانیه، آخرش آزلائیک اسید برجسته می‌شود
+- `google2-ingredients-9x16.mp4` : active ingredients, 18 seconds, ends with azelaic acid highlighted
 
 ## فیلمبرداری خودت
 ## Filming yourself
@@ -24,6 +24,8 @@
 - "Sunscreen, up 24 percent. Then moisturizer."
 - «جالبه، پاک‌کننده ۹ درصد کمتر جستجو شده.»
 - "Interesting: cleanser searches dropped 9 percent."
+- «ولی ببین مرطوب‌کننده و رتینول چقدر رشد کردن. یعنی مردم فهمیدن رتینول رو شب‌ها برای جوانسازی بزنن، و روزها مرطوب‌کننده برای حفظ رطوبت پوست. ضدآفتاب هم که همیشه کنار رتینول.»
+- "But look how much moisturizer and retinol grew. People have learned: retinol at night for anti-aging, moisturizer by day to keep skin hydrated. And sunscreen always goes with retinol."
 - آخر: «اگه نمی‌دونی کدومش به پوستت می‌خوره، دایرکت بده.»
 - End: "If you're not sure which one suits your skin, send me a DM."
 
@@ -35,6 +37,8 @@
 - "Vitamin C is still first, but azelaic acid grew 26 percent."
 - «یک ماده، سه کار: کمک به کنترل چربی، کم‌رنگ کردن لک، منافذ کوچک‌تر به چشم. برای قرمزی و جوش هم خیلی‌ها دنبالشن.»
 - "One ingredient, three jobs: helps control oil, fades spots, makes pores look smaller. Lots of people look for it for redness and breakouts too."
+- «رتینول و آزلائیک اسید پرچمدار جستجوها هستن. چون مردم به هم می‌گن چه محصولی روی پوستشون جواب داده و چی داخلشه، بعد بقیه می‌رن دنبال محصولی که همین مواد رو داشته باشه.»
+- "Retinol and azelaic acid are leading the searches. People tell each other which product worked on their skin and what's in it, then others go looking for products with the same ingredients."
 - آخر: «اگه می‌خوای بدونی برای پوست تو خوبه یا نه، دایرکت بده.»
 - End: "If you want to know whether it's right for your skin, send me a DM."
 
