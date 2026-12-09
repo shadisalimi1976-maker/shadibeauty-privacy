@@ -285,3 +285,39 @@ Day 6 of 30 · Masters of Modern Iranian Art. Tomorrow: a recap of the six found
 | 6 | Hasht Ketab cover | He wrote: we must wash our eyes and see another way. |
 | 7 | painted portrait | He died in 1980. He was only fifty-one. |
 | 8 | full canvas | His trees still stand, quiet, like him. |
+
+---
+
+### Day 7 · Recap: six founders (mixed rights: follow each artist's rule)
+
+Built from the images already cleared for Days 1–6. Kamal-ol-Molk is public domain, so his two shots can get living-painting motion. Every other shot gets camera and light motion only.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Kamal-ol-Molk, *Mirror Hall* (Talar-e Aineh), Golestan Palace · Wikimedia Commons, public domain | `candlelight flickers softly in the mirrors, slow push-in` |
+| 2 | Parviz Tanavoli, a *Heech* bronze · press image from the artist's studio or gallery · © Parviz Tanavoli | `slow orbit around the sculpture, soft light moves across the bronze` |
+| 3 | Monir Shahroudy Farmanfarmaian, mirror mosaic detail · press image from the estate or gallery · © Estate of Monir Shahroudy Farmanfarmaian | `slow push-in, light glints across the mirror facets` |
+| 4 | Marcos Grigorian, an Earthwork (earth and straw on canvas) · press image from the estate or auction house · © Estate of Marcos Grigorian | `slow tilt down, raking light reveals the earth texture` |
+| 5 | Behjat Sadr, a poured and scraped abstract · press image from the estate or gallery · © Estate of Behjat Sadr | `slow push-in, light slides along the knife marks` |
+| 6 | Sohrab Sepehri, tree-trunk painting · photographed by @artdxb1975 · © Estate of Sohrab Sepehri | `slow pan across the trunks` |
+| 7 | Sohrab Sepehri, yellow mountain watercolor · © Estate of Sohrab Sepehri | `very slow push-in` |
+| 8 | Kamal-ol-Molk, *Damavand* · Wikimedia Commons, public domain | `mist drifts slowly over the mountain, slow pull-back, hold` |
+
+On-screen (shot 3 only): Six founders · Iranian modern art
+
+Music: the same soft setar bed as Day 6, 15 s, fade out over the last second.
+
+Note: shots 2–5 still need the gallery or estate press images requested for Days 2–5. Until they arrive, the reel can't be produced as planned.
+
+**Caption:**
+Six names every collector of Iranian art should know.
+1. Kamal-ol-Molk (d. 1940): the realist master who left the Qajar court.
+2. Parviz Tanavoli (b. 1937): Heech, the word "nothing" cast in bronze.
+3. Monir Shahroudy Farmanfarmaian (1922–2019): shrine mirror work turned into modern geometry.
+4. Marcos Grigorian (1925–2007): earth and straw on canvas.
+5. Behjat Sadr (1924–2009): paint poured, then scraped back with a knife.
+6. Sohrab Sepehri (1928–1980): the poet who painted trees.
+Which one would you hang at home? Tell me in the comments.
+Day 7 of 30 · Masters of Modern Iranian Art. Next week: Saqqakhaneh and the 60s, starting with Hossein Zenderoudi.
+Kamal-ol-Molk images: public domain via Wikimedia Commons. All other works © the artists and their estates, images courtesy [sources]. Sepehri painting photographed by @artdxb1975.
+#iranianart #modernart #persianart
