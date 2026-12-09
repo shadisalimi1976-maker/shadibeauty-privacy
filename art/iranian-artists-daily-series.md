@@ -301,13 +301,13 @@ Built from the images already cleared for Days 1–6. Kamal-ol-Molk is public do
 | 5 | Behjat Sadr, a poured and scraped abstract · press image from the estate or gallery · © Estate of Behjat Sadr | `slow push-in, light slides along the knife marks` |
 | 6 | Sohrab Sepehri, tree-trunk painting · photographed by @artdxb1975 · © Estate of Sohrab Sepehri | `slow pan across the trunks` |
 | 7 | Sohrab Sepehri, yellow mountain watercolor · © Estate of Sohrab Sepehri | `very slow push-in` |
-| 8 | Kamal-ol-Molk, *Damavand* · Wikimedia Commons, public domain | `mist drifts slowly over the mountain, slow pull-back, hold` |
+| 8 | Kamal-ol-Molk, landscape with river and trees (Day 1 clip) · Wikimedia Commons, public domain | `leaves stir, water flows softly, slow pull-back, hold` |
 
 On-screen (shot 3 only): Six founders · Iranian modern art
 
 Music: the same soft setar bed as Day 6, 15 s, fade out over the last second.
 
-Note: shots 2–5 still need the gallery or estate press images requested for Days 2–5. Until they arrive, the reel can't be produced as planned.
+Produced 9 Dec 2026 from images Shadi supplied (Heech, Monir star, Grigorian earthwork, Behjat Sadr blue abstract). Files: reels/day07-six-founders.mp4, cover, caption.
 
 **Caption:**
 Six names every collector of Iranian art should know.
@@ -319,5 +319,5 @@ Six names every collector of Iranian art should know.
 6. Sohrab Sepehri (1928–1980): the poet who painted trees.
 Which one would you hang at home? Tell me in the comments.
 Day 7 of 30 · Masters of Modern Iranian Art. Next week: Saqqakhaneh and the 60s, starting with Hossein Zenderoudi.
-Kamal-ol-Molk images: public domain via Wikimedia Commons. All other works © the artists and their estates, images courtesy [sources]. Sepehri painting photographed by @artdxb1975.
+Kamal-ol-Molk images: public domain via Wikimedia Commons. All other works © the artists and their estates. Heech image via Kiana Mirdamadi's essay on Tanavoli. Sepehri painting photographed by @artdxb1975.
 #iranianart #modernart #persianart
