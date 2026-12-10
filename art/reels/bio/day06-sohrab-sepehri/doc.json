@@ -1,0 +1,42 @@
+{
+ "first": "Sohrab",
+ "last": "Sepehri",
+ "fa": "سهراب سپهری",
+ "years": "1928 – 1980",
+ "portrait": "img/painted-portrait.jpg",
+ "wash": "img/01.jpg",
+ "segments": [
+  {"type": "title", "text": "The poet every Iranian knows, was also a painter."},
+  {"type": "section", "title": "BIOGRAPHY", "fa": "زندگی‌نامه"},
+  {"type": "photo", "image": "doc/kashan.jpg", "move": "pan_lr",
+   "text": "Sohrab Sepehri was born in Kashan in 1928, at the edge of the desert."},
+  {"type": "photo", "image": "doc/tehran1950.jpg", "move": "pan_rl",
+   "text": "He studied at the Faculty of Fine Arts in Tehran, and for years worked in government offices, writing and painting in his spare time."},
+  {"type": "photo", "image": "doc/p-1969.jpg", "fit": "card", "move": "push",
+   "text": "In 1964 he left his job, and gave his life to poetry and painting."},
+  {"type": "photo", "image": "doc/p-ka.jpg", "fit": "card", "move": "push",
+   "text": "He travelled to India, China and Japan, studied woodblock printing in Japan, and lithography in Paris."},
+  {"type": "section", "title": "ARTWORKS", "fa": "آثار"},
+  {"type": "art", "images": ["img/01.jpg", "img/02.jpg"],
+   "text": "His paintings are quiet: tree trunks in a row, empty desert, a lot of open space."},
+  {"type": "art", "images": ["img/04.jpg", "img/05.jpg"], "dur": 3.2},
+  {"type": "art", "images": ["img/06.jpg"], "dur": 2.8},
+  {"type": "photo", "image": "img/03.jpg", "fit": "card", "move": "push",
+   "text": "His book of poems, The Water's Footfall, made him loved across Iran. His Eight Books still sits on Iranian bookshelves today."},
+  {"type": "art", "images": ["img/07.jpg", "img/08.jpg"], "dur": 3.2},
+  {"type": "photo", "image": "doc/grave.jpg", "move": "pull",
+   "text": "He died in Tehran in 1980, only fifty-one, and was buried near Kashan, where he began."},
+  {"type": "title", "closing": true, "dur": 3.0}
+ ],
+ "sources": {
+  "doc/kashan.jpg": "Borujerdi House, Kashan. Photo Bernard Gagnon, CC BY-SA 4.0, Wikimedia Commons",
+  "doc/tehran1950.jpg": "Lalehzar Street, Tehran, 1950s. Unknown author, public domain, Wikimedia Commons",
+  "doc/p-1969.jpg": "Sepehri, Ettelaat yearbook 1969. Public domain, Wikimedia Commons",
+  "doc/p-ka.jpg": "Sohrab Sepehri by K.A. Public domain, Wikimedia Commons",
+  "doc/grave.jpg": "Gravestone of Sohrab Sepehri, Mashhad-e Ardehal near Kashan. Photo Sonia Sevilla, CC0, Wikimedia Commons",
+  "doc/p-friends.jpg": "Sepehri (left) with Siavash Kasrai (right), 1970s. Public domain, Wikimedia Commons (not used yet)",
+  "doc/tomb.jpg": "Tomb of Sohrab Sepehri. Stven75, CC BY-SA 4.0 (not used: date stamp on photo)",
+  "doc/kashan2.jpg": "Boroujerdi house, Kashan. Diego Delso, CC BY-SA 4.0 (spare)",
+  "img/painted-portrait.jpg": "Painted portrait of Sepehri, painter unknown (from Shadi's earlier reel)"
+ }
+}
