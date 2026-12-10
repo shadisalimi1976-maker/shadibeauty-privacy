@@ -1,0 +1,65 @@
+{
+ "name": "Hossein Zenderoudi",
+ "years": "b. 1937",
+ "rights": "living artist: camera and light motion only",
+ "credit": "© Charles Hossein Zenderoudi · images courtesy Christie's and Wikimedia Commons",
+ "name_shot": 1,
+ "shots": [
+  {
+   "image": "img/01.jpg",
+   "source": "https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0059_000(034028).jpg?mode=max",
+   "what": "Tchaar-Bagh, Christie's Dubai 2008, lot 59",
+   "line": "Letters that stopped being words.",
+   "move": "push"
+  },
+  {
+   "image": "img/02.jpg",
+   "source": "commons-file:Charles_Hossein_Zenderoudi.jpg",
+   "what": "Portrait: File:Charles_Hossein_Zenderoudi.jpg",
+   "line": "Hossein Zenderoudi was born in Tehran in 1937.",
+   "move": "push"
+  },
+  {
+   "image": "img/03.jpg",
+   "source": "https://www.christies.com/img/lotimages/2017/DUB/2017_DUB_14702_0086_000(charles_hossein_zenderoudi_saiee_cetareha123006).jpg?mode=max",
+   "what": "Saiee Cetareha, 1962, Christie's Dubai 2017",
+   "line": "In the 1950s he studied painting and calligraphy at the Tehran College of Decorative Arts.",
+   "move": "auto"
+  },
+  {
+   "image": "img/04.jpg",
+   "source": "https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0057_000(034028).jpg?mode=max",
+   "what": "VAV + HWE, Christie's Dubai 2008",
+   "line": "He became one of the founders of the Saqqakhaneh movement.",
+   "move": "auto"
+  },
+  {
+   "image": "img/05.jpg",
+   "source": "https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0055_000(034028).jpg?mode=max",
+   "what": "Untitled, Christie's Dubai 2008, lot 55",
+   "line": "He took prayer scripts and talismans from Shia folk art and made them modern.",
+   "move": "auto"
+  },
+  {
+   "image": "img/06.jpg",
+   "source": "https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0022_000(charles_hossein_zenderoudi_untitled065903).jpg?mode=max",
+   "what": "De chaque côté, les étoiles fusent, 1977, Christie's Dubai 2016",
+   "line": "In 1961 he moved to Paris, where he still works.",
+   "move": "auto"
+  },
+  {
+   "image": "img/07.jpg",
+   "source": "https://www.christies.com/img/lotimages/2013/DUB/2013_DUB_08061_0005_000(charles_hossein_zenderoudi_tch_+_tch_+_tchh083339).jpg?mode=max",
+   "what": "TCH + TCH + TCHH, 1972, Christie's Dubai 2013",
+   "line": "His work is in MoMA, the Centre Pompidou and the British Museum.",
+   "move": "auto"
+  },
+  {
+   "image": "img/08.jpg",
+   "source": "https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0059_000(034028).jpg?mode=max",
+   "what": "Tchaar-Bagh again, wide",
+   "line": "In 2008, his painting Tchaar-Bagh sold for 1.6 million dollars at Christie's Dubai.",
+   "move": "pull"
+  }
+ ]
+}

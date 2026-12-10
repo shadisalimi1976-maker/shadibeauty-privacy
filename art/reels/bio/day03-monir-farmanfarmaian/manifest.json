@@ -1,0 +1,65 @@
+{
+ "name": "Monir Shahroudy Farmanfarmaian",
+ "years": "1922 – 2019",
+ "rights": "estate: camera and light motion only",
+ "credit": "© Estate of Monir Shahroudy Farmanfarmaian · images courtesy Christie's",
+ "name_shot": 1,
+ "shots": [
+  {
+   "image": "img/01.jpg",
+   "source": "https://www.christies.com/img/lotimages/2026/DUB/2026_DUB_25379_0008_000(monir_shahroudy_farmanfarmaian_variations_on_the_hexagon_d6610153075440).jpg?mode=max",
+   "what": "Variations on the Hexagon, Christie's Dubai 2026",
+   "line": "Warhol's friend. Then exile. Then a museum in Tehran.",
+   "move": "push"
+  },
+  {
+   "image": "img/02.jpg",
+   "source": "commons:Monir Shahroudy Farmanfarmaian",
+   "what": "Portrait photo of Monir",
+   "line": "Monir Shahroudy Farmanfarmaian was born in Qazvin in 1922.",
+   "move": "push"
+  },
+  {
+   "image": "img/03.jpg",
+   "source": "https://www.christies.com/img/lotimages/2020/CKS/2020_CKS_18882_0035_000(monir_farmanfarmaian_drawing_1090238).jpg?mode=max",
+   "what": "Drawing 1, Christie's London 2020",
+   "line": "In the 1940s she moved to New York and studied art there.",
+   "move": "auto"
+  },
+  {
+   "image": "img/04.jpg",
+   "source": "https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01239_0102_000(monir_farmanfarmaian_mirror_ball124645).jpg?mode=max",
+   "what": "Mirror Ball, Christie's Dubai 2015",
+   "line": "Back in Iran, the mirror work of a shrine in Shiraz changed her art.",
+   "move": "push"
+  },
+  {
+   "image": "img/05.jpg",
+   "source": "https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01237_0140_000(monir_farmanfarmaian_zahras_image034740).jpg?mode=max",
+   "what": "Zahra's Image, Christie's Dubai 2015",
+   "line": "She cut mirror and glass into stars, hexagons and polygons.",
+   "move": "auto"
+  },
+  {
+   "image": "img/06.jpg",
+   "source": "https://www.christies.com/img/lotimages/2017/CKS/2017_CKS_15694_0052_000(monir_farmanfarmaian_heartbeat053349).jpg?mode=max",
+   "what": "Heartbeat, Christie's London 2017",
+   "line": "After 1979 she lived in exile in New York for more than twenty years.",
+   "move": "auto"
+  },
+  {
+   "image": "img/07.jpg",
+   "source": "https://www.christies.com/img/lotimages/2019/CKS/2019_CKS_17275_0023_000(monir_farmanfarmaian_untitled112629).jpg?mode=max",
+   "what": "Untitled (Faravahar Wings, Zarathustra), Christie's London 2019",
+   "line": "In 2015 the Guggenheim gave her a retrospective.",
+   "move": "auto"
+  },
+  {
+   "image": "img/08.jpg",
+   "source": "https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01241_0035_000(monir_farmanfarmaian_the_sun_maiden102908).jpg?mode=max",
+   "what": "The Sun Maiden, Christie's Dubai 2016",
+   "line": "In 2017 a museum of her work opened in Tehran. She died in 2019.",
+   "move": "pull"
+  }
+ ]
+}

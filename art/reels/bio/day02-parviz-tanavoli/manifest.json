@@ -1,0 +1,65 @@
+{
+ "name": "Parviz Tanavoli",
+ "years": "b. 1937",
+ "rights": "living artist: camera and light motion only",
+ "credit": "© Parviz Tanavoli · images courtesy Christie's",
+ "name_shot": 1,
+ "shots": [
+  {
+   "image": "img/01.jpg",
+   "source": "https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01241_0023_000(parviz_tanavoli_heech_lovers102122).jpg?mode=max",
+   "what": "Heech Lovers, Christie's Dubai 2016",
+   "line": "He turned the word nothing into a sculpture worth millions.",
+   "move": "push"
+  },
+  {
+   "image": "img/02.jpg",
+   "source": "commons:Parviz Tanavoli",
+   "what": "Portrait photo of Tanavoli",
+   "line": "Parviz Tanavoli was born in Tehran in 1937.",
+   "move": "push"
+  },
+  {
+   "image": "img/03.jpg",
+   "source": "https://www.christies.com/img/lotimages/2010/DUB/2010_DUB_07893_0051_000(013640).jpg?mode=max",
+   "what": "Poet and Cage, Christie's Dubai 2010",
+   "line": "He studied sculpture in Tehran, and then in Italy.",
+   "move": "auto"
+  },
+  {
+   "image": "img/04.jpg",
+   "source": "https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0077_000(034029).jpg?mode=max",
+   "what": "Standing Poet, Christie's Dubai 2008",
+   "line": "Back home, he became a central name of the Saqqakhaneh movement.",
+   "move": "auto"
+  },
+  {
+   "image": "img/05.jpg",
+   "source": "https://www.christies.com/img/lotimages/2010/DUB/2010_DUB_07893_0062_000(012905).jpg?mode=max",
+   "what": "Farhad and Shirin, Christie's Dubai 2010",
+   "line": "Poets, lovers, locks and cages became his language in bronze.",
+   "move": "auto"
+  },
+  {
+   "image": "img/06.jpg",
+   "source": "https://www.christies.com/img/lotimages/2018/DUB/2018_DUB_15739_0061_000(parviz_tanavoli_the_wall_and_the_heech101043).jpg?mode=max",
+   "what": "The Wall and the Heech, Christie's Dubai 2018",
+   "line": "Heech means nothing in Persian. It became his best known shape.",
+   "move": "auto"
+  },
+  {
+   "image": "img/07.jpg",
+   "source": "https://www.christies.com/img/lotimages/2014/DUB/2014_DUB_01233_0014_000(parviz_tanavoli_the_poet_and_heech052418).jpg?mode=max",
+   "what": "The Poet and Heech, Christie's Dubai 2014",
+   "line": "His Heech works are in the British Museum and the Met.",
+   "move": "auto"
+  },
+  {
+   "image": "img/08.jpg",
+   "source": "https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0076_000(034029).jpg?mode=max",
+   "what": "The Wall (Oh, Persepolis), Christie's Dubai 2008",
+   "line": "In 2008, The Wall, Oh Persepolis, sold for 2.84 million dollars at Christie's Dubai.",
+   "move": "pull"
+  }
+ ]
+}

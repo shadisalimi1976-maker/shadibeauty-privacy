@@ -1,0 +1,65 @@
+{
+ "name": "Behjat Sadr",
+ "years": "1924 – 2009",
+ "rights": "estate: camera and light motion only",
+ "credit": "© Fonds de Dotation Behjat Sadr · images courtesy Christie's and Wikimedia Commons",
+ "name_shot": 1,
+ "shots": [
+  {
+   "image": "img/01.jpg",
+   "source": "https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01237_0055_000(behjat_sadr_untitled021348).jpg?mode=max",
+   "what": "Untitled, Christie's Dubai 2015 (March)",
+   "line": "She poured the paint, then carved it with a knife.",
+   "move": "push"
+  },
+  {
+   "image": "img/02.jpg",
+   "source": "commons-file:Behjat_Sadr_(cropped).jpg",
+   "what": "Portrait photo: File:Behjat_Sadr_(cropped).jpg",
+   "line": "Behjat Sadr was born in Arak in 1924.",
+   "move": "push"
+  },
+  {
+   "image": "img/03.jpg",
+   "source": "https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01242_0136_000(behjat_sadr_untitled052555).jpg?mode=max",
+   "what": "Untitled, Christie's Dubai 2016",
+   "line": "She studied in Tehran, then in Rome and Naples.",
+   "move": "auto"
+  },
+  {
+   "image": "img/04.jpg",
+   "source": "https://www.christies.com/img/lotimages/2023/DUB/2023_DUB_22443_0056_000(behjat_sadr_untitled075555).jpg?mode=max",
+   "what": "Untitled, Christie's Dubai 2023",
+   "line": "Italy turned her to abstraction. In 1956 she showed at the Venice Biennale.",
+   "move": "auto"
+  },
+  {
+   "image": "img/05.jpg",
+   "source": "https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01239_0079_000(behjat_sadr_untitled022326).jpg?mode=max",
+   "what": "Untitled, Christie's Dubai 2015 (October)",
+   "line": "Back home, she taught at the University of Tehran for almost twenty years.",
+   "move": "auto"
+  },
+  {
+   "image": "img/06.jpg",
+   "source": "https://www.christies.com/img/lotimages/2024/DUB/2024_DUB_22832_0062_000(behjat_sadr_untitled011957).jpg?mode=max",
+   "what": "Untitled, Christie's Dubai 2024",
+   "line": "From 1980 she lived in Paris.",
+   "move": "auto"
+  },
+  {
+   "image": "img/07.jpg",
+   "source": "https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01237_0055_000(behjat_sadr_untitled021348).jpg?mode=max",
+   "what": "Same as shot 1, slow pan across the knife marks",
+   "line": "In 2009 she died swimming in the sea off Corsica. She had written that she wanted to die at sea.",
+   "move": "pan_tb"
+  },
+  {
+   "image": "img/08.jpg",
+   "source": "page:https://www.centrepompidou.fr/en/ressources/oeuvre/cGbB7eX",
+   "what": "Untitled, 1974, Centre Pompidou (centrepompidou.fr/en/ressources/oeuvre/cGbB7eX: take the image link from the page)",
+   "line": "Today her work is in the Centre Pompidou.",
+   "move": "pull"
+  }
+ ]
+}

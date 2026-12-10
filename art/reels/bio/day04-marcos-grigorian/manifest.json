@@ -1,0 +1,65 @@
+{
+ "name": "Marcos Grigorian",
+ "years": "1925 – 2007",
+ "rights": "estate: camera and light motion only",
+ "credit": "© Estate of Marcos Grigorian · images courtesy Christie's",
+ "name_shot": 1,
+ "shots": [
+  {
+   "image": "img/01.jpg",
+   "source": "https://www.christies.com/img/lotimages/2010/DUB/2010_DUB_07895_0096_000(marcos_grigorian_earth_work082916).jpg?mode=max",
+   "what": "Earth Work, Christie's Dubai 2010",
+   "line": "He stopped painting the village wall and put the wall on the canvas.",
+   "move": "push"
+  },
+  {
+   "image": "img/02.jpg",
+   "source": "commons:Marcos Grigorian",
+   "what": "Portrait photo of Grigorian (or his Untitled Self-Portrait, Christie's Dubai 2017)",
+   "line": "Marcos Grigorian was born in 1925 to an Armenian family, and grew up in Iran.",
+   "move": "push"
+  },
+  {
+   "image": "img/03.jpg",
+   "source": "https://www.christies.com/img/lotimages/2014/DUB/2014_DUB_01233_0015_000(marcos_grigorian_quatro_staggioni052435).jpg?mode=max",
+   "what": "Quatro Staggioni, Christie's Dubai 2014",
+   "line": "He studied art in Rome, then came back to Tehran and opened Galerie Esthétique.",
+   "move": "auto"
+  },
+  {
+   "image": "img/04.jpg",
+   "source": "https://www.christies.com/img/lotimages/2017/DUB/2017_DUB_14702_0060_000(marcos_grigorian_untitled122624).jpg?mode=max",
+   "what": "Untitled (Self-Portrait), Christie's Dubai 2017",
+   "line": "In 1958 he organised the first Tehran Biennial.",
+   "move": "auto"
+  },
+  {
+   "image": "img/05.jpg",
+   "source": "https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0192_000(034037).jpg?mode=max",
+   "what": "Desert (from the Earthworks series), Christie's Dubai 2008",
+   "line": "His Earthworks used kahgel, the mud and straw of Iranian village houses.",
+   "move": "auto"
+  },
+  {
+   "image": "img/06.jpg",
+   "source": "https://www.christies.com/img/lotimages/2014/DUB/2014_DUB_01233_0016_000(marcos_grigorian_abgousht_dizi052505).jpg?mode=max",
+   "what": "Abgousht Dizi, Christie's Dubai 2014",
+   "line": "He was one of the first artists in Iran to work with the earth itself.",
+   "move": "auto"
+  },
+  {
+   "image": "img/07.jpg",
+   "source": "https://www.christies.com/img/lotimages/2022/CKS/2022_CKS_21506_0021_000(marcos_grigorian_sign_of_eternity052932).jpg?mode=max",
+   "what": "Sign of Eternity, Christie's London 2022",
+   "line": "His work is in MoMA and the Met.",
+   "move": "auto"
+  },
+  {
+   "image": "img/08.jpg",
+   "source": "https://www.christies.com/img/lotimages/2024/DUB/2024_DUB_22832_0065_000(marcos_grigorian_garni115841).jpg?mode=max",
+   "what": "Garni, Christie's Dubai 2024",
+   "line": "In 1993 he founded a museum in Yerevan, mostly from his own collection.",
+   "move": "pull"
+  }
+ ]
+}

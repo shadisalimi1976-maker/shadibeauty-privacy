@@ -387,3 +387,25 @@ Edit rule from Shadi (10 Dec): every image full screen, no small framed pictures
 6. From 1980 she lived in Paris.
 7. In 2009 she died swimming in the sea off Corsica. She had written that she wanted to die at sea.
 8. Today her work is in the Centre Pompidou.
+
+**Day 2 · Parviz Tanavoli** (check line 3 on the day: where he studied)
+1. He turned the word nothing into a sculpture worth millions.
+2. Parviz Tanavoli was born in Tehran in 1937.
+3. He studied sculpture in Tehran, and then in Italy.
+4. Back home, he became a central name of the Saqqakhaneh movement.
+5. Poets, lovers, locks and cages became his language in bronze.
+6. Heech means nothing in Persian. It became his best known shape.
+7. His Heech works are in the British Museum and the Met.
+8. In 2008, The Wall, Oh Persepolis, sold for 2.84 million dollars at Christie's Dubai.
+
+**Day 3 · Monir Shahroudy Farmanfarmaian** (check line 3 on the day)
+1. Warhol's friend. Then exile. Then a museum in Tehran.
+2. Monir Shahroudy Farmanfarmaian was born in Qazvin in 1922.
+3. In the 1940s she moved to New York and studied art there.
+4. Back in Iran, the mirror work of a shrine in Shiraz changed her art.
+5. She cut mirror and glass into stars, hexagons and polygons.
+6. After 1979 she lived in exile in New York for more than twenty years.
+7. In 2015 the Guggenheim gave her a retrospective.
+8. In 2017 a museum of her work opened in Tehran. She died in 2019.
+
+Day 6 Sepehri keeps the voice Shadi already recorded (art/reels/voice/day06-sohrab-sepehri-voice-mix.m4a, shot lengths fixed in its manifest).

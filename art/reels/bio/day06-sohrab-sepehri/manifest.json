@@ -1,0 +1,76 @@
+{
+ "name": "Sohrab Sepehri",
+ "years": "1928 – 1980",
+ "rights": "estate: camera and light motion only",
+ "credit": "© Estate of Sohrab Sepehri · images courtesy Christie's and Wikimedia Commons",
+ "voice": "voice/day06-sohrab-sepehri-voice-mix.m4a",
+ "durations": [
+  3.367,
+  2.867,
+  3.667,
+  3.767,
+  2.633,
+  2.533,
+  5.833,
+  3.067
+ ],
+ "name_shot": 2,
+ "shots": [
+  {
+   "image": "img/01.jpg",
+   "source": "https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01239_0086_000(sohrab_sepehri_untitled123856).jpg?mode=max",
+   "what": "Untitled (from the Trees series), Christie's Dubai 2015",
+   "line": "The poet you know painted trees you don't.",
+   "move": "push"
+  },
+  {
+   "image": "img/02.jpg",
+   "source": "https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01241_0018_000(sohrab_sepehri_untitled101853).jpg?mode=max",
+   "what": "Untitled (from the Trees series), Christie's Dubai 2016",
+   "line": "Sohrab Sepehri was a quiet man who loved being alone.",
+   "move": "auto"
+  },
+  {
+   "image": "img/03.jpg",
+   "source": "commons-file:Sohrab_Sepehri_(1975).jpg",
+   "what": "Photo of Sepehri, 1975: File:Sohrab_Sepehri_(1975).jpg",
+   "line": "He grew up in Kashan, at the edge of the desert.",
+   "move": "push"
+  },
+  {
+   "image": "img/04.jpg",
+   "source": "https://www.christies.com/img/lotimages/2010/DUB/2010_DUB_07895_0078_000(sohrab_sepehri_house_of_kashan081627).jpg?mode=max",
+   "what": "House of Kashan, Christie's Dubai 2010",
+   "line": "He never married. His life was poetry and painting.",
+   "move": "auto"
+  },
+  {
+   "image": "img/05.jpg",
+   "source": "https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0185_000(034037).jpg?mode=max",
+   "what": "Landscape with Houses, Christie's Dubai 2008",
+   "line": "He travelled to India and Japan, looking for calm.",
+   "move": "auto"
+  },
+  {
+   "image": "img/06.jpg",
+   "source": "https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0012_000(sohrab_sepehri_untitled065722).jpg?mode=max",
+   "what": "Untitled (The Glade), Christie's Dubai 2016",
+   "line": "He wrote: we must wash our eyes and see another way.",
+   "move": "auto"
+  },
+  {
+   "image": "img/07.jpg",
+   "source": "https://www.christies.com/img/lotimages/2018/DUB/2018_DUB_15739_0025_000(sohrab_sepehri_untitled100547).jpg?mode=max",
+   "what": "Untitled (from the Abstract series), Christie's Dubai 2018",
+   "line": "He died in 1980. He was only fifty-one.",
+   "move": "auto"
+  },
+  {
+   "image": "img/08.jpg",
+   "source": "https://www.christies.com/img/lotimages/2026/DUB/2026_DUB_25379_0058_000(sohrab_sepehri_untitled075200).jpg?mode=max",
+   "what": "Untitled (Trees series), Christie's Dubai 2026",
+   "line": "His trees still stand, quiet, like him.",
+   "move": "pull"
+  }
+ ]
+}
