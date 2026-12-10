@@ -50,6 +50,9 @@ def main(d):
         if os.path.exists(out) and os.path.getsize(out) > 0:
             continue
         try:
+            if src.startswith("shadi:"):
+                notes.append(f"{s['image']}: Shadi's own photo, keep the file that is there ({src[6:]})")
+                continue
             if src.startswith("todo:"):
                 notes.append(f"{s['image']}: {src[5:]}")
                 continue

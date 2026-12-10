@@ -10,8 +10,8 @@ wikimedia.org, and the request to open them was refused. Start the next session 
 ## Fourth run (10 Dec 2026, same day): images fetched, videos built
 - Christie's answered later the same day with a plain download (curl, no custom user agent). Python with the
   custom user agent still hung, so fetch Christie's images with curl if this happens again.
-- All 48 images checked by eye. Changes: Monir shot 2 = Pentagon (Christie's 2016) as a stand-in until a press
-  portrait arrives; Grigorian shot 2 = his Self-Portrait, shot 4 = The Time Machine (2008); Zenderoudi shot 7
+- All 48 images checked by eye. Changes: Monir shot 2 = Shadi's own photo of Monir (cut from the old Day 3 reel; keep original
+  photos Shadi sends in the bio folder so they are not lost); Grigorian shot 2 = his Self-Portrait, shot 4 = The Time Machine (2008); Zenderoudi shot 7
   link fixed; Behjat Sadr shot 8 = Pompidou image (only 800 px wide, a little soft on screen).
 - Built: reels/dayNN-<artist>-bio.mp4 + -bio-cover.jpg + -bio-caption.txt. Sepehri uses her voice; the other
   five are timed from the words, so they are timing guides: record the voice and rebuild with --voice.

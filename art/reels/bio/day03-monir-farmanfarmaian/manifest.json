@@ -2,7 +2,7 @@
  "name": "Monir Shahroudy Farmanfarmaian",
  "years": "1922 – 2019",
  "rights": "estate: camera and light motion only",
- "credit": "© Estate of Monir Shahroudy Farmanfarmaian · images courtesy Christie's",
+ "credit": "© Estate of Monir Shahroudy Farmanfarmaian · artworks courtesy Christie's · portrait photographer unknown, please tag them if you know",
  "name_shot": 1,
  "shots": [
   {
@@ -14,10 +14,11 @@
   },
   {
    "image": "img/02.jpg",
-   "source": "https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0086_000(monir_shahroudy_farmanfarmaian_pentagon071127).jpg?mode=max",
-   "what": "Pentagon, Christie's Dubai 2016 (stand-in: swap for a press portrait of Monir if one arrives)",
+   "source": "shadi:photo Shadi supplied on 9 Dec 2026 (cut from the earlier Day 3 reel, day03-monir-farmanfarmaian.mp4 at 4.8 s)",
+   "what": "Monir in front of one of her mirror works (photo supplied by Shadi, photographer unknown)",
    "line": "Monir Shahroudy Farmanfarmaian was born in Qazvin in 1922.",
-   "move": "push"
+   "move": "push",
+   "checked": "2026-12-10: yes, Monir"
   },
   {
    "image": "img/03.jpg",
