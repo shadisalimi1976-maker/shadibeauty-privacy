@@ -2,7 +2,7 @@
  "name": "Parviz Tanavoli",
  "years": "b. 1937",
  "rights": "living artist: camera and light motion only",
- "credit": "© Parviz Tanavoli · images courtesy Christie's",
+ "credit": "© Parviz Tanavoli · artworks courtesy Christie's · portrait John Gordon, CC BY-SA 4.0 via Wikimedia Commons",
  "name_shot": 1,
  "shots": [
   {
@@ -14,10 +14,12 @@
   },
   {
    "image": "img/02.jpg",
-   "source": "commons:Parviz Tanavoli",
-   "what": "Portrait photo of Tanavoli",
+   "source": "commons-file:Parviz_Tanavoli.jpg",
+   "what": "Tanavoli seated in front of a Heech sculpture (photo John Gordon, 2005-2010)",
    "line": "Parviz Tanavoli was born in Tehran in 1937.",
-   "move": "push"
+   "move": "push",
+   "licence": "CC BY-SA 4.0 · photo John Gordon · Wikimedia Commons",
+   "checked": "2026-12-10: yes, it is Tanavoli"
   },
   {
    "image": "img/03.jpg",

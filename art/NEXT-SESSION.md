@@ -7,6 +7,31 @@ That session ran on the "MARKETING SKILL IN CLAUDE" environment, which blocks ch
 wikimedia.org, and the request to open them was refused. Start the next session on the
 **"shadibeauty-privacy"** environment (open internet). Everything else is ready.
 
+## Third session (10 Dec 2026, "shadibeauty-privacy" environment): what happened
+- Christie's still does not send its lot images to cloud sessions: the image server drops the connection
+  (python, curl and a real Chromium all fail; the christies.com home page itself loads). It is the site
+  refusing cloud addresses, not our network settings. Wikimedia also rate-limits its API from cloud addresses.
+- Done anyway:
+  - Portraits downloaded and checked by eye (right person, licence written into each manifest):
+    Tanavoli (John Gordon, CC BY-SA 4.0), Behjat Sadr (Mitra Goberville, CC BY-SA 4.0),
+    Sepehri 1975 (public domain), Zenderoudi 1969 (public domain, Ettelaat). Credit lines updated.
+  - No free photo exists on Commons for Monir (shot 2 is now a "todo": ask the Monir Museum, Haines
+    Gallery or The Third Line for a press portrait) or for Grigorian (shot 2 now uses his Untitled
+    Self-Portrait from Christie's).
+  - Christie's lot titles in the Tanavoli manifest checked against Christie's own records: all match.
+  - Fact-check: Tanavoli line 3 and Monir line 3 are correct (sources in the series file).
+  - fetch-images.py fixed: a failed download used to leave an empty file that blocked the next try;
+    Commons images now use the standard 1280 px size (other sizes are refused).
+
+## How to get the Christie's images (pick one)
+1. Best: run it on Shadi's own laptop (home internet, Christie's answers there). In Claude Code on the
+   laptop, open this project and say "run the art reels image fetch and build the bio reels".
+   The laptop folders in Remote Control are not offered to cloud sessions yet; updating the Claude app
+   on the laptop may fix that, then a cloud session can use it.
+2. Or Shadi saves the images from each Christie's lot page by hand into bio/<day-artist>/img/ with the
+   names in the manifest (01.jpg ... 08.jpg), then the build runs here.
+Then: LOOK at each image, build with build-bio-reel.py, frame strip, cover, caption with the credit line.
+
 ## What is ready
 - `art/reels/bio/<day-artist>/manifest.json` for Tanavoli, Monir, Grigorian, Behjat Sadr, Sepehri, Zenderoudi:
   8 shots each, the real image source (Christie's lot image, Wikimedia Commons file or search,

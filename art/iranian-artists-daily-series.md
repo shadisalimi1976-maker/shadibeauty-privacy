@@ -388,7 +388,7 @@ Edit rule from Shadi (10 Dec): every image full screen, no small framed pictures
 7. In 2009 she died swimming in the sea off Corsica. She had written that she wanted to die at sea.
 8. Today her work is in the Centre Pompidou.
 
-**Day 2 · Parviz Tanavoli** (check line 3 on the day: where he studied)
+**Day 2 · Parviz Tanavoli** (line 3 checked 10 Dec 2026: Tehran School of Fine Arts, graduated 1955/56; then the Accademia di Belle Arti in Carrara and the Brera Academy in Milan under Marino Marini, to 1959/60. Sources: artmena.com, caroun.com, Keshavarzi PhD thesis, Regensburg 2021. The line is correct.)
 1. He turned the word nothing into a sculpture worth millions.
 2. Parviz Tanavoli was born in Tehran in 1937.
 3. He studied sculpture in Tehran, and then in Italy.
@@ -398,7 +398,7 @@ Edit rule from Shadi (10 Dec): every image full screen, no small framed pictures
 7. His Heech works are in the British Museum and the Met.
 8. In 2008, The Wall, Oh Persepolis, sold for 2.84 million dollars at Christie's Dubai.
 
-**Day 3 · Monir Shahroudy Farmanfarmaian** (check line 3 on the day)
+**Day 3 · Monir Shahroudy Farmanfarmaian** (line 3 checked 10 Dec 2026: she reached New York in 1944/45, studied at Cornell, then Parsons School of Design (fashion illustration, finished 1948/49) and the Art Students League. Sources: ArtReview obituary 2019, New School alumni page, The Third Line. Sources differ on 1944 or 1945, so the line keeps "in the 1940s". The line is correct.)
 1. Warhol's friend. Then exile. Then a museum in Tehran.
 2. Monir Shahroudy Farmanfarmaian was born in Qazvin in 1922.
 3. In the 1940s she moved to New York and studied art there.

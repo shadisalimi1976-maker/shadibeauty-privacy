@@ -2,7 +2,7 @@
  "name": "Behjat Sadr",
  "years": "1924 – 2009",
  "rights": "estate: camera and light motion only",
- "credit": "© Fonds de Dotation Behjat Sadr · images courtesy Christie's and Wikimedia Commons",
+ "credit": "© Fonds de Dotation Behjat Sadr · artworks courtesy Christie's · portrait Mitra Goberville, CC BY-SA 4.0 via Wikimedia Commons",
  "name_shot": 1,
  "shots": [
   {
@@ -17,7 +17,9 @@
    "source": "commons-file:Behjat_Sadr_(cropped).jpg",
    "what": "Portrait photo: File:Behjat_Sadr_(cropped).jpg",
    "line": "Behjat Sadr was born in Arak in 1924.",
-   "move": "push"
+   "move": "push",
+   "licence": "CC BY-SA 4.0 · Mitra Goberville · Wikimedia Commons",
+   "checked": "2026-12-10: yes, Behjat Sadr in her studio"
   },
   {
    "image": "img/03.jpg",

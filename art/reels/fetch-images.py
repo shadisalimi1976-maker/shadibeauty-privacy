@@ -7,10 +7,11 @@ source kinds:
   https://...            direct image link (Christie's lot images, museum images)
   commons-file:NAME      a Wikimedia Commons file, fetched at up to 2400 px
   commons:SEARCH WORDS   first matching photo on Wikimedia Commons (check it is the right person!)
+  todo:NOTE              no image yet: the note says what is needed
   page:URL               a museum page: open it, copy its image link into "source", run again
 Needs a session with open internet (the "shadibeauty-privacy" environment).
 """
-import json, os, sys, urllib.parse, urllib.request
+import hashlib, json, os, sys, time, urllib.parse, urllib.request
 
 UA = {"User-Agent": "artdxb-reel-builder/1.0 (image fetch for art history reels)"}
 
@@ -25,16 +26,18 @@ def commons_api(params):
     return json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))
 
 
+def commons_thumb(name, width=1280):
+    """Standard-size thumbnail link. Wikimedia refuses odd sizes (400/429), so use 1280."""
+    name = name.replace(" ", "_")
+    h = hashlib.md5(name.encode()).hexdigest()
+    n = urllib.parse.quote(name)
+    return f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{n}/{width}px-{n}"
+
+
 def commons_file_url(title):
-    if not title.startswith("File:"):
-        title = "File:" + title
-    r = commons_api({"titles": title, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 2400})
-    page = next(iter(r["query"]["pages"].values()))
-    info = page["imageinfo"][0]
-    meta = info.get("extmetadata", {})
-    lic = meta.get("LicenseShortName", {}).get("value", "?")
-    artist = meta.get("Artist", {}).get("value", "?")
-    return info.get("thumburl") or info["url"], f"{title} · {lic} · {artist}"
+    # No API call: the API rate-limits shared cloud addresses. Licences are kept in the manifest.
+    name = title[5:] if title.startswith("File:") else title
+    return commons_thumb(name), f"File:{name}"
 
 
 def main(d):
@@ -44,9 +47,12 @@ def main(d):
     for s in m["shots"]:
         out = os.path.join(d, s["image"])
         src = s["source"]
-        if os.path.exists(out):
+        if os.path.exists(out) and os.path.getsize(out) > 0:
             continue
         try:
+            if src.startswith("todo:"):
+                notes.append(f"{s['image']}: {src[5:]}")
+                continue
             if src.startswith("page:"):
                 notes.append(f"{s['image']}: open {src[5:]} and put its image link in 'source'")
                 continue
@@ -62,8 +68,10 @@ def main(d):
                 notes.append(f"{s['image']}: picked {credit}  (CHECK it is really the artist)")
             else:
                 url, credit = src, src
-            open(out, "wb").write(get(url))
+            data = get(url)  # download first, so a failure never leaves an empty file behind
+            open(out, "wb").write(data)
             print("ok ", s["image"], credit[:120])
+            time.sleep(2)
         except Exception as e:
             notes.append(f"{s['image']}: failed ({e}) from {src}")
     for n in notes:

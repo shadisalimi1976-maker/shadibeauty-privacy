@@ -17,7 +17,9 @@
    "source": "commons-file:Charles_Hossein_Zenderoudi.jpg",
    "what": "Portrait: File:Charles_Hossein_Zenderoudi.jpg",
    "line": "Hossein Zenderoudi was born in Tehran in 1937.",
-   "move": "push"
+   "move": "push",
+   "licence": "Public domain (Ettelaat yearbook, 1969) · Wikimedia Commons",
+   "checked": "2026-12-10: yes, young Zenderoudi"
   },
   {
    "image": "img/03.jpg",
