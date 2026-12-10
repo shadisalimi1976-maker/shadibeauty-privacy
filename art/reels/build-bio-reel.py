@@ -21,6 +21,7 @@ Manifest:
     ...
   ]
 }
+Optional "label": shorter on-screen name; "label_box": true puts a soft dark band behind it (light works).
 Optional "durations": [2.3, 3.6, ...] fixes each shot length by hand.
 move: auto | pan_lr | pan_rl | pan_tb | pan_bt | push | pull
 """
@@ -69,7 +70,7 @@ def voice_durations(voice, n):
     return [bounds[i + 1] - bounds[i] for i in range(n)]
 
 
-def shot_clip(img, dur, move, out, label=None):
+def shot_clip(img, dur, move, out, label=None, box=False):
     iw, ih = probe_size(img)
     # work at 2x and scale down at the end: smooth sub-pixel motion
     SW, SH = W * 2, H * 2
@@ -95,6 +96,8 @@ def shot_clip(img, dur, move, out, label=None):
     vf += f",scale={W}:{H}:flags=lanczos,setsar=1,fps={FPS},format=yuv420p"
     if label:
         name, years = label
+        if box:  # light artwork: a soft dark band so the white name stays readable
+            vf += ",drawbox=x=0:y=ih*0.77:w=iw:h=ih*0.115:color=black@0.38:t=fill"
         vf += (f",drawtext=fontfile={FONT}:text='{name}':fontcolor=0xF3EEE4:fontsize=74:"
                f"x=(w-tw)/2:y=h*0.80:alpha='min(1,max(0,(t-0.4)/0.6))':"
                f"shadowcolor=black@0.75:shadowx=2:shadowy=2,"
@@ -131,8 +134,9 @@ def main():
     for i, (s, d) in enumerate(zip(shots, durs)):
         c = os.path.join(tmp, f"c{i}.mp4")
         clen = d + (XF if i < len(shots) - 1 else 0)
-        label = (m["name"], m["years"]) if i == m.get("name_shot", 2) else None
-        shot_clip(os.path.join(base, s["image"]), clen, s.get("move", "auto"), c, label)
+        label = (m.get("label", m["name"]), m["years"]) if i == m.get("name_shot", 2) else None
+        shot_clip(os.path.join(base, s["image"]), clen, s.get("move", "auto"), c, label,
+                  box=bool(label and m.get("label_box")))
         clips.append((c, clen))
     # dissolve chain
     inputs, fc, prev, t = [], [], "0:v", 0.0
