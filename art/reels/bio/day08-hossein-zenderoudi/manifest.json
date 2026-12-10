@@ -2,7 +2,7 @@
  "name": "Hossein Zenderoudi",
  "years": "b. 1937",
  "rights": "living artist: camera and light motion only",
- "credit": "© Charles Hossein Zenderoudi · artworks courtesy Christie's · portrait from the Ettelaat yearbook, 1969, public domain via Wikimedia Commons",
+ "credit": "© Charles Hossein Zenderoudi · artworks courtesy Christie's · portrait: photographer unknown, please tag them if you know",
  "name_shot": 1,
  "shots": [
   {
@@ -14,12 +14,11 @@
   },
   {
    "image": "img/02.jpg",
-   "source": "commons-file:Charles_Hossein_Zenderoudi.jpg",
-   "what": "Portrait: File:Charles_Hossein_Zenderoudi.jpg",
+   "source": "shadi:Shadi's photo of Zenderoudi (cut from day08-hossein-zenderoudi.mp4 at 4 s)",
+   "what": "Zenderoudi today, in a white cap (photo supplied by Shadi)",
    "line": "Hossein Zenderoudi was born in Tehran in 1937.",
    "move": "push",
-   "licence": "Public domain (Ettelaat yearbook, 1969) · Wikimedia Commons",
-   "checked": "2026-12-10: yes, young Zenderoudi"
+   "checked": "2026-12-10: yes, Zenderoudi"
   },
   {
    "image": "img/03.jpg",
@@ -63,5 +62,6 @@
    "line": "In 2008, his painting Tchaar-Bagh sold for 1.6 million dollars at Christie's Dubai.",
    "move": "pull"
   }
- ]
+ ],
+ "label_box": true
 }

@@ -2,7 +2,7 @@
  "name": "Sohrab Sepehri",
  "years": "1928 – 1980",
  "rights": "estate: camera and light motion only",
- "credit": "© Estate of Sohrab Sepehri · artworks courtesy Christie's · portrait 1975, public domain via Wikimedia Commons",
+ "credit": "© Estate of Sohrab Sepehri · artworks courtesy Christie's · studio photo: photographer unknown, please tag them if you know",
  "voice": "voice/day06-sohrab-sepehri-voice-mix.m4a",
  "durations": [
   3.367,
@@ -32,12 +32,11 @@
   },
   {
    "image": "img/03.jpg",
-   "source": "commons-file:Sohrab_Sepehri_(1975).jpg",
-   "what": "Photo of Sepehri, 1975: File:Sohrab_Sepehri_(1975).jpg",
+   "source": "shadi:Shadi's photo of Sepehri in his studio (cut from day06-sohrab-sepehri-voice.mp4 at 9 s)",
+   "what": "Sepehri in his studio in front of a tree painting (photo supplied by Shadi)",
    "line": "He grew up in Kashan, at the edge of the desert.",
-   "move": "push",
-   "licence": "Public domain · Wikimedia Commons",
-   "checked": "2026-12-10: yes, Sohrab Sepehri"
+   "move": "pan_lr",
+   "checked": "2026-12-10: yes, Sepehri"
   },
   {
    "image": "img/04.jpg",
@@ -74,5 +73,6 @@
    "line": "His trees still stand, quiet, like him.",
    "move": "pull"
   }
- ]
+ ],
+ "label_box": true
 }

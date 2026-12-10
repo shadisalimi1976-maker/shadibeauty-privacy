@@ -2,7 +2,7 @@
  "name": "Marcos Grigorian",
  "years": "1925 – 2007",
  "rights": "estate: camera and light motion only",
- "credit": "© Estate of Marcos Grigorian · images courtesy Christie's",
+ "credit": "© Estate of Marcos Grigorian · artworks courtesy Christie's · portrait via HICHAA Gallery, photographer unknown, please tag them if you know",
  "name_shot": 1,
  "shots": [
   {
@@ -14,10 +14,12 @@
   },
   {
    "image": "img/02.jpg",
-   "source": "commons:Marcos Grigorian",
-   "what": "Untitled (Self-Portrait), Christie's (no free photo of Grigorian on Wikimedia Commons)",
+   "source": "https://www.hichaa.com/wp-content/uploads/2022/11/1-5.jpg",
+   "what": "Black-and-white photo of Grigorian (HICHAA Gallery artist page; photographer unknown)",
    "line": "Marcos Grigorian was born in 1925 to an Armenian family, and grew up in Iran.",
-   "move": "push"
+   "move": "push",
+   "page": "https://www.hichaa.com/en/artists/marko-grigorian/",
+   "checked": "2026-12-10: captioned as Grigorian by HICHAA Gallery"
   },
   {
    "image": "img/03.jpg",
@@ -61,5 +63,6 @@
    "line": "In 1993 he founded a museum in Yerevan, mostly from his own collection.",
    "move": "pull"
   }
- ]
+ ],
+ "label_box": true
 }
