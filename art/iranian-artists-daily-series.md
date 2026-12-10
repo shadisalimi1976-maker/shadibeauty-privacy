@@ -345,7 +345,7 @@ Grade: warm ochre, deep red and indigo, taken from the works.
 
 **Caption:**
 Letters that stopped being words.
-Hossein Zenderoudi, born in Tehran in 1937, is one of the founders of the Saqqakhaneh movement. He took the talismans, prayer scripts and shrine imagery of his childhood and turned them into modern painting.
+Hossein Zenderoudi, born in Tehran in 1937, is one of the founders of the Saqqakhaneh movement. He took the talismans, prayer scripts and shrine imagery of Shia folk art and turned them into modern painting.
 In 1961 he moved to Paris, where he still works. His work is in MoMA, the Centre Pompidou and the British Museum.
 In 2008 his painting Tchaar-Bagh sold for $1.6 million at Christie's Dubai, at the time a world record for any Iranian artist at auction.
 Day 8 of 30 · Masters of Modern Iranian Art. This week: Saqqakhaneh and the 60s. Tomorrow: Faramarz Pilaram.
