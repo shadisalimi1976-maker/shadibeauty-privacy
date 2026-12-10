@@ -351,3 +351,39 @@ In 2008 his painting Tchaar-Bagh sold for $1.6 million at Christie's Dubai, at t
 Day 8 of 30 · Masters of Modern Iranian Art. This week: Saqqakhaneh and the 60s. Tomorrow: Faramarz Pilaram.
 © Charles Hossein Zenderoudi · images courtesy MoMA, Centre Pompidou, British Museum and Christie's.
 #iranianart #saqqakhaneh #zenderoudi
+
+---
+
+### Voiceovers with biography (Shadi records, English, ~25 s, one line per shot)
+
+Edit rule from Shadi (10 Dec): every image full screen, no small framed pictures on blurred backgrounds, slow pans across the whole work, soft dissolves, shot length follows her voice.
+
+**Day 8 · Hossein Zenderoudi**
+1. Letters that stopped being words.
+2. Hossein Zenderoudi was born in Tehran in 1937.
+3. In the 1950s he studied painting and calligraphy at the Tehran College of Decorative Arts.
+4. He became one of the founders of the Saqqakhaneh movement.
+5. He took prayer scripts and talismans from Shia folk art and made them modern.
+6. In 1961 he moved to Paris, where he still works.
+7. His work is in MoMA, the Centre Pompidou and the British Museum.
+8. In 2008, his painting Tchaar-Bagh sold for 1.6 million dollars at Christie's Dubai.
+
+**Day 4 · Marcos Grigorian**
+1. He stopped painting the village wall and put the wall on the canvas.
+2. Marcos Grigorian was born in 1925 to an Armenian family, and grew up in Iran.
+3. He studied art in Rome, then came back to Tehran and opened Galerie Esthétique.
+4. In 1958 he organised the first Tehran Biennial.
+5. His Earthworks used kahgel, the mud and straw of Iranian village houses.
+6. He was one of the first artists in Iran to work with the earth itself.
+7. His work is in MoMA and the Met.
+8. In 1993 he founded a museum in Yerevan, mostly from his own collection.
+
+**Day 5 · Behjat Sadr**
+1. She poured the paint, then carved it with a knife.
+2. Behjat Sadr was born in Arak in 1924.
+3. She studied in Tehran, then in Rome and Naples.
+4. Italy turned her to abstraction. In 1956 she showed at the Venice Biennale.
+5. Back home, she taught at the University of Tehran for almost twenty years.
+6. From 1980 she lived in Paris.
+7. In 2009 she died swimming in the sea off Corsica. She had written that she wanted to die at sea.
+8. Today her work is in the Centre Pompidou.
