@@ -58,10 +58,11 @@
   },
   {
    "image": "img/08.jpg",
-   "source": "page:https://www.centrepompidou.fr/en/ressources/oeuvre/cGbB7eX",
+   "source": "https://www.centrepompidou.fr/media/picture/47/77/4777756481b0deb33624e8dd63d4890a/thumb_large.jpg",
    "what": "Untitled, 1974, Centre Pompidou (centrepompidou.fr/en/ressources/oeuvre/cGbB7eX: take the image link from the page)",
    "line": "Today her work is in the Centre Pompidou.",
-   "move": "pull"
+   "move": "pull",
+   "page": "https://www.centrepompidou.fr/en/ressources/oeuvre/cGbB7eX"
   }
  ]
 }

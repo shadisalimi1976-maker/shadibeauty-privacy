@@ -7,6 +7,15 @@ That session ran on the "MARKETING SKILL IN CLAUDE" environment, which blocks ch
 wikimedia.org, and the request to open them was refused. Start the next session on the
 **"shadibeauty-privacy"** environment (open internet). Everything else is ready.
 
+## Fourth run (10 Dec 2026, same day): images fetched, videos built
+- Christie's answered later the same day with a plain download (curl, no custom user agent). Python with the
+  custom user agent still hung, so fetch Christie's images with curl if this happens again.
+- All 48 images checked by eye. Changes: Monir shot 2 = Pentagon (Christie's 2016) as a stand-in until a press
+  portrait arrives; Grigorian shot 2 = his Self-Portrait, shot 4 = The Time Machine (2008); Zenderoudi shot 7
+  link fixed; Behjat Sadr shot 8 = Pompidou image (only 800 px wide, a little soft on screen).
+- Built: reels/dayNN-<artist>-bio.mp4 + -bio-cover.jpg + -bio-caption.txt. Sepehri uses her voice; the other
+  five are timed from the words, so they are timing guides: record the voice and rebuild with --voice.
+
 ## Third session (10 Dec 2026, "shadibeauty-privacy" environment): what happened
 - Christie's still does not send its lot images to cloud sessions: the image server drops the connection
   (python, curl and a real Chromium all fail; the christies.com home page itself loads). It is the site
