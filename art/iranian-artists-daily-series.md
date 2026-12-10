@@ -321,3 +321,33 @@ Which one would you hang at home? Tell me in the comments.
 Day 7 of 30 · Masters of Modern Iranian Art. Next week: Saqqakhaneh and the 60s, starting with Hossein Zenderoudi.
 Kamal-ol-Molk images: public domain via Wikimedia Commons. All other works © the artists and their estates. Heech image via Kiana Mirdamadi's essay on Tanavoli. Sepehri painting photographed by @artdxb1975.
 #iranianart #modernart #persianart
+
+---
+
+### Day 8 · Hossein Zenderoudi (living artist: camera and light motion only)
+
+Facts checked 10 Dec 2026: Wikipedia (sourced to Centre Pompidou, MoMA, Payvand/Tavoos), Christie's press release of 1 May 2008, zenderoudi.com.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of letters and numbers in *K+L+32+H+4. Mon père et moi*, 1962 · moma.org/collection/works/36253 · © Charles Hossein Zenderoudi, courtesy MoMA | `extreme slow push-in over the dense letters, a soft line of light drifts across, nothing else moves` |
+| 2 | The same work, full frame · MoMA | `slow dolly back, soft parallax, warm gallery light` |
+| 3 | Portrait photo of Zenderoudi · Wikimedia Commons, File:Charles_Hossein_Zenderoudi.jpg (check its licence line and credit it) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Who is this Hossein the world is crazy about?*, 1958, linocut on linen · British Museum collection page · © the artist | `slow vertical pan down the print, light grazes the linen` |
+| 5 | *Tchaar-Bagh* · Christie's Dubai, 30 April 2008, lot 59 (lot page or press image) · © the artist, courtesy Christie's | `slow lateral slide, colours glow as the light passes` |
+| 6 | *Miuz Skfe*, 1971 · centrepompidou.fr/fr/ressources/oeuvre/c4by8eb · © the artist, courtesy Centre Pompidou | `slow drift right, light sweep across the canvas` |
+| 7 | Close crop of a single letterform from *Miuz Skfe* | `slow push-in` |
+| 8 | *Tchaar-Bagh*, wide | `slow pull-back, hold` |
+
+On-screen (shot 3 only): Hossein Zenderoudi · b. 1937
+Music: slow tar with a light tombak pulse, hypnotic and repetitive like written letters.
+Grade: warm ochre, deep red and indigo, taken from the works.
+
+**Caption:**
+Letters that stopped being words.
+Hossein Zenderoudi, born in Tehran in 1937, is one of the founders of the Saqqakhaneh movement. He took the talismans, prayer scripts and shrine imagery of his childhood and turned them into modern painting.
+In 1961 he moved to Paris, where he still works. His work is in MoMA, the Centre Pompidou and the British Museum.
+In 2008 his painting Tchaar-Bagh sold for $1.6 million at Christie's Dubai, at the time a world record for any Iranian artist at auction.
+Day 8 of 30 · Masters of Modern Iranian Art. This week: Saqqakhaneh and the 60s. Tomorrow: Faramarz Pilaram.
+© Charles Hossein Zenderoudi · images courtesy MoMA, Centre Pompidou, British Museum and Christie's.
+#iranianart #saqqakhaneh #zenderoudi
