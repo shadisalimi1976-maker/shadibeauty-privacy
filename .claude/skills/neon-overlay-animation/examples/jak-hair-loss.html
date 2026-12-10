@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:V;src:url(fonts/vazirmatn-arabic-400-normal.woff2);font-weight:400}
+@font-face{font-family:V;src:url(fonts/vazirmatn-arabic-700-normal.woff2);font-weight:700}
+@font-face{font-family:V;src:url(fonts/vazirmatn-arabic-900-normal.woff2);font-weight:900}
+@font-face{font-family:V;src:url(fonts/vazirmatn-latin-400-normal.woff2);font-weight:400;unicode-range:U+0000-00FF,U+2013-2026,U+2190-21FF,U+2713,U+2715}
+@font-face{font-family:V;src:url(fonts/vazirmatn-latin-700-normal.woff2);font-weight:700;unicode-range:U+0000-00FF,U+2013-2026,U+2190-21FF,U+2713,U+2715}
+@font-face{font-family:V;src:url(fonts/vazirmatn-latin-900-normal.woff2);font-weight:900;unicode-range:U+0000-00FF,U+2013-2026,U+2190-21FF,U+2713,U+2715}
+html,body{margin:0;background:#000}
+canvas{display:block}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');
+const W=1080,H=1920,TQ='#2EE6D6',YL='#FFD21F',RD='#FF4D5E',WH='#F4F7F7';
+const CY=1230; // centre of the graphics zone (upper part of frame stays free for her face)
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=cl(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
+const back=t=>{t=cl(t);const s=1.70158;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2)};
+const prog=(t,a,b)=>cl((t-a)/(b-a));
+function glow(col,b){x.shadowColor=col;x.shadowBlur=b}
+function noGlow(){x.shadowBlur=0}
+function txt(s,X,Y,size,col,w=700,al='center',a=1){
+  x.save();x.globalAlpha*=a;x.font=`${w} ${size}px V`;x.fillStyle=col;x.textAlign=al;x.textBaseline='middle';
+  x.direction='rtl';glow(col,18);x.fillText(s,X,Y);x.restore();}
+function ltxt(s,X,Y,size,col,w=700,al='center',a=1){
+  x.save();x.globalAlpha*=a;x.font=`${w} ${size}px V`;x.fillStyle=col;x.textAlign=al;x.textBaseline='middle';
+  x.direction='ltr';glow(col,14);x.fillText(s,X,Y);x.restore();}
+function rr(X,Y,w,h,r){x.beginPath();x.roundRect(X,Y,w,h,r)}
+function glass(X,Y,w,h,a=1,border=TQ){
+  x.save();x.globalAlpha*=a;rr(X,Y,w,h,34);
+  const g=x.createLinearGradient(X,Y,X+w,Y+h);g.addColorStop(0,'rgba(46,230,214,.16)');g.addColorStop(1,'rgba(46,230,214,.04)');
+  x.fillStyle=g;x.fill();glow(border,24);x.lineWidth=3;x.strokeStyle=border;x.stroke();x.restore();}
+function pill(X,Y,w,h,col,label,a=1){ // capsule tag
+  x.save();x.globalAlpha*=a;rr(X-w/2,Y-h/2,w,h,h/2);x.fillStyle=col;glow(col,30);x.fill();x.restore();
+  txt(label,X,Y+3,h*.5,'#000',900,'center',a);}
+// soft perspective grid at the bottom for depth
+function grid(t,a=.35){
+  x.save();x.globalAlpha=a;x.strokeStyle=TQ;x.lineWidth=1.5;glow(TQ,8);
+  const hy=1560,by=1920;
+  for(let i=-12;i<=12;i++){x.beginPath();x.moveTo(W/2+i*20,hy);x.lineTo(W/2+i*170,by);x.stroke();}
+  for(let k=0;k<8;k++){const f=((k+t*.6)%8)/8;const y=hy+(by-hy)*f*f;x.globalAlpha=a*f;x.beginPath();x.moveTo(0,y);x.lineTo(W,y);x.stroke();}
+  x.restore();}
+
+// ---------- hair follicle drawing ----------
+function follicle(X,Y,s,health,glowCol,strandLen){
+  // health 0..1 ; strandLen 0..1
+  x.save();x.translate(X,Y);x.scale(s,s);
+  // skin line
+  x.strokeStyle='rgba(244,247,247,.35)';x.lineWidth=3;x.beginPath();x.moveTo(-230,-170);x.lineTo(230,-170);x.stroke();
+  // sheath
+  glow(glowCol,30*health+6);x.strokeStyle=glowCol;x.lineWidth=7;x.globalAlpha=.35+.65*health;
+  x.beginPath();x.moveTo(-40,-170);x.bezierCurveTo(-44,-40,-80,40,-78,110);
+  x.bezierCurveTo(-76,190,76,190,78,110);x.bezierCurveTo(80,40,44,-40,40,-170);x.stroke();
+  // bulb
+  const g=x.createRadialGradient(0,120,6,0,120,80);g.addColorStop(0,glowCol);g.addColorStop(1,'rgba(0,0,0,0)');
+  x.fillStyle=g;x.globalAlpha=.25+.75*health;x.beginPath();x.arc(0,120,80,0,7);x.fill();
+  // strand
+  const L=60+420*strandLen;x.globalAlpha=1;x.lineCap='round';
+  x.strokeStyle=health>.5?WH:'rgba(244,247,247,.5)';glow(WH,12*health);x.lineWidth=10*(.5+.5*health);
+  x.beginPath();x.moveTo(0,110);x.quadraticCurveTo(10,-170-L*.5,-20+Math.sin(L*.01)*10,-170-L);x.stroke();
+  x.restore();}
+function immune(X,Y,r,t,col=RD,a=1){ // spiky immune cell
+  x.save();x.globalAlpha*=a;x.translate(X,Y);x.rotate(t*1.5);glow(col,25);x.fillStyle=col;x.strokeStyle=col;x.lineWidth=5;
+  for(let i=0;i<10;i++){const an=i/10*6.283;x.beginPath();x.moveTo(Math.cos(an)*r,Math.sin(an)*r);x.lineTo(Math.cos(an)*r*1.45,Math.sin(an)*r*1.45);x.stroke();
+    x.beginPath();x.arc(Math.cos(an)*r*1.5,Math.sin(an)*r*1.5,6,0,7);x.fill();}
+  x.globalAlpha*=.85;x.beginPath();x.arc(0,0,r,0,7);x.fill();
+  x.fillStyle='rgba(0,0,0,.45)';x.beginPath();x.arc(r*.2,-r*.15,r*.45,0,7);x.fill();x.restore();}
+function capsule(X,Y,ang,s,a=1){
+  x.save();x.globalAlpha*=a;x.translate(X,Y);x.rotate(ang);x.scale(s,s);glow(YL,30);
+  rr(-90,-38,90,76,38);x.fillStyle=YL;x.fill();
+  x.beginPath();x.roundRect(0,-38,90,76,[0,38,38,0]);x.fillStyle=WH;x.fill();
+  x.fillStyle='rgba(255,255,255,.5)';rr(-70,-26,140,12,6);x.fill();x.restore();}
+function check(X,Y,p,col=TQ,sz=1){
+  x.save();x.translate(X,Y);x.scale(sz,sz);glow(col,20);x.strokeStyle=col;x.lineWidth=9;x.lineCap='round';x.lineJoin='round';
+  x.beginPath();x.arc(0,0,38,0,6.283*ease(p));x.stroke();
+  const q=prog(p,.45,1);if(q>0){x.beginPath();x.moveTo(-17,2);
+    if(q<.4){x.lineTo(-17+13*q/.4,2+13*q/.4);}else{x.lineTo(-4,15);x.lineTo(-4+24*(q-.4)/.6,15-30*(q-.4)/.6);}x.stroke();}
+  x.restore();}
+function bolt(x1,y1,x2,y2,seed,col){
+  x.save();glow(col,25);x.strokeStyle=col;x.lineWidth=4;x.beginPath();x.moveTo(x1,y1);
+  for(let i=1;i<6;i++){const f=i/6;x.lineTo(x1+(x2-x1)*f+Math.sin(seed*7+i*3)*18,y1+(y2-y1)*f+Math.cos(seed*5+i*2)*18);}x.lineTo(x2,y2);x.stroke();x.restore();}
+
+// ---------- scenes ----------
+const S={};
+// 1 hook: hairline moving back
+S.hook={d:3.5,f(t){
+  grid(t);
+  const X=W/2,Y=CY+40,p=ease(prog(t,.3,2.4));
+  x.save();glow(TQ,25);x.strokeStyle=TQ;x.lineWidth=6;
+  // head outline (front view, forehead)
+  x.beginPath();x.ellipse(X,Y,230,300,0,Math.PI*1.03,Math.PI*1.97+.001,false);x.stroke();
+  x.beginPath();x.moveTo(X-228,Y+20);x.quadraticCurveTo(X-230,Y+260,X,Y+330);x.quadraticCurveTo(X+230,Y+260,X+228,Y+20);x.stroke();
+  // brows
+  x.strokeStyle=WH;x.lineWidth=7;glow(WH,10);
+  [[-1],[1]].forEach(([k])=>{x.beginPath();x.moveTo(X+k*40,Y+40);x.quadraticCurveTo(X+k*95,Y+15,X+k*150,Y+40);x.stroke();});
+  x.restore();
+  // hairline: original (dashed yellow ghost) and receding current
+  const base=Y-150, now=base-85*p;
+  x.save();x.setLineDash([14,12]);x.strokeStyle=YL;x.lineWidth=4;x.globalAlpha=prog(t,.6,1)*.9;glow(YL,15);
+  x.beginPath();x.moveTo(X-215,base+60);x.quadraticCurveTo(X,base-30,X+215,base+60);x.stroke();x.restore();
+  // strands above current hairline
+  x.save();x.strokeStyle=WH;x.lineWidth=4;glow(WH,8);x.lineCap='round';
+  for(let i=0;i<46;i++){const f=i/45,hx=X-200+400*f;const arc=Math.pow(2*f-1,2);const hy=now+60*arc-30*(1-arc);
+    if(hy<Y-275+Math.abs(hx-X)*.25)continue;
+    x.globalAlpha=.9;x.beginPath();x.moveTo(hx,hy);x.lineTo(hx+(f-.5)*30,hy-70);x.stroke();}
+  x.restore();
+  // fallen strands drifting down
+  for(let i=0;i<7;i++){const st=.5+i*.22,q=prog(t,st,st+1.6);if(q<=0||q>=1)continue;
+    const hx=X-170+i*55,hy=base+20+q*420;x.save();x.globalAlpha=1-q;x.strokeStyle=WH;x.lineWidth=3;x.translate(hx,hy);x.rotate(q*2+i);
+    x.beginPath();x.moveTo(-25,0);x.quadraticCurveTo(0,-14,25,0);x.stroke();x.restore();}
+  // arrow up showing recession
+  const a=prog(t,1,1.5);x.save();x.globalAlpha=a;glow(YL,20);x.strokeStyle=YL;x.fillStyle=YL;x.lineWidth=6;
+  x.beginPath();x.moveTo(X+300,base+40);x.lineTo(X+300,now-10);x.stroke();
+  x.beginPath();x.moveTo(X+282,now+10);x.lineTo(X+300,now-25);x.lineTo(X+318,now+10);x.fill();x.restore();
+  const q=back(prog(t,2.2,2.7));
+  x.save();x.translate(W/2,CY+470);x.scale(q,q);txt('راه برگشت نداره؟',0,0,78,WH,900);x.restore();
+}};
+// 2 immune attack
+S.attack={d:4.5,f(t){
+  grid(t,.25);
+  const h=1-.75*ease(prog(t,1.4,3.6));
+  follicle(W/2,CY+60,1.1,h,h>.5?TQ:RD,.6-.45*ease(prog(t,1.6,3.8)));
+  for(let i=0;i<5;i++){const st=.2+i*.25;const q=ease(prog(t,st,st+1.4));const an=-.4+i*.7+Math.PI*.15;
+    const R=520-370*q;const ix=W/2+Math.cos(an)*R*(i%2?1:-1),iy=CY+150+Math.sin(an)*R*.4;
+    immune(ix,iy,30,t+i,RD,prog(t,st,st+.3));
+    if(q>.95){const fl=(t*8+i)%1;x.save();x.globalAlpha=.6*(1-fl);glow(RD,40);x.strokeStyle=RD;x.lineWidth=4;x.beginPath();x.arc(ix,iy,40+fl*70,0,7);x.stroke();x.restore();}}
+  txt('سیستم ایمنی',W/2,CY-470,62,RD,900,'center',prog(t,.5,.9));
+  txt('اشتباهی به ریشه حمله می‌کنه',W/2,CY-385,48,WH,700,'center',prog(t,.9,1.3));
+  txt('فولیکول مو',W/2,CY+380,54,TQ,900,'center',prog(t,1,1.4));
+}};
+// 3 JAK = electric wire
+S.wire={d:4.5,f(t){
+  grid(t,.25);
+  const x1=170,x2=880,y=CY;
+  immune(x1,y,46,t,RD,prog(t,0,.3));
+  follicle(x2,y+40,.75,.55,TQ,.6);
+  const p=ease(prog(t,.3,1.2));
+  x.save();glow(YL,30);x.strokeStyle=YL;x.lineWidth=12;x.lineCap='round';
+  x.beginPath();x.moveTo(x1+70,y);x.lineTo(x1+70+(x2-60-x1-70)*p,y);x.stroke();x.restore();
+  if(t>1.2){for(let k=0;k<4;k++){const f=((t-1.2)*.9+k*.25)%1;const px=x1+70+(x2-60-x1-70)*f;
+      x.save();glow(WH,40);x.fillStyle=WH;x.beginPath();x.arc(px,y,16,0,7);x.fill();x.restore();
+      bolt(px-40,y,px+20,y,t*10+k,YL);}
+    const hit=((t-1.2)*3.6)%1;x.save();x.globalAlpha=1-hit;glow(RD,40);x.strokeStyle=RD;x.lineWidth=5;x.beginPath();x.arc(x2,y+120,40+hit*60,0,7);x.stroke();x.restore();}
+  x.save();x.globalAlpha=prog(t,.9,1.3);pill(W/2-20,y-120,230,96,YL,'');x.restore();
+  ltxt('JAK',W/2-20,y-117,60,'#000',900,'center',prog(t,.9,1.3));
+  txt('پیام حمله رو به ریشه می‌رسونه',W/2,y+300,54,WH,700,'center',prog(t,1.6,2));
+}};
+// 4 inhibitor cuts the wire, follicle breathes
+S.cut={d:5,f(t){
+  grid(t,.25);
+  const x1=170,x2=880,y=CY,mid=W/2-20,gap=70*ease(prog(t,1.1,1.5));
+  immune(x1,y,46,t,RD,1-.5*prog(t,1.5,2.5));
+  const heal=ease(prog(t,1.8,4));
+  follicle(x2,y+40,.75,.55+.45*heal,TQ,.6+.4*heal);
+  x.save();glow(YL,30);x.strokeStyle=YL;x.lineWidth=12;x.lineCap='round';
+  x.beginPath();x.moveTo(x1+70,y);x.lineTo(mid-gap,y);x.moveTo(mid+gap,y);x.lineTo(x2-60,y);
+  x.globalAlpha=1-.6*prog(t,1.5,2.2);x.stroke();x.restore();
+  if(t<1.3){for(let k=0;k<3;k++){const f=(t*.9+k*.33)%1;const px=x1+70+(mid-x1-70)*f;x.save();glow(WH,40);x.fillStyle=WH;x.beginPath();x.arc(px,y,14,0,7);x.fill();x.restore();}}
+  else {for(let k=0;k<3;k++){const f=((t*.9+k*.33)%1)*.95;const px=x1+70+(mid-gap-x1-70)*f;x.save();x.globalAlpha=f<.9?1:0;glow(WH,30);x.fillStyle=WH;x.beginPath();x.arc(px,y,12,0,7);x.fill();x.restore();}}
+  // capsule falls in and splits the wire
+  const fp=back(prog(t,.2,1.1));capsule(mid,y-420+420*fp,fp*Math.PI*2,1.1,prog(t,.2,.4));
+  if(t>1.1&&t<1.8){for(let i=0;i<14;i++){const q=prog(t,1.1,1.8),an=i/14*6.283;x.save();x.globalAlpha=1-q;glow(YL,20);x.fillStyle=YL;
+      x.beginPath();x.arc(mid+Math.cos(an)*q*160,y+Math.sin(an)*q*160,7,0,7);x.fill();x.restore();}}
+  // breathing rings around follicle
+  if(heal>0){for(let k=0;k<2;k++){const f=((t*.7)+k*.5)%1;x.save();x.globalAlpha=heal*(1-f)*.7;glow(TQ,30);x.strokeStyle=TQ;x.lineWidth=4;
+      x.beginPath();x.arc(x2,y+130,60+f*120,0,7);x.stroke();x.restore();}}
+  txt('مهارکننده JAK',mid,y-250,60,YL,900,'center',prog(t,1.2,1.6));
+  txt('پیام قطع میشه',mid,y+300,58,WH,700,'center',prog(t,1.6,2));
+  txt('ریشه نفس می‌کشه',mid,y+390,58,TQ,900,'center',prog(t,2.6,3));
+}};
+// 5 drug cards
+S.drugs={d:6,f(t){
+  grid(t,.2);
+  const cards=[
+    ['Olumiant','Baricitinib · Eli Lilly',TQ,'FDA ✓  آلوپسی آره‌آتا'],
+    ['Litfulo','Ritlecitinib · Pfizer',TQ,'FDA ✓  آلوپسی آره‌آتا'],
+    ['Leqselvi','Deuruxolitinib · Sun Pharma',TQ,'FDA ✓  آلوپسی آره‌آتا'],
+    ['Rinvoq','Upadacitinib · AbbVie',YL,'ریزش مو: در بررسی FDA'],
+  ];
+  txt('داروهای خانواده JAK',W/2,780,62,WH,900,'center',prog(t,0,.4));
+  cards.forEach((cd,i)=>{const st=.4+i*.55,q=back(prog(t,st,st+.6)),a=prog(t,st,st+.3);
+    const Y=870+i*205,X=110+(1-q)*400;
+    glass(X,Y,860,175,a,cd[2]);
+    capsule(X+95,Y+88,-.5,.55,a);
+    ltxt(cd[0],X+190,Y+60,58,WH,900,'left',a);
+    ltxt(cd[1],X+190,Y+120,34,'rgba(244,247,247,.75)',400,'left',a);
+    const b=prog(t,st+.6,st+.9);txt(cd[3],X+835,Y+60,32,cd[2],700,'right',b);
+  });
+  txt('* فقط با نسخه و نظر پزشک متخصص',W/2,1720,36,'rgba(244,247,247,.8)',400,'center',prog(t,3,3.4));
+}};
+// 6 warning
+S.warn={d:4,f(t){
+  grid(t,.2);
+  const q=back(prog(t,0,.6));
+  x.save();x.translate(W/2,CY-80);x.scale(q,q);glow(YL,50);x.strokeStyle=YL;x.lineWidth=14;x.lineJoin='round';
+  x.beginPath();x.moveTo(0,-210);x.lineTo(230,180);x.lineTo(-230,180);x.closePath();x.stroke();
+  x.fillStyle=YL;rr(-14,-90,28,170,14);x.fill();x.beginPath();x.arc(0,125,18,0,7);x.fill();x.restore();
+  const pulse=1+.04*Math.sin(t*8);
+  [['مکمل نیست',.8],['بدون نسخه نه',1.3],['برای هر ریزشی نیست',1.8]].forEach(([s,st],i)=>{
+    const a=prog(t,st,st+.3);x.save();x.translate(W/2,CY+200+i*120);x.scale(i===2?pulse:1,i===2?pulse:1);
+    txt('✕  '+s,0,0,60,i===2?YL:WH,900,'center',a);x.restore();});
+}};
+// 7 tests checklist
+S.tests={d:6,f(t){
+  grid(t,.2);
+  txt('قبل از دارو، این آزمایش‌ها:',W/2,790,58,WH,900,'center',prog(t,0,.4));
+  const rows=[['کبد و کلیه','آنزیم‌های کبدی'],['عفونت پنهان','سل و هپاتیت'],['خون','CBC و چربی خون'],['تریکوسکوپی','منشأ التهابی و خودایمنی']];
+  rows.forEach((r,i)=>{const st=.5+i*.9,a=prog(t,st,st+.3),Y=880+i*200;
+    glass(110,Y,860,170,a,i===3?YL:TQ);
+    txt(r[0],870,Y+62,52,WH,900,'right',a);txt(r[1],870,Y+122,34,'rgba(244,247,247,.75)',400,'right',a);
+    if(t>st+.2){x.save();x.globalAlpha=a;check(220,Y+85,prog(t,st+.2,st+.8),i===3?YL:TQ,1.15);x.restore();}
+    // loading ring before the check
+    if(t>st&&t<st+.2){x.save();glow(TQ,15);x.strokeStyle=TQ;x.lineWidth=6;x.beginPath();x.arc(220,Y+85,40,t*10,t*10+2);x.stroke();x.restore();}
+  });
+}};
+// 8 CTA: comment bar typing
+S.cta={d:5,f(t){
+  grid(t,.25);
+  txt('الگوی ریزشت چطوریه؟',W/2,CY-230,72,YL,900,'center',back(prog(t,0,.5)));
+  const a=prog(t,.4,.7);glass(90,CY-80,900,150,a,TQ);
+  const full='جلوی سرم خالی شده و ابروهام...';const n=Math.floor(full.length*prog(t,.8,3));
+  txt(full.slice(0,n)+(Math.floor(t*3)%2?'|':''),930,CY-5,44,WH,700,'right',a);
+  // send button
+  const sp=1+.12*Math.max(0,Math.sin((t-3)*7))*(t>3);x.save();x.globalAlpha=a;x.translate(175,CY-5);x.scale(sp,sp);glow(TQ,30);x.fillStyle=TQ;
+  x.beginPath();x.arc(0,0,48,0,7);x.fill();x.fillStyle='#000';x.beginPath();x.moveTo(-16,-22);x.lineTo(24,0);x.lineTo(-16,22);x.lineTo(-8,0);x.fill();x.restore();
+  txt('کامنت کن، بهت میگم جزو کدوم دسته‌ست',W/2,CY+190,48,WH,700,'center',prog(t,3.2,3.6));
+  // floating hearts
+  for(let i=0;i<6;i++){const st=3.4+i*.2,q=prog(t,st,st+1.4);if(q<=0||q>=1)continue;
+    const hx=200+i*140,hy=CY+520-q*220;x.save();x.globalAlpha=1-q;x.translate(hx,hy);x.scale(1.3,1.3);glow(RD,20);x.fillStyle=RD;
+    x.beginPath();x.moveTo(0,10);x.bezierCurveTo(-25,-10,-12,-30,0,-16);x.bezierCurveTo(12,-30,25,-10,0,10);x.fill();x.restore();}
+}};
+window.SCENES=Object.fromEntries(Object.entries(S).map(([k,v])=>[k,v.d]));
+window.draw=(name,t)=>{x.setTransform(1,0,0,1,0,0);noGlow();x.globalAlpha=1;x.fillStyle='#000';x.fillRect(0,0,W,H);
+  const sc=S[name];x.save();x.globalAlpha=Math.min(1,t/.25,(sc.d-t)/.25+0);S[name].f(t);x.restore();};
+window.ready=document.fonts.load('900 40px V').then(()=>document.fonts.load('700 40px V')).then(()=>document.fonts.load('400 40px V'));
+</script></body></html>

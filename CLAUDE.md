@@ -58,6 +58,7 @@ content in skincare work.
 | Ads | `ads` + `ad-creative` |
 | Influencers / collabs | `influencer-marketing` + `co-marketing` |
 | Long content to cut into reels | `ig-repurpose` |
+| Animations / motion graphics for her script (overlay on her own video) | `neon-overlay-animation` + `ig-reel` + `video-producer` |
 | Art news reels (@artdxb1975) | `ig-reel` + `social` + `content-strategy` + `ig-caption` (art tone; skincare video rules above do not apply; no @shadibeautyy watermark) |
 | Art gallery work | `les-sens-art-scout`, `public-relations`, `events`, `competitor-profiling` (art tone, never skincare) |
 
