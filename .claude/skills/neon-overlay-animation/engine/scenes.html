@@ -258,7 +258,7 @@ S.classad={d:7,f(t){
   txt('«کلاس» رو دایرکت کن',W/2,1693,58,'#000',900,'center',c);
 }};
 window.SCENES=Object.fromEntries(Object.entries(S).map(([k,v])=>[k,v.d]));
-window.draw=(name,t)=>{x.setTransform(1,0,0,1,0,0);noGlow();x.globalAlpha=1;x.fillStyle='#000';x.fillRect(0,0,W,H);
-  const sc=S[name];x.save();x.globalAlpha=Math.min(1,t/.25,(sc.d-t)/.25+0);S[name].f(t);x.restore();};
+window.draw=(name,t,total)=>{x.setTransform(1,0,0,1,0,0);noGlow();x.globalAlpha=1;x.fillStyle='#000';x.fillRect(0,0,W,H);
+  const sc=S[name],T=total||sc.d;x.save();x.globalAlpha=Math.max(0,Math.min(1,t/.25,(T-t)/.25));S[name].f(t);x.restore();};
 window.ready=document.fonts.load('900 40px V').then(()=>document.fonts.load('700 40px V')).then(()=>document.fonts.load('400 40px V'));
 </script></body></html>
