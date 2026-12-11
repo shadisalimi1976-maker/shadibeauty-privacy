@@ -387,3 +387,45 @@ Edit rule from Shadi (10 Dec): every image full screen, no small framed pictures
 6. From 1980 she lived in Paris.
 7. In 2009 she died swimming in the sea off Corsica. She had written that she wanted to die at sea.
 8. Today her work is in the Centre Pompidou.
+
+---
+
+### Day 9 · Faramarz Pilaram (estate: camera and light motion only)
+
+Facts checked 11 Dec 2026: Wikipedia (sourced to Encyclopaedia Iranica, "Pilaram, Faramarz", 2014), MoMA, The Met and Grey Art Gallery collection pages.
+Note: he died in September 1983; some sources say 1982 because of calendar conversion. We use 1983. No auction record could be confirmed, so none is claimed.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the gold and silver calligraphic forms in *Laminations (Les Lames)*, 1962 · moma.org/collection/works/36224 · © Estate of Faramarz Pilaram, courtesy MoMA | `extreme slow push-in over the metallic letterforms, a thin line of light slides across the gold, nothing else moves` |
+| 2 | The same work, full frame · MoMA | `slow dolly back, soft parallax, warm gallery light` |
+| 3 | Portrait photo of Pilaram (Encyclopaedia Iranica entry or a press photo, credited) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Composition*, ca. 1960–63 · metmuseum.org/art/collection/search/817406 · courtesy The Met | `slow vertical pan, light grazes the surface` |
+| 5 | *Simurg*, c. 1961–64 · greyartgallery.nyu.edu/artworks/simurg-2 · courtesy Grey Art Gallery, NYU | `slow lateral slide, colours glow as the light passes` |
+| 6 | *Colt 45*, 1968 · greyartgallery.nyu.edu/artworks/colt-45-2 · courtesy Grey Art Gallery, NYU | `slow drift right, light sweep across the canvas` |
+| 7 | Close crop of one repeated letterform from *Laminations* | `slow push-in` |
+| 8 | *Laminations*, wide | `slow pull-back, hold` |
+
+On-screen (shot 3 only): Faramarz Pilaram · 1937–1983
+Music: slow ney over a soft drone, airy and calligraphic.
+Grade: gold, silver and deep earth tones, taken from the works.
+
+**Caption:**
+Calligraphy he never meant to be read.
+Faramarz Pilaram (1937–1983) was born in Tehran and studied under Mahmoud Farshchian before the Faculty of Decorative Arts at the University of Tehran.
+He was one of the founders of the Saqqakhaneh movement. His work moved from figures to ornament, and then to calligraphy turned into pure rhythm, often in gold and silver.
+In 1964 he helped found Iran Gallery in Tehran, later known as Talar-e Ghandriz, a home for young modern artists.
+Today his work is in MoMA, the Met and the Tehran Museum of Contemporary Art.
+Day 9 of 30 · Masters of Modern Iranian Art. Tomorrow: Sadegh Tabrizi.
+© Estate of Faramarz Pilaram · images courtesy MoMA, The Met and Grey Art Gallery, NYU.
+#iranianart #saqqakhaneh #pilaram
+
+**Voiceover with biography (Shadi records, ~25 s, one line per shot):**
+1. Calligraphy he never meant to be read.
+2. Faramarz Pilaram was born in Tehran in 1937.
+3. As a young man he studied under the master miniaturist Mahmoud Farshchian.
+4. He became one of the founders of the Saqqakhaneh movement.
+5. His letters stopped saying words and became rhythm, often in gold and silver.
+6. In 1964 he helped found Iran Gallery, a home for young modern artists in Tehran.
+7. He died in 1983, only forty-six years old.
+8. Today his work is in MoMA and the Met.
