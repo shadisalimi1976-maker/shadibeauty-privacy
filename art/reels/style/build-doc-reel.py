@@ -27,6 +27,7 @@ import argparse, json, os, re, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance
 
 W, H, FPS, XF = 1080, 1920, 30, 0.5
+LEAD = 0.45   # voice starts this long after its picture starts
 HERE = os.path.dirname(os.path.abspath(__file__))
 F = os.path.join(HERE, "..", "fonts")
 ORANGE = (234, 146, 38)
@@ -209,6 +210,13 @@ def main():
     tmp = tempfile.mkdtemp()
     # timing
     durs = [s.get("dur") or est(s.get("text", "")) for s in segs]
+    lines = {}   # per-segment voice files: the segment lasts as long as its line
+    for i, s in enumerate(segs):
+        if s.get("audio"):
+            path = os.path.join(a.dir, s["audio"])
+            ln = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path]))
+            lines[i] = path
+            durs[i] = ln + LEAD + 0.75 + XF / 2
     if a.voice:
         spoken = [i for i, s in enumerate(segs) if s.get("text")]
         total = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", a.voice]))
@@ -249,7 +257,19 @@ def main():
     out = a.out or os.path.join(a.dir, "..", "..", os.path.basename(os.path.normpath(a.dir)) + "-doc.mp4")
     cmd = ["ffmpeg", "-y"] + inputs
     maps = ["-map", f"[{prev}]"]
-    if a.voice:
+    if lines:
+        starts, acc = [], 0.0
+        for i in range(len(segs)):
+            starts.append(acc); acc += durs[i] - XF
+        parts = []
+        for k, (i, path) in enumerate(sorted(lines.items())):
+            cmd += ["-i", path]
+            ms = int((starts[i] + LEAD) * 1000)
+            fc.append(f"[{len(clips) + k}:a]aresample=48000,adelay={ms}|{ms}[a{k}]")
+            parts.append(f"[a{k}]")
+        fc.append("".join(parts) + f"amix=inputs={len(parts)}:normalize=0,apad,atrim=end={total:.3f}[aout]")
+        maps += ["-map", "[aout]", "-c:a", "aac", "-b:a", "192k"]
+    elif a.voice:
         # voice starts with the first spoken segment; section cards add their own silence
         # by delaying the following voice parts (cut the voice at the pause midpoints)
         cmd += ["-i", a.voice]
