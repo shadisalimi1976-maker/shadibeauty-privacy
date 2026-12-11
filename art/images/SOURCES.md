@@ -1,0 +1,96 @@
+# Image sources and credits · منبع و کردیت عکس‌ها
+
+Page: @artdxb1975 only. Every image below is a real photo of a real work. Camera and light motion only (all are in copyright).
+
+Status 11 Dec 2026: Christie's lot images could not be downloaded from the cloud computer (Christie's blocks it). Open each lot page in a normal browser and save the image, or I download them in the next session. Credit line to use in captions: "Image courtesy Christie's".
+Wikimedia portraits: downloaded into each artist folder (see 00-* files) with the licence noted below.
+
+## Parviz Tanavoli (b.1937) · Day 2 · © Parviz Tanavoli
+
+| File name to save as | Work | Sale | Lot page | Image link |
+|---|---|---|---|---|
+| 01-the-wall-oh-persepolis-1975.jpg | The Wall (Oh, Persepolis), 1975, bronze | Christie's Dubai, 30 Apr 2008, USD 2,841,000 | https://www.christies.com/en/lot/lot-5059487 | https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0076_000(034029).jpg?mode=max |
+| 02-poet-and-cage-2008.jpg | Poet and Cage, 2008, bronze | Christie's Dubai, 27 Apr 2010, USD 1,022,500 | https://www.christies.com/en/lot/lot-5305219 | https://www.christies.com/img/lotimages/2010/DUB/2010_DUB_07893_0051_000(013640).jpg?mode=max |
+| 03-oh-persepolis-ii-1975-2008.jpg | Oh Persepolis II, 1975-2008, bronze | Christie's Dubai, 29 Oct 2013, USD 941,000 | https://www.christies.com/en/lot/lot-5728314 | https://www.christies.com/img/lotimages/2013/DUB/2013_DUB_08064_0013_000(parviz_tanavoli_oh_persepolis_ii120218).jpg?mode=max |
+| 04-farhad-and-shirin.jpg | Farhad and Shirin, bronze on stone base | Christie's Dubai, 27 Apr 2010, USD 386,500 | https://www.christies.com/en/lot/lot-5305229 | https://www.christies.com/img/lotimages/2010/DUB/2010_DUB_07893_0062_000(012905).jpg?mode=max |
+| 05-last-poet-of-iran.jpg | The Last Poet of Iran, oil on canvas | Christie's Dubai, 21 Oct 2014, USD 365,000 | https://www.christies.com/en/lot/lot-5828091 | https://www.christies.com/img/lotimages/2014/DUB/2014_DUB_01233_0081_000(salem_al-dabbagh_jidar_sakhr055211).jpg?mode=max |
+| 06-standing-poet-2006-7.jpg | Standing Poet, 2006-7, bronze | Christie's Dubai, 31 Oct 2007, USD 337,000 | https://www.christies.com/en/lot/lot-4972501 | https://www.christies.com/img/lotimages/2007/DUB/2007_DUB_07477_0128_000(024204).jpg?mode=max |
+| 07-heech-lovers-2007.jpg | Heech Lovers, 2007, bronze | Christie's Dubai, 16 Mar 2016, USD 305,000 | https://www.christies.com/en/lot/lot-5977093 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01241_0023_000(parviz_tanavoli_heech_lovers102122).jpg?mode=max |
+| 08-standing-lovers-heech-2007.jpg | Standing Lovers Heech, 2007, bronze | Christie's London, 25 Oct 2017, GBP 200,000 | https://www.christies.com/en/lot/lot-6098999 | https://www.christies.com/img/lotimages/2017/CKS/2017_CKS_15694_0022_000(ahmed_askalany_thinker052958).jpg?mode=max |
+| 09-poet-in-love-1998-2007.jpg | Poet in Love, 1998-2007, bronze | Christie's Dubai, 30 Oct 2008, USD 242,500 | https://www.christies.com/en/lot/lot-5132341 | https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07674_0061_000(043729).jpg?mode=max |
+
+## Monir Shahroudy Farmanfarmaian (1922–2019) · Day 3 · © Estate of Monir Shahroudy Farmanfarmaian
+
+| File name to save as | Work | Sale | Lot page | Image link |
+|---|---|---|---|---|
+| 01-variations-on-the-hexagon.jpg | Variations on the Hexagon, mirror mosaic | Christie's Dubai, 1 Nov 2026, USD 844,800 | https://www.christies.com/en/lot/lot-6610153 | https://www.christies.com/img/lotimages/2026/DUB/2026_DUB_25379_0008_000(monir_shahroudy_farmanfarmaian_variations_on_the_hexagon_d6610153075440).jpg?mode=max |
+| 02-untitled-1974.jpg | Untitled, 1974, mirror mosaic | Christie's Dubai online, 31 May 2024, USD 201,600 | https://onlineonly.christies.com/sso?ObjectID=22832.4&LotNumber=4 | https://www.christies.com/img/lotimages/2024/DUB/2024_DUB_22832_0004_000(monir_shahroudy_farmanfarmaian_untitled011102).jpg?mode=max |
+| 03-drawing-in-glass-no3.jpg | Drawing in Glass No. 3 | Christie's London, 24 Oct 2018, GBP 150,000 | https://www.christies.com/en/lot/lot-6163371 | https://www.christies.com/img/lotimages/2018/CKS/2018_CKS_15890_0065_000(monir_shahroudy_farmanfarmaian_drawing_in_glass_no_3060100).jpg?mode=max |
+| 04-pentagon.jpg | Pentagon, mirror mosaic, reverse-glass painting, plaster | Christie's Dubai, 18 Oct 2016, USD 150,000 | https://www.christies.com/en/lot/lot-6025015 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0086_000(monir_shahroudy_farmanfarmaian_pentagon071127).jpg?mode=max |
+| 05-untitled-1974-b.jpg | Untitled, 1974, mirror mosaic, glass, reverse glass painting | Christie's London, 31 Oct 2024, GBP 88,200 | https://www.christies.com/en/lot/lot-6504944 | https://www.christies.com/img/lotimages/2024/CKS/2024_CKS_23183_0015_000(monir_shahroudy_farmanfarmaian_untitled060402).jpg?mode=max |
+| 06-mirror-ball.jpg | Mirror Ball, mid-1970s | Christie's Dubai, 18 Oct 2016, USD 87,500 | https://www.christies.com/en/lot/lot-6025014 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0085_000(mirror_ball_monir_shahroudy_farmanfarmaian071114).jpg?mode=max |
+| 07-nonagon-2009.jpg | Nonagon, 2009 | Christie's New York, 26 Feb 2026, USD 82,550 | https://www.christies.com/en/lot/lot-6574007 | https://www.christies.com/img/lotimages/2026/NYR/2026_NYR_24263_0341_000(monir_shahroudy_farmanfarmaian_nonagon_d6574007112720).jpg?mode=max |
+| 08-mirror-ball-b.jpg | Mirror Ball | Christie's London, 2 Nov 2022, GBP 71,820 | https://www.christies.com/en/lot/lot-6395626 | https://www.christies.com/img/lotimages/2022/CKS/2022_CKS_21506_0003_000(monir_shahroudy_farmanfarmaian_mirror_ball052716).jpg?mode=max |
+| 09-untitled-hexagon.jpg | Untitled (Hexagon), mirror and reverse-glass painting | Christie's Dubai online, 16 May 2023, USD 47,880 | https://onlineonly.christies.com/sso?ObjectID=22443.7&LotNumber=7 | https://www.christies.com/img/lotimages/2023/DUB/2023_DUB_22443_0007_000(monir_shahroudy_farmanfarmaian_untitled074847).jpg?mode=max |
+
+## Marcos Grigorian (1925–2007) · Day 4 · © Estate of Marcos Grigorian
+
+| File name to save as | Work | Sale | Lot page | Image link |
+|---|---|---|---|---|
+| 01-sign-of-eternity.jpg | Sign of Eternity, c.1982-88, soil, resin, straw on canvas | Christie's London, 2 Nov 2022, GBP 113,400 | https://www.christies.com/en/lot/lot-6395643 | https://www.christies.com/img/lotimages/2022/CKS/2022_CKS_21506_0021_000(marcos_grigorian_sign_of_eternity052932).jpg?mode=max |
+| 02-abgousht-dizi-1971.jpg | Abgousht Dizi (Traditional Iranian Meal), 1971 | Christie's Dubai, 21 Oct 2014, USD 118,750 | https://www.christies.com/en/lot/lot-5828026 | https://www.christies.com/img/lotimages/2014/DUB/2014_DUB_01233_0016_000(marcos_grigorian_abgousht_dizi052505).jpg?mode=max |
+| 03-quattro-staggioni-1971.jpg | Quatro Staggioni, 1971, mud, straw, resin on burlap | Christie's Dubai, 21 Oct 2014, USD 100,000 | https://www.christies.com/en/lot/lot-5828025 | https://www.christies.com/img/lotimages/2014/DUB/2014_DUB_01233_0015_000(marcos_grigorian_quatro_staggioni052435).jpg?mode=max |
+| 04-desert-earthworks-1972.jpg | Desert (Earthworks series), 1972 | Christie's Dubai, 30 Apr 2008, USD 85,000 | https://www.christies.com/en/lot/lot-5059603 | https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0192_000(034037).jpg?mode=max |
+| 05-earth-work-1979.jpg | Earth Work, 1979 | Christie's Dubai, 26 Oct 2010, USD 68,500 | https://www.christies.com/en/lot/lot-5362237 | https://www.christies.com/img/lotimages/2010/DUB/2010_DUB_07895_0096_000(marcos_grigorian_earth_work082916).jpg?mode=max |
+| 06-time-machine-1954.jpg | The Time Machine, 1954, oil | Christie's Dubai, 30 Oct 2008, USD 56,250 | https://www.christies.com/en/lot/lot-5132433 | https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07674_0153_000(043734).jpg?mode=max |
+| 07-untitled-1980s.jpg | Untitled, c.1980s, mud and glue on canvas | Christie's Dubai, 16 Mar 2016, USD 50,000 | https://www.christies.com/en/lot/lot-5976707 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01242_0137_000(marcos_grigorian_untitled052629).jpg?mode=max |
+| 08-day-and-night-1991.jpg | Day & Night, 1991 | Christie's London, 9 Nov 2023, GBP 35,280 | https://www.christies.com/en/lot/lot-6453596 | https://www.christies.com/img/lotimages/2023/CKS/2023_CKS_22131_0089_000(marcos_grigorian_day_amp_night102712).jpg?mode=max |
+
+## Behjat Sadr (1924–2009) · Day 5 · © Estate of Behjat Sadr
+
+| File name to save as | Work | Sale | Lot page | Image link |
+|---|---|---|---|---|
+| 01-untitled-photocollage.jpg | Untitled, oil and photocollage on paper | Christie's Dubai, 18 Mar 2015, USD 68,750 | https://www.christies.com/en/lot/lot-5875523 | https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01237_0055_000(behjat_sadr_untitled021348).jpg?mode=max |
+| 02-untitled-1970s.jpg | Untitled, c.1970s, oil on paper | Christie's Dubai, 16 Mar 2016, USD 47,500 | https://www.christies.com/en/lot/lot-5976706 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01242_0136_000(behjat_sadr_untitled052555).jpg?mode=max |
+| 03-untitled-metallic.jpg | Untitled, oil, metallic paint, paper collage | Christie's Dubai online, 16 May 2023, USD 40,320 | https://onlineonly.christies.com/sso?ObjectID=22443.56&LotNumber=56 | https://www.christies.com/img/lotimages/2023/DUB/2023_DUB_22443_0056_000(behjat_sadr_untitled075555).jpg?mode=max |
+| 04-untitled-silver-1970s.jpg | Untitled, c.1970s, oil and silver paint on paper | Christie's Dubai, 20 Oct 2015, USD 37,500 | https://www.christies.com/en/lot/lot-5935150 | https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01239_0079_000(behjat_sadr_untitled022326).jpg?mode=max |
+| 05-untitled-1956.jpg | Untitled, 1956, oil on canvas | Christie's Dubai online, 31 May 2024, USD 25,200 | https://onlineonly.christies.com/sso?ObjectID=22832.62&LotNumber=62 | https://www.christies.com/img/lotimages/2024/DUB/2024_DUB_22832_0062_000(behjat_sadr_untitled011957).jpg?mode=max |
+
+## Charles Hossein Zenderoudi (b.1937) · Day 8 · © Charles Hossein Zenderoudi
+
+| File name to save as | Work | Sale | Lot page | Image link |
+|---|---|---|---|---|
+| 01-tchaar-bagh-1981.jpg | Tchaar-Bagh, 1981 | Christie's Dubai, 30 Apr 2008, USD 1,609,000 | https://www.christies.com/en/lot/lot-5059470 | https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0059_000(034028).jpg?mode=max |
+| 02-vav-hwe-1972.jpg | VAV + HWE, 1972 | Christie's Dubai, 30 Apr 2008, USD 601,000 | https://www.christies.com/en/lot/lot-5059468 | https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0057_000(034028).jpg?mode=max |
+| 03-saiee-cetareha-1962.jpg | Saiee Cetareha, 1962, ink, natural pigments, acrylic | Christie's Dubai, 18 Mar 2017, USD 391,500 | https://www.christies.com/en/lot/lot-6061384 | https://www.christies.com/img/lotimages/2017/DUB/2017_DUB_14702_0086_000(charles_hossein_zenderoudi_saiee_cetareha123006).jpg?mode=max |
+| 04-saad-1981.jpg | Saad, 1981, acrylic on canvas | Christie's Dubai, 20 Oct 2015, USD 365,000 | https://www.christies.com/en/lot/lot-5935159 | https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01239_0088_000(charles-hossein_zenderoudi_saad123927).jpg?mode=max |
+| 05-germese-and-sefide-1972.jpg | Germese and Sefide, 1972 | Christie's Dubai, 31 Oct 2007, USD 337,000 | https://www.christies.com/en/lot/lot-4972513 | https://www.christies.com/img/lotimages/2007/DUB/2007_DUB_07477_0140_000(024204).jpg?mode=max |
+| 06-de-chaque-cote-1977.jpg | De chaque cote, les etoiles fusent, 1977 | Christie's Dubai, 18 Oct 2016, USD 307,500 | https://www.christies.com/en/lot/lot-6024951 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0022_000(charles_hossein_zenderoudi_untitled065903).jpg?mode=max |
+| 07-untitled-collage.jpg | Untitled, ink, acrylic, paper collage | Christie's Dubai, 18 Mar 2015, USD 293,000 | https://www.christies.com/en/lot/lot-5875513 | https://www.christies.com/img/lotimages/2015/DUB/2015_DUB_01237_0045_000(charles_hossein_zenderoudi_untitled020432).jpg?mode=max |
+| 08-sahou-fassahah-1984.jpg | Sahou Fassahah, 1984 | Christie's Dubai, 18 Mar 2017, USD 241,500 | https://www.christies.com/en/lot/lot-6061397 | https://www.christies.com/img/lotimages/2017/DUB/2017_DUB_14702_0099_000(charles_hossein_zenderoudi123151).jpg?mode=max |
+| 09-fuji-1981.jpg | Fuji, 1981 | Christie's Dubai, 16 Mar 2016, USD 233,000 | https://www.christies.com/en/lot/lot-5977099 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01241_0029_000(charles_hossein_zenderoudi_fuji102513).jpg?mode=max |
+
+## Faramarz Pilaram (1937–1982) · Day 9 · © Estate of Faramarz Pilaram
+
+| File name to save as | Work | Sale | Lot page | Image link |
+|---|---|---|---|---|
+| 01-untitled-1972-150cm.jpg | Untitled, 1972, oil on canvas, 150 x 150 cm | Christie's Dubai, 30 Apr 2008, USD 385,000 | https://www.christies.com/en/lot/lot-5059510 | https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07665_0099_000(034031).jpg?mode=max |
+| 02-untitled-80x180.jpg | Untitled, oil, ink, metallic paint on canvas | Christie's Dubai, 16 Mar 2016, USD 245,000 | https://www.christies.com/en/lot/lot-5977097 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01241_0027_000(faramarz_pilaram_untitled102410).jpg?mode=max |
+| 03-composition-3.jpg | Untitled (Composition 3), ink, metallic paint, acrylic on paper | Christie's Dubai, 18 Oct 2016, USD 150,000 | https://www.christies.com/en/lot/lot-6024933 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0004_000(faramarz_pilaram_untitled065603).jpg?mode=max |
+| 04-untitled-1972-paris.jpg | Untitled, 1972, Paris | Christie's Dubai, 31 Oct 2007, USD 145,000 | https://www.christies.com/en/lot/lot-4972497 | https://www.christies.com/img/lotimages/2007/DUB/2007_DUB_07477_0124_000(024204).jpg?mode=max |
+| 05-untitled-1968.jpg | Untitled, 1968, oil on canvas | Christie's Dubai, 30 Oct 2008, USD 122,500 | https://www.christies.com/en/lot/lot-5132340 | https://www.christies.com/img/lotimages/2008/DUB/2008_DUB_07674_0060_000(043729).jpg?mode=max |
+| 06-composition-6.jpg | Untitled (Composition 6) | Christie's Dubai, 18 Oct 2016, USD 87,500 | https://www.christies.com/en/lot/lot-6024934 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0005_000(faramarz_pilaram_untitled065611).jpg?mode=max |
+| 07-composition-8.jpg | Untitled (Composition 8) | Christie's Dubai, 18 Oct 2016, USD 62,500 | https://www.christies.com/en/lot/lot-6024935 | https://www.christies.com/img/lotimages/2016/DUB/2016_DUB_01244_0006_000(faramarz_pilaram_untitled065621).jpg?mode=max |
+| 08-untitled-1976.jpg | Untitled, 1976, oil on canvas | Christie's Dubai, 31 Oct 2007, USD 61,000 | https://www.christies.com/en/lot/lot-4972498 | https://www.christies.com/img/lotimages/2007/DUB/2007_DUB_07477_0125_000(024204).jpg?mode=max |
+
+## Portraits from Wikimedia Commons
+
+| Artist | File | Commons page | Credit |
+|---|---|---|---|
+| Zenderoudi | zenderoudi/00-portrait-zenderoudi.jpg | https://commons.wikimedia.org/wiki/File:Charles_Hossein_Zenderoudi.jpg | Wikimedia Commons (check licence line on the page before posting) |
+| Tanavoli | tanavoli/00-portrait-tanavoli.jpg | https://commons.wikimedia.org/wiki/File:Parviz_Tanavoli-پرویز_تناولی-مجسمه_ساز.jpg | Wikimedia Commons |
+| Behjat Sadr | sadr/00-portrait-sadr.jpg | https://commons.wikimedia.org/wiki/File:Behjat_Sadr_(cropped).jpg | Wikimedia Commons |
+| Pilaram | pilaram/00-portrait-pilaram.jpg | https://commons.wikimedia.org/wiki/File:فرامرز_پیلارام_-_سالنامه_روزنامه_اطلاعات،_۱۳۴۸.jpg | Ettela'at yearbook 1969, via Wikimedia Commons |
+| Grigorian (his museum, Yerevan) | grigorian/00-museum-of-the-middle-east-yerevan.jpg | https://commons.wikimedia.org/wiki/File:Near_East_Museum,_Yerevan_1.JPG | Wikimedia Commons |
+| Monir | none on Wikidata yet | | needs a press photo (Guggenheim / Haunch of Venison / Third Line) |
+| Grigorian portrait | none on Wikidata yet | | needs a press photo or Iranica entry photo |
