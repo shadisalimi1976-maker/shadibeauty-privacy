@@ -231,6 +231,32 @@ S.cta={d:5,f(t){
     const hx=200+i*140,hy=CY+520-q*220;x.save();x.globalAlpha=1-q;x.translate(hx,hy);x.scale(1.3,1.3);glow(RD,20);x.fillStyle=RD;
     x.beginPath();x.moveTo(0,10);x.bezierCurveTo(-25,-10,-12,-30,0,-16);x.bezierCurveTo(12,-30,25,-10,0,10);x.fill();x.restore();}
 }};
+
+// 9 closing line, full frame
+S.beauty={d:4,f(t){
+  grid(t,.3);
+  for(let i=0;i<40;i++){const a=i*2.4,r=200+((i*53)%300),q=(t*.15+i*.07)%1;x.save();x.globalAlpha=.6*Math.sin(q*Math.PI);glow(i%3?TQ:YL,20);x.fillStyle=i%3?TQ:YL;
+    x.beginPath();x.arc(W/2+Math.cos(a)*r,960+Math.sin(a)*r*1.6-q*120,3+(i%4),0,7);x.fill();x.restore();}
+  const a=back(prog(t,.2,.8)),b=back(prog(t,.9,1.5));
+  x.save();x.translate(W/2,880);x.scale(a,a);txt('تو زیباتر از اون چیزی هستی',0,0,74,WH,900);x.restore();
+  x.save();x.translate(W/2,1000);x.scale(b,b);txt('که فکر می‌کنی',0,0,90,YL,900);x.restore();
+  const h=prog(t,1.6,2.2);x.save();x.globalAlpha=h;x.translate(W/2,1150);x.scale(2.2,2.2);glow(RD,25);x.fillStyle=RD;
+  x.beginPath();x.moveTo(0,14);x.bezierCurveTo(-30,-10,-15,-36,0,-18);x.bezierCurveTo(15,-36,30,-10,0,14);x.fill();x.restore();
+}};
+// 10 class promo, full frame
+S.classad={d:7,f(t){
+  grid(t,.3);
+  txt('دورهٔ آموزشی شادی بیوتی',W/2,560,46,TQ,700,'center',prog(t,0,.4));
+  const a=back(prog(t,.3,.9));x.save();x.translate(W/2,680);x.scale(a,a);txt('کلاس جامع شناخت مو',0,0,92,YL,900);x.restore();
+  txt('از ساختار مو تا مراقبت و درمان، بر پایهٔ علم روز',W/2,790,40,WH,400,'center',prog(t,.9,1.3));
+  const items=[['ساختار و چرخهٔ رشد مو','structure'],['انواع ریزش مو با عکس واقعی','loss'],['پوست سر، شوره و چربی','scalp'],['مواد شامپو، ماسک و سرم','label'],['درمان‌ها: با پزشک چه بپرسی','doc']];
+  items.forEach(([s],i)=>{const st=1.4+i*.45,q=back(prog(t,st,st+.5)),al=prog(t,st,st+.3),Y=880+i*150;
+    glass(110+(1-q)*300,Y,860,120,al,i%2?YL:TQ);txt(s,920+(1-q)*300,Y+62,46,WH,700,'right',al);
+    if(t>st+.2){x.save();x.globalAlpha=al;check(200+(1-q)*300,Y+60,prog(t,st+.2,st+.7),i%2?YL:TQ,.9);x.restore();}});
+  const c=prog(t,4.2,4.6),pl=1+.05*Math.sin(t*7)*(t>4.6);
+  x.save();x.translate(W/2,1690);x.scale(pl,pl);x.globalAlpha=c;rr(-400,-70,800,140,70);x.fillStyle=YL;glow(YL,40);x.fill();x.restore();
+  txt('«کلاس» رو دایرکت کن',W/2,1693,58,'#000',900,'center',c);
+}};
 window.SCENES=Object.fromEntries(Object.entries(S).map(([k,v])=>[k,v.d]));
 window.draw=(name,t)=>{x.setTransform(1,0,0,1,0,0);noGlow();x.globalAlpha=1;x.fillStyle='#000';x.fillRect(0,0,W,H);
   const sc=S[name];x.save();x.globalAlpha=Math.min(1,t/.25,(sc.d-t)/.25+0);S[name].f(t);x.restore();};
