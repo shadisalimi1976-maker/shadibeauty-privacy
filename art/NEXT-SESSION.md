@@ -64,3 +64,8 @@ Then: LOOK at each image, build with build-bio-reel.py, frame strip, cover, capt
 5. Commit, push, send the files to Shadi.
 
 In-copyright works: camera and light motion only, never AI-altered. The script only moves the camera.
+
+## Voice rule (Shadi, 2026-12-11)
+Never make an AI voice for her reels. Shadi always records the voice herself.
+Give her the English voiceover script only, then cut the video on her recording
+(`build-doc-reel.py DIR --voice her.mp3`).
