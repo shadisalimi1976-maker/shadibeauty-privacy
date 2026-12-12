@@ -76,7 +76,8 @@ steps yourself (commit and push finished work) without asking her to.
 - Instagram text, photo and carousel posts go to YouTube as Community Posts. Metricool and the
   YouTube API cannot publish Community Posts, so prepare the YouTube text and images and give them
   to Shadi to post in YouTube Studio (Posts tab). Never say one was published unless she confirms.
-- Never move Instagram Stories, DMs or comments to YouTube.
+- Instagram Stories DO go to YouTube as Shorts (Shadi corrected this on Dec 12). Never move
+  Instagram DMs or comments to YouTube.
 - Never copy the Instagram caption as is: write a YouTube title, description and hashtags.
 - Before any batch, test one real item end to end and continue only after it is confirmed live
   on the YouTube channel itself (video id and status from the YouTube API). A connected Metricool
