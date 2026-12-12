@@ -37,7 +37,9 @@ content in skincare work.
 - Images first (Higgsfield Soul), then video (Kling / Veo). Video prompts describe motion only.
 - Product shots use a real photo of the product.
 - 9:16, 15 to 18 seconds, hook in the first 2 seconds.
-- Prompts in English. Persian text and the @shadibeautyy watermark are added in CapCut, never in prompts.
+- Prompts in English. Never put Persian text or the watermark inside AI prompts.
+- Build the finished video yourself: Persian subtitles burned in (Vazirmatn, synced to her voice, her exact words), @shadibeautyy watermark bottom-left, top banner 'مشاوره و فروش محصولات در دبی', like/save/share bar, motion graphics on every sentence (glass panels, pills, titles, rings, checklists, calendars), transitions on every cut, sound effects. Follow the shadi-motion-style-menu and shadi-hud-explainer-video skills. Never hand her plain cuts or prompts for the edit.
+- End EVERY skincare clip with an outro introducing her class «کلاس پوست همزاد» (Shadi Beauty). Her class folder: Google Drive 'skincare class' (pooste-hamzad-class zip) and her 'Persian skincare class voice integration' folder; use its outro/logo/text when available.
 - Write an English ASMR sound line for every shot.
 - Story: feel the problem, then the calm and pleasure of the product, then the invitation to order.
 
