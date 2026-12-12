@@ -512,3 +512,17 @@ Use the last graduation frame (her, head high), freeze it.
 - Zoom Blur transition only twice: entering the skin (Shot 6) and the start of the solution (Shot 9).
 - اگر خواستی کوتاه‌تر شود (حدود ۶۰ ثانیه)، شات ۴ و ۱۱ را حذف کن.
 - If you want it shorter (about 60 s), cut Shots 4 and 11.
+
+---
+
+## کلیپ‌های ساخته‌شده (Higgsfield)
+## Clips made (Higgsfield)
+
+- شخصیت دختر / Girl character: `eafa5cd2-00df-4367-83b0-1671c025c6fb`
+- شات ۱ قلاب / Shot 1 hook: `7f7f8bc7-aa85-4720-96f6-3ac91b7c82ad` (Kling 4.0, 1080p)
+- شات ۲ خط گردن / Shot 2 neck line: `1bf60337-62b0-44d8-8a84-9915eb5cadbe` (Kling 4.0, 1080p)
+- شات ۳ موبایل / Shot 3 phone: `eed576df-3163-4b62-8684-b3f4b76c62e1` (Kling Flash)
+- شات ۳ لپ‌تاپ / Shot 3 laptop: `22991efb-dbc6-4e96-b9ff-017b34b95976` (Kling Flash)
+- شات ۳ کتاب / Shot 3 book: `89edd977-9fe0-45cb-9de3-c167cea2c32e` (Kling Flash)
+- شات ۳ روزنامه / Shot 3 newspaper: `4e8e5f9b-57bf-4cae-9c98-eb1ef1bcf246` (Kling Flash)
+- شات ۵ آینه / Shot 5 mirror: `ac287f2e-8e98-458c-bb8b-a2b3dd5f7753` (Kling 4.0, 1080p)
