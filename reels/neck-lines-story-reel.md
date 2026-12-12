@@ -80,38 +80,41 @@ Very slow macro push-in along the horizontal neck line, the skin folds slightly 
 
 ---
 
-## شات ۳ — عادت‌ها در قاب بالای سر (۷ تا ۱۳ ثانیه)
-## Shot 3 — Habits in a frame above her head (7 to 13 s)
+## شات ۳ — خودش با موبایل، لپ‌تاپ، کتاب و روزنامه (۷ تا ۱۳ ثانیه)
+## Shot 3 — Her with the phone, laptop, book and newspaper (7 to 13 s)
 
-پایین تصویر: دختر با گردن خم. بالای سرش یک قاب گرد/مستطیل شیشه‌ای که هر ۱.۵ ثانیه عوض می‌شود: موبایل، لپ‌تاپ، کتاب، روزنامه.
-Bottom: the girl with bent neck. Above her head a glass frame that changes every 1.5 s: phone, laptop, book, newspaper.
+در هر قاب **خود دختر** دیده می‌شود که با آن وسیله کار می‌کند و سرش پایین است؛ هیچ قابی فقط وسیله تنها نیست.
+In every frame **the girl herself** is using that object with her head down; no frame shows the object alone.
 
-چهار عکس جدا بساز (همه با همان شخصیت):
-Make four separate images (same character):
+پایین تصویر: همان دختر پشت میز درس با گردن خم. بالای سرش یک قاب شیشه‌ای که هر ۱.۵ ثانیه عوض می‌شود و خودش را در چهار موقعیت نشان می‌دهد.
+Bottom: the same girl at her study desk with a bent neck. Above her head a glass frame that changes every 1.5 s, showing her in four situations.
+
+چهار عکس جدا بساز (همه با همان عکس مرجع چهره دختر):
+Make four separate images (all with the girl's face reference):
 
 ```
-9:16, the young woman sitting on a sofa looking down at her phone held at lap level, neck strongly bent forward, side view, soft daylight, photorealistic
+9:16, medium shot of the young woman from the character reference, full upper body and face visible, sitting on a sofa holding her phone low at lap level, head and neck bent sharply down toward the screen, chin close to chest, visible horizontal folds on the front of her neck, side three-quarter angle, soft daylight, photorealistic
 ```
 ```
-9:16, the young woman working on a laptop placed low on a coffee table, head and neck bent down toward the screen, side view, office daylight, photorealistic
+9:16, medium shot of the young woman from the character reference, full upper body and face visible, typing on a laptop placed low on a coffee table, shoulders hunched, head and neck bent down toward the screen, visible horizontal folds on her neck, side three-quarter angle, office daylight, photorealistic
 ```
 ```
-9:16, the young woman reading a book resting on her knees, head bent down, side view, cozy reading corner, photorealistic
+9:16, medium shot of the young woman from the character reference, full upper body and face visible, reading a book resting on her knees, head and neck bent down over the pages, visible horizontal folds on her neck, side three-quarter angle, cozy reading corner, warm light, photorealistic
 ```
 ```
-9:16, the young woman reading a newspaper spread flat on a kitchen table, leaning and bending her neck down over it, morning light, photorealistic
+9:16, medium shot of the young woman from the character reference, full upper body and face visible, reading a newspaper spread flat on a kitchen table, leaning forward with her head and neck bent down over it, visible horizontal folds on her neck, side three-quarter angle, morning light, photorealistic
 ```
 
 **Video (Kling)، برای هر چهار:**
 **Video (Kling), for all four:**
 ```
-Subtle natural motion, she scrolls or reads with her head staying bent down, slight camera drift
+She keeps her head bent down the whole time while scrolling, typing or turning pages, her neck stays folded, slight camera drift
 ```
 
 **ASMR:** `Phone screen taps, laptop keyboard clicks, page flip, newspaper rustle, one sound per frame`
 
-**CapCut:** Picture-in-Picture بالای سر، لبه گرد، حاشیه فیروزه‌ای درخشان؛ ترنزیشن Slide بین قاب‌ها.
-**CapCut:** Picture-in-picture above her head, rounded edges, glowing turquoise border; Slide transition between frames.
+**CapCut:** Picture-in-Picture بالای سر، لبه گرد، حاشیه فیروزه‌ای درخشان؛ ترنزیشن Slide بین قاب‌ها. روی گردن او در هر قاب همان فلش‌های کوچک فشار شات ۱ را تکرار کن.
+**CapCut:** Picture-in-picture above her head, rounded edges, glowing turquoise border; Slide transition between frames. Repeat the small pressure arrows from Shot 1 on her neck in each frame.
 
 ---
 
@@ -254,8 +257,8 @@ She lifts the laptop and sets it onto the stand, then sits back upright and smil
 **CapCut:**
 - اول یک علامت شیشه‌ای زرد درخشان با لرزش کوچک وسط صفحه: «از امروز این عادت را بشکن!»
 - First a glowing yellow glass sign with a small shake in the center: "Break this habit from today!"
-- بعد دو دایره بالای صفحه: چپ = کلیپ لپ‌تاپ پایین (از شات ۳) با ✗ قرمز؛ راست = لپ‌تاپ روی استند با ✓ فیروزه‌ای.
-- Then two circles at the top: left = low laptop clip (from Shot 3) with a red ✗; right = laptop on stand with a turquoise ✓.
+- بعد دو دایره بالای صفحه، هر دو با خود دختر: چپ = خودش با سر پایین جلوی لپ‌تاپ پایین (کلیپ شات ۳) با ✗ قرمز؛ راست = خودش با گردن صاف جلوی لپ‌تاپ روی استند (همین شات) با ✓ فیروزه‌ای.
+- Then two circles at the top, both showing the girl: left = her with head down at the low laptop (Shot 3 clip) with a red ✗; right = her with a straight neck at the laptop on the stand (this shot) with a turquoise ✓.
 
 ---
 
@@ -274,8 +277,8 @@ She raises the phone from her lap up to eye level and keeps scrolling with her n
 
 **ASMR:** `Fabric rustle as her arms lift, soft screen taps`
 
-**CapCut:** همان دو دایره: موبایل پایین ✗، موبایل بالا ✓.
-**CapCut:** Same two circles: phone low ✗, phone up ✓.
+**CapCut:** همان دو دایره، هر دو با خود دختر: خودش با سر پایین و موبایل روی پا ✗ (کلیپ شات ۳)، خودش با گردن صاف و موبایل بالا ✓ (همین شات).
+**CapCut:** Same two circles, both showing the girl: her with head down and phone on her lap ✗ (Shot 3 clip), her with a straight neck and phone up ✓ (this shot).
 
 ---
 
@@ -294,8 +297,8 @@ She places the book on the wooden stand, sits upright and turns a page without b
 
 **ASMR:** `Wooden stand set on the desk, slow page turn`
 
-**CapCut:** ✗ کتاب روی زانو، ✓ کتاب روی پایه.
-**CapCut:** ✗ book on the knees, ✓ book on the stand.
+**CapCut:** دو دایره با خود دختر: ✗ خودش با سر پایین و کتاب روی زانو / روزنامه روی میز (کلیپ‌های شات ۳)، ✓ خودش با گردن صاف و کتاب روی پایه (همین شات).
+**CapCut:** Two circles showing the girl: ✗ her with head down, book on her knees / newspaper on the table (Shot 3 clips), ✓ her with a straight neck, book on the stand (this shot).
 
 ---
 
