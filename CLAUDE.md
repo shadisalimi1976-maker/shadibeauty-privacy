@@ -39,7 +39,7 @@ content in skincare work.
 - 9:16, 15 to 18 seconds, hook in the first 2 seconds.
 - Prompts in English. Never put Persian text or the watermark inside AI prompts.
 - Build the finished video yourself: Persian subtitles burned in (Vazirmatn, synced to her voice, her exact words), @shadibeautyy watermark bottom-left, top banner 'مشاوره و فروش محصولات در دبی', like/save/share bar, motion graphics on every sentence (glass panels, pills, titles, rings, checklists, calendars), transitions on every cut, sound effects. Follow the shadi-motion-style-menu and shadi-hud-explainer-video skills. Never hand her plain cuts or prompts for the edit.
-- End EVERY skincare clip with an outro introducing her class «کلاس پوست همزاد» (Shadi Beauty). Her class folder: Google Drive 'skincare class' (pooste-hamzad-class zip) and her 'Persian skincare class voice integration' folder; use its outro/logo/text when available.
+- End EVERY skincare clip with her skin-course outro: blue gradient, title «پوستت رو بشناس», "Get to know your own skin" (italic serif), animated skin layers (Epidermis·اپیدرم, Dermis·درم, Hypodermis·هیپودرم), yellow pill «دوره‌ی آموزشی پوست شادی بیوتی · به‌زودی / Shadi Beauty skin course · coming soon». Top banner on every clip: «مشاوره و فروش محصولات اصل در امارات» + "Consultation & sale of original products in the UAE". Code: reels/tools/render.py. Her class folder: Google Drive 'skincare class' (pooste-hamzad-class zip) and her 'Persian skincare class voice integration' folder; use its outro/logo/text when available.
 - Write an English ASMR sound line for every shot.
 - Story: feel the problem, then the calm and pleasure of the product, then the invitation to order.
 

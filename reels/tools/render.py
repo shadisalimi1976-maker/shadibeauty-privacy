@@ -344,7 +344,20 @@ class BigActions(El):
             paste(c, im, x, s.cy + 20 * (1 - eo(q)), a * eo(q * 1.5), 0.5 + 0.5 * back(q))
 
 # ---------------- persistent layers ----------------
-TOP = pill_img("مشاوره و فروش محصولات در دبی", 34, False, None)
+def _top():
+    a = text_img("مشاوره و فروش محصولات اصل در امارات", 34, "Bold", WHITE, pad=0)
+    b = text_img("Consultation & sale of original products in the UAE", 20, "Medium", (225, 230, 255), pad=0)
+    w = max(a.width, b.width) + 64; h = a.height + b.height + 28
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    S = 3; g = Image.new("RGBA", (w * S, h * S)); gd = ImageDraw.Draw(g)
+    for x in range(w * S):
+        f = x / (w * S); col = (int(58 + 40 * f), int(110 - 20 * f), int(240 - 10 * f), 235)
+        gd.line([(x, 0), (x, h * S)], fill=col)
+    m = Image.new("L", (w * S, h * S), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w * S - 1, h * S - 1), 18 * S, fill=255)
+    g.putalpha(m); im = g.resize((w, h), Image.LANCZOS)
+    im.alpha_composite(a, ((w - a.width) // 2, 10)); im.alpha_composite(b, ((w - b.width) // 2, 16 + a.height))
+    return im
+TOP = _top()
 def persistent(c, t):
     # progress bar
     d = ImageDraw.Draw(c)
@@ -356,7 +369,7 @@ def persistent(c, t):
         d.rounded_rectangle((x, 18, x + gw, 26), 4, fill=(255, 255, 255, 70))
         if f > 0: d.rounded_rectangle((x, 18, x + gw * f, 26), 4, fill=TURQ + (255,))
     # top banner
-    paste(c, TOP, 540, 82, 1.0)
+    paste(c, TOP, 540, 88, 1.0)
     sh = (t * 0.35) % 1.0
     # like/save/share mini bar
     k = 1 + 0.04 * math.sin(t * 3)
@@ -532,45 +545,92 @@ def base_fx(fr, t):
             fr = out
     return fr
 
-# ---------------- outro ----------------
-OUT_LINES = None
+# ---------------- outro (Shadi Beauty skin course card, from her recording) ----------------
+from PIL import ImageFont
+PF = ImageFont.truetype(SC + "/fonts/pf/package/400Regular_Italic/PlayfairDisplay_400Regular_Italic.ttf", 58)
+EPI, DER, DERL, HYP, HYPC = (255, 224, 232), (255, 161, 203), (238, 110, 165), (255, 212, 132), (232, 160, 60)
+L0, L1 = 142, 945
+Y_E, Y_D, Y_H, Y_B = 820, 896, 1107, 1290
+
+def _wave(x, y, amp, ph, per=260):
+    return y + amp * math.sin((x - L0) / per * 2 * math.pi + ph)
+
+@functools.lru_cache(None)
+def eng_img():
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    bb = d.textbbox((0, 0), "Get to know your own skin", font=PF)
+    im = Image.new("RGBA", (bb[2] - bb[0] + 20, bb[3] - bb[1] + 20), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((10 - bb[0], 10 - bb[1]), "Get to know your own skin", font=PF, fill=(255, 255, 255, 255))
+    return im
+
+@functools.lru_cache(None)
+def course_pill():
+    a = text_img("دوره‌ی آموزشی پوست شادی بیوتی · به‌زودی", 40, "Black", BLK, pad=0)
+    b = text_img("Shadi Beauty skin course · coming soon", 24, "Medium", (40, 40, 40), pad=0)
+    w = max(a.width, b.width) + 90; h = a.height + b.height + 40
+    im = rrect(w, h, h // 2, (255, 205, 40, 255))
+    im.alpha_composite(a, ((w - a.width) // 2, 14)); im.alpha_composite(b, ((w - b.width) // 2, 22 + a.height))
+    return im
+
+def skin_layers(u):
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    xs = np.linspace(L0, L1, 60)
+    ph = u * 1.2
+    def band(t_in, ytop_fn, ybot_fn, col):
+        k = eo((u - t_in) / 0.55)
+        if k <= 0: return None
+        dx = -(1 - k) * 900
+        top = [(x + dx, ytop_fn(x)) for x in xs]; bot = [(x + dx, ybot_fn(x)) for x in xs[::-1]]
+        d.polygon(top + bot, fill=col + (int(255 * k),))
+        return dx
+    dxe = band(1.0, lambda x: _wave(x, Y_E, 10, ph), lambda x: _wave(x, Y_D, 6, ph + 1), EPI)
+    dxd = band(1.35, lambda x: _wave(x, Y_D, 6, ph + 1), lambda x: _wave(x, Y_H, 8, ph + 2), DER)
+    if dxd is not None:
+        for r in range(6):
+            yy = Y_D + 30 + r * 32
+            d.line([(x + dxd, _wave(x, yy, 9, ph * 1.3 + r, 200)) for x in xs], fill=DERL + (230,), width=4)
+    dxh = band(1.7, lambda x: _wave(x, Y_H, 8, ph + 2), lambda x: _wave(x, Y_B, 9, ph + 3), HYP)
+    if dxh is not None:
+        n = 0
+        for row, (yc, off) in enumerate([(Y_H + 50, 0), (Y_H + 125, 31)]):
+            for i in range(13):
+                cx = L0 + 30 + off + i * 62
+                if cx + 27 > L1 + 4: continue
+                q = (u - 2.0 - n * 0.03) / 0.3; n += 1
+                if q <= 0: continue
+                r = 27 * (0.3 + 0.7 * back(q))
+                d.ellipse((cx - r, yc - r, cx + r, yc + r), outline=HYPC + (255,), width=5)
+    c = lay
+    for (t_l, txt, y) in [(2.5, "Epidermis · اپیدرم", (Y_E + Y_D) / 2), (2.65, "Dermis · درم", (Y_D + Y_H) / 2), (2.8, "Hypodermis · هیپودرم", (Y_H + Y_B) / 2)]:
+        if u >= t_l:
+            paste(c, text_img(txt, 34, "Bold", WHITE, glow=(150, 60, 100)), 540, y, eo((u - t_l) / 0.4))
+    return c
+
 def outro(c, t):
     u = t - VO_END
-    # particles
-    d = ImageDraw.Draw(c)
-    rnd = random.Random(7)
-    for k in range(60):
-        x = rnd.uniform(0, W); y0 = rnd.uniform(0, H); sp = rnd.uniform(30, 90); r = rnd.uniform(2, 6)
-        y = (y0 - u * sp) % H
-        col = TURQ if k % 3 else YEL
-        d.ellipse((x - r, y - r, x + r, y + r), fill=col + (int(120 + 100 * math.sin(u * 2 + k)),))
-    w, h = 960, 900; cx, cy = 540, 900
-    ki = u / 0.6
-    ang = math.radians(78) * (1 - back(ki, 1.2)) if ki < 1 else math.radians(3) * math.sin(u * 1.4)
-    im = glass_bg(c, int(cx - w / 2), int(cy - h / 2), w, h, r=40, border=YEL)
-    lines = [
-        (0.5, "شادی بیوتی معرفی می‌کند", 38, "Medium", TURQ, 90),
-        (0.9, "کلاس پوست همزاد", 92, "Black", YEL, 230),
-        (1.5, "مراقبت از پوست را", 48, "Bold", WHITE, 380),
-        (1.7, "قدم‌به‌قدم با من یاد بگیر", 48, "Bold", WHITE, 450),
-        (2.4, "برای ثبت‌نام و اطلاعات", 44, "Medium", WHITE, 600),
-        (2.6, "به دایرکت پیام بده", 52, "Black", TURQ, 675),
-        (3.2, "@shadibeautyy", 56, "Black", YEL, 800),
-    ]
-    for (tt, s, sz, wt, col, y) in lines:
-        if u < tt: continue
-        q = eo((u - tt) / 0.45)
-        tx = text_img(s, sz, wt, col, glow=(col if sz > 80 else None))
-        sc = 0.7 + 0.3 * back((u - tt) / 0.45)
-        tx = tx.resize((max(1, int(tx.width * sc)), max(1, int(tx.height * sc))))
-        im.alpha_composite(with_alpha(tx, q), (int(w / 2 - tx.width / 2), int(y - tx.height / 2)))
-    if u > 1.2:
-        dd = ImageDraw.Draw(im); k = eo((u - 1.2) / 0.5)
-        dd.line([(w / 2 - 300 * k, 315), (w / 2 + 300 * k, 315)], fill=TURQ + (255,), width=3)
-        dd.line([(w / 2 - 300 * k, 540), (w / 2 + 300 * k, 540)], fill=TURQ + (255,), width=3)
-    im = flip(im, ang)
-    paste(c, im, cx, cy, eo(ki * 1.4))
-SFX += [(VO_END + 0.0, "whoosh"), (VO_END + 0.9, "slam"), (VO_END + 2.6, "ding"), (VO_END + 3.2, "pop")]
+    # blue gradient background with soft vignette
+    yy = np.linspace(0, 1, H)[:, None]
+    top = np.array([52, 150, 255], np.float32); bot = np.array([28, 76, 184], np.float32)
+    g = top * (1 - yy) + bot * yy
+    arr = np.repeat(g[:, None, :], W, axis=1).reshape(H, W, 3)
+    k = eo(u / 0.45)
+    base = np.asarray(c.convert("RGB")).astype(np.float32)
+    arr = base * (1 - k) + arr * k
+    c.paste(Image.fromarray(arr.astype(np.uint8)).convert("RGBA"))
+    # title
+    ti = text_img("پوستت رو بشناس", 104, "Black", WHITE, glow=(30, 70, 200))
+    q = (u - 0.25) / 0.5
+    if q > 0: paste(c, ti, 540, 508 + 40 * (1 - eo(q)), eo(q), 0.85 + 0.15 * back(q))
+    q = (u - 0.7) / 0.6
+    if q > 0: paste(c, eng_img(), 540, 640, eo(q), 1.0, 8 * (1 - eo(q)))
+    c.alpha_composite(skin_layers(u))
+    q = (u - 3.2) / 0.45
+    if q > 0:
+        pl = course_pill()
+        pulse = 1 + 0.025 * math.sin((u - 3.2) * 4)
+        paste(c, pl, 540, 1442, eo(q * 1.5), (0.4 + 0.6 * back(q)) * pulse)
+SFX += [(VO_END + 0.05, "whoosh"), (VO_END + 0.25, "swish"), (VO_END + 1.0, "whoosh_s"), (VO_END + 1.35, "whoosh_s"),
+        (VO_END + 1.7, "whoosh_s"), (VO_END + 2.0, "pop"), (VO_END + 2.4, "pop"), (VO_END + 3.2, "slam"), (VO_END + 3.5, "ding")]
 
 # ---------------- render ----------------
 def render_frame(fr, t):
