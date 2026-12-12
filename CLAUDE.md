@@ -69,3 +69,16 @@ Answer in Persian, line by line with the English translation under each line.
 Keep prompts and code in English. Use simple words: the user is not technical,
 so do not talk about git, branches or files unless she asks. Do the technical
 steps yourself (commit and push finished work) without asking her to.
+
+## YouTube and Metricool publishing rule (Shadi, Dec 12; always)
+
+- Instagram Reels and vertical videos go to YouTube only as Shorts (published or scheduled).
+- Instagram text, photo and carousel posts go to YouTube as Community Posts. Metricool and the
+  YouTube API cannot publish Community Posts, so prepare the YouTube text and images and give them
+  to Shadi to post in YouTube Studio (Posts tab). Never say one was published unless she confirms.
+- Never move Instagram Stories, DMs or comments to YouTube.
+- Never copy the Instagram caption as is: write a YouTube title, description and hashtags.
+- Before any batch, test one real item end to end and continue only after it is confirmed live
+  on the YouTube channel itself (video id and status from the YouTube API). A connected Metricool
+  or a successful scenario run alone is not proof of publishing.
+- Never publish duplicate content.
