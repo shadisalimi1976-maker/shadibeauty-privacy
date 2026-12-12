@@ -558,3 +558,10 @@ Natural, balanced posture; neck lines visible but not exaggerated.
 | ۱۵ محصول: isov Centella TC Cream / Product: isov Centella TC Cream | video Flash | `9f8f1879-0591-4eb4-8a60-371466f12821` |
 
 همه شات‌ها ساخته شد. / All shots are done.
+
+## تدوین روی صدای شادی (۲:۱۱)
+
+- ویدیوی آماده با صدای خودت: `neck-lines-reel-voiceover-edit.mp4` (۱۰۸۰×۱۹۲۰، بدون متن فارسی و بدون واترمارک)
+- زیرنویس فارسی برای CapCut: `neck-lines-captions.srt` (در CapCut: Text › Captions › Import)
+- عکس‌ها (پنل‌ها، خشک/مرطوب، کلینیک) با زوم آرام آمده‌اند؛ کلیپ‌های کوتاه‌تر از جمله، آرام یا رفت‌وبرگشتی شده‌اند.
+- در CapCut اضافه کن: واترمارک @shadibeautyy، باکس «تنها مقصر نیست»، تقویم یک شب/دو شب، علامت‌های ✗/✓، تیتر پشت دختر.
