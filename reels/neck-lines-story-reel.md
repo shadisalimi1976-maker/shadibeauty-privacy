@@ -531,7 +531,7 @@ Natural, balanced posture; neck lines visible but not exaggerated.
 | ۳ کتاب / Book | video Flash | `71ac4a52-c5e8-4f83-9782-3f301b3a0703` |
 | ۳ روزنامه / Newspaper | video Flash | `5bbcb0e8-0a37-408c-a9d1-3268bff2eddd` |
 | ۵ آینه / Mirror | video Kling 4.0 1080p | `ac287f2e-8e98-458c-bb8b-a2b3dd5f7753` |
-| ۶ داخل پوست / Inside the skin | video Flash | `dd420f4b-a127-4c66-84b1-6838bc2ac87a` |
+| ۶ داخل پوست (کلاژن افقی، از هم فاصله می‌گیرند و پاره می‌شوند) / Inside the skin (horizontal collagen separating and breaking) | video Flash | `cc49a9a8-6a1a-44b8-9590-1294c144fdce` |
 | ۸ پنل آفتاب / Sun panel | image | `c08d373a-e9b2-4c2e-8608-5a12d9f25fad` |
 | ۸ پنل خشکی / Dryness panel | image | `7fac5e91-1f1e-4af7-8fb0-b8aa31a00a90` |
 | ۸ پنل سن / Age panel | image | `7fab8fc2-6240-41ea-9759-1ab74e171fa3` |
@@ -553,5 +553,8 @@ Natural, balanced posture; neck lines visible but not exaggerated.
 | ۱۷ RF | image | `3c850261-e162-4a89-94c6-2a0a58bc96df` |
 | ۱۷ لیزر / Laser | image | `f5e3ad5a-6f1a-4aac-9f33-7283935963b7` |
 
-باقی‌مانده: شات‌های محصول (لاروش‌پوزای، رتینول، مرطوب‌کننده سنتلا) با عکس واقعی محصول.
-Still to do: product shots (La Roche-Posay, retinol, centella moisturizer) from real product photos.
+| ۱۳ محصول: لاروش‌پوزای Anthelios UVMune 400 / Product: La Roche-Posay | video Flash | `1e6a8f99-58f9-4ccc-9dc4-485df178a840` |
+| ۱۴ محصول: Celimax Retinal Shot / Product: Celimax Retinal Shot | video Flash | `4aa43df5-221a-413d-8f94-aa5040970b60` |
+| ۱۵ محصول: isov Centella TC Cream / Product: isov Centella TC Cream | video Flash | `9f8f1879-0591-4eb4-8a60-371466f12821` |
+
+همه شات‌ها ساخته شد. / All shots are done.
