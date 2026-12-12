@@ -515,14 +515,43 @@ Use the last graduation frame (her, head high), freeze it.
 
 ---
 
-## کلیپ‌های ساخته‌شده (Higgsfield)
-## Clips made (Higgsfield)
+## کلیپ‌ها و عکس‌های نهایی (Higgsfield) — به ترتیب داستان
+## Final clips and images (Higgsfield) — in story order
 
-- شخصیت دختر / Girl character: `eafa5cd2-00df-4367-83b0-1671c025c6fb`
-- شات ۱ قلاب / Shot 1 hook: `7f7f8bc7-aa85-4720-96f6-3ac91b7c82ad` (Kling 4.0, 1080p)
-- شات ۲ خط گردن / Shot 2 neck line: `1bf60337-62b0-44d8-8a84-9915eb5cadbe` (Kling 4.0, 1080p)
-- شات ۳ موبایل / Shot 3 phone: `eed576df-3163-4b62-8684-b3f4b76c62e1` (Kling Flash)
-- شات ۳ لپ‌تاپ / Shot 3 laptop: `22991efb-dbc6-4e96-b9ff-017b34b95976` (Kling Flash)
-- شات ۳ کتاب / Shot 3 book: `89edd977-9fe0-45cb-9de3-c167cea2c32e` (Kling Flash)
-- شات ۳ روزنامه / Shot 3 newspaper: `4e8e5f9b-57bf-4cae-9c98-eb1ef1bcf246` (Kling Flash)
-- شات ۵ آینه / Shot 5 mirror: `ac287f2e-8e98-458c-bb8b-a2b3dd5f7753` (Kling 4.0, 1080p)
+حالت بدن طبیعی و متعادل؛ خطوط گردن دیده می‌شوند ولی اغراق‌شده نیستند.
+Natural, balanced posture; neck lines visible but not exaggerated.
+
+| شات / Shot | نوع / Type | ID |
+|---|---|---|
+| شخصیت دختر / Girl character | image | `eafa5cd2-00df-4367-83b0-1671c025c6fb` |
+| ۱ درس خواندن / Studying | video Kling 4.0 1080p | `c71ac5dc-4ea4-4881-99a6-3a6cf2f12e88` |
+| ۲ نمای نزدیک خطوط / Neck lines close-up | video Kling 4.0 1080p | `d4393959-b9da-495c-90f7-bf7db1d98750` |
+| ۳ موبایل / Phone | video Flash | `e41950f1-c36a-481f-880c-5a87db8b6e13` |
+| ۳ لپ‌تاپ / Laptop | video Flash | `ae871249-6fbb-49a0-8d7f-d7b317471eae` |
+| ۳ کتاب / Book | video Flash | `71ac4a52-c5e8-4f83-9782-3f301b3a0703` |
+| ۳ روزنامه / Newspaper | video Flash | `5bbcb0e8-0a37-408c-a9d1-3268bff2eddd` |
+| ۵ آینه / Mirror | video Kling 4.0 1080p | `ac287f2e-8e98-458c-bb8b-a2b3dd5f7753` |
+| ۶ داخل پوست / Inside the skin | video Flash | `dd420f4b-a127-4c66-84b1-6838bc2ac87a` |
+| ۸ پنل آفتاب / Sun panel | image | `c08d373a-e9b2-4c2e-8608-5a12d9f25fad` |
+| ۸ پنل خشکی / Dryness panel | image | `7fac5e91-1f1e-4af7-8fb0-b8aa31a00a90` |
+| ۸ پنل سن / Age panel | image | `7fab8fc2-6240-41ea-9759-1ab74e171fa3` |
+| ۸ پنل وزن / Weight panel | image | `a1275935-9d36-46e0-83f5-edcd4abc8fa2` |
+| ۸ پنل آلودگی / Pollution panel | image | `232adeb8-af14-420d-8301-77b57e06daea` |
+| ۸ پنل سیگار / Smoking panel | image | `964d8870-fbd1-40d7-aada-9542e3b4d161` |
+| ۸ پنل ژنتیک / Genetics panel | image | `4e42b284-6fa9-4e57-ab79-e88d5fd52cf5` |
+| ۹ استند لپ‌تاپ / Laptop stand | video Flash | `aeddc6d2-64f5-4447-9efc-4fbefc282a9c` |
+| ۱۰ موبایل بالا / Phone up | video Flash | `00128273-c7dd-41a7-bf0d-9207d8d0edca` |
+| ۱۱ کتاب روی پایه / Book on stand | video Flash | `2816f8ce-a416-46d4-b07f-1802c6d9acee` |
+| ۱۲ روتین تا دکلته / Routine to décolleté | video Flash | `02598190-06c6-42b8-b3b6-c28350ba82dc` |
+| ۱۳ ضدآفتاب تا ترقوه / Sunscreen to collarbone | video Flash | `8f4dfd2c-c624-4528-b6c8-f7ed39913dd5` |
+| ۱۴ رتینول زرد / Yellow retinol dots | video Flash | `b1077192-d638-4a6d-959c-1d72e48d3744` |
+| ۱۵ خشک و مرطوب / Dry vs hydrated | image | `785273f4-416d-4a4d-bac1-14a681b5f020` |
+| ۱۶ راه رفتن جشن / Graduation walk | video Kling 4.0 1080p | `0e947e34-5fb7-45e4-8fa2-6cfcc0153d0e` |
+| ۱۶ گرفتن مدرک / Receiving diploma | video Kling 4.0 1080p | `252acd82-d177-4795-88e5-ac03caccf6d5` |
+| ۱۷ خط سطحی و عمیق / Shallow vs deep | image | `e3286e0b-23f6-4b19-910a-0ae5c41735b2` |
+| ۱۷ میکرونیدلینگ / Microneedling | image | `fbcae60a-263b-43de-88df-cc952687a699` |
+| ۱۷ RF | image | `3c850261-e162-4a89-94c6-2a0a58bc96df` |
+| ۱۷ لیزر / Laser | image | `f5e3ad5a-6f1a-4aac-9f33-7283935963b7` |
+
+باقی‌مانده: شات‌های محصول (لاروش‌پوزای، رتینول، مرطوب‌کننده سنتلا) با عکس واقعی محصول.
+Still to do: product shots (La Roche-Posay, retinol, centella moisturizer) from real product photos.
