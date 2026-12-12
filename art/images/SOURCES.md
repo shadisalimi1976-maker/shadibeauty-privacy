@@ -94,3 +94,13 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | Grigorian (his museum, Yerevan) | grigorian/00-museum-of-the-middle-east-yerevan.jpg | https://commons.wikimedia.org/wiki/File:Near_East_Museum,_Yerevan_1.JPG | Wikimedia Commons |
 | Monir | none on Wikidata yet | | needs a press photo (Guggenheim / Haunch of Venison / Third Line) |
 | Grigorian portrait | none on Wikidata yet | | needs a press photo or Iranica entry photo |
+
+## Sadegh Tabrizi (1938–2017) · Day 10 · © Estate of Sadegh Tabrizi
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| tabrizi/01-my-blue-heaven-1972.jpg | My Blue Heaven, 1972, oil on canvas, 19 in. diameter | https://greyartmuseum.nyu.edu/collection?artist=sadegh-tabrizi | Grey Art Museum, New York University Art Collection, Gift of Abby Weed Grey, G1975.120 | downloaded (500 px) |
+| tabrizi/02-riders-1972.jpg | Riders, 1972, oil on canvas, 19 in. diameter | same page | Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.119 | downloaded (500 px) |
+| tabrizi/00-portrait-tabrizi.jpg | Portrait, undated | https://www.tehrantimes.com/news/420884 (image: https://media.mehrnews.com/d/2018/01/31/4/2703972.jpg) | Photo: Mehr News Agency | to save by hand (site blocked here) |
+| tabrizi/03-horses-of-cypress-battle-1965.jpg | Untitled (The Horses of Cypress Battle), 1965, ink and gouache on parchment | https://www.christies.com/en/lot/lot-6024947 | Image courtesy Christie's | to save by hand |
+| tabrizi/04-calligraphy-c2000.jpg | Untitled, c. 2000, ink on parchment | https://www.christies.com/en/lot/lot-5059512 | Image courtesy Christie's | to save by hand |

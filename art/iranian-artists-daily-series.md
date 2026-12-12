@@ -60,7 +60,7 @@ Weekly arcs so the page builds a series, not one-off posts.
 **Week 2 · Saqqakhaneh and the 60s** (سقاخانه)
 | 8 | Hossein Zenderoudi (b.1937) | "Letters that stopped being words." |
 | 9 | Faramarz Pilaram (1937–1983) | "Calligraphy he never meant to be read." |
-| 10 | Sadegh Tabrizi (1939–2017) | "Tea-house art on a modern canvas." |
+| 10 | Sadegh Tabrizi (1938–2017) | "Old Persian love stories, on a modern canvas." |
 | 11 | Massoud Arabshahi | "Ancient Persian reliefs, painted like the future." |
 | 12 | Jazeh Tabatabai (1931–2008) | "Sculptures from car parts and scrap." |
 | 13 | Mohammad Ehsai (b.1939) | "Calligraphy as pure movement." |
@@ -429,3 +429,47 @@ Day 9 of 30 · Masters of Modern Iranian Art. Tomorrow: Sadegh Tabrizi.
 6. In 1964 he helped found Iran Gallery, a home for young modern artists in Tehran.
 7. He died in 1983, only forty-six years old.
 8. Today his work is in MoMA and the Met.
+
+---
+
+### Day 10 · Sadegh Tabrizi (estate: camera and light motion only)
+
+Facts checked 12 Dec 2026: Wikipedia (sourced to Tehran Times 2018 and Parsagon 2024), Tehran Times obituary (31 Jan 2018), Grey Art Museum NYU collection page, Christie's lot archive.
+Notes: birth year is 1938 in Wikipedia and Christie's recent catalogues (older catalogues say 1939). We use 1938. Death: Wikipedia says 4 December 2017 in London, but Tehran Times only reported it on 31 January 2018. We use 2017 and do not give a day. His top Christie's result is USD 22,500 (2008 and 2009), a modest figure, so no auction claim is made. The Tehran Museum of Contemporary Art holding is stated only by a selling gallery, so it is left out.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the dove and the gold halo in *My Blue Heaven*, 1972 · art/images/tabrizi/01-my-blue-heaven-1972.jpg · greyartmuseum.nyu.edu/collection?artist=sadegh-tabrizi · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.120 | `extreme slow push-in on the white dove and gold halo, a soft line of light slides across the gold, nothing else moves` |
+| 2 | *My Blue Heaven*, the lovers, full screen inside the round painting · same source | `slow dolly back from the two faces, gentle parallax, cool blue light` |
+| 3 | Portrait photo of Tabrizi, undated · Mehr News photo used by Tehran Times: media.mehrnews.com/d/2018/01/31/4/2703972.jpg (page: tehrantimes.com/news/420884) · credit "Photo: Mehr News Agency" | `very slow push-in, soft film grain, no change to the face` |
+| 4 | Macro of the two horses' heads in *Riders*, 1972 · art/images/tabrizi/02-riders-1972.jpg · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.119 | `slow lateral slide from the white horse to the black horse, warm light passes over the painted dots` |
+| 5 | *Riders*, the two riders full screen | `slow vertical pan from the crowns down to the horses' hooves, light glows on the red and turquoise robes` |
+| 6 | *Untitled (The Horses of Cypress Battle)*, 1965, ink and gouache on parchment · christies.com/en/lot/lot-6024947 · image courtesy Christie's (save from the lot page) | `slow drift right across the parchment, low raking light, nothing else moves` |
+| 7 | *Untitled*, c. 2000, ink on parchment, calligraphy · christies.com/en/lot/lot-5059512 · image courtesy Christie's (save from the lot page) | `slow push-in along one line of script, light moves with the camera` |
+| 8 | *My Blue Heaven*, wide, with its round bronze frame | `slow pull-back, hold` |
+
+Images 1, 2, 4, 5 and 8 are downloaded (500 px, upscale in Higgsfield before animating, never change the content). Shots 6 and 7 need saving from the Christie's pages. Shot 3 needs saving from the Tehran Times page.
+On-screen (shot 3 only): Sadegh Tabrizi · 1938–2017
+Music: santur over a soft tombak pulse, warm and storytelling.
+Grade: turquoise, lapis blue and gold, taken from the two round paintings.
+
+**Caption:**
+Lovers, riders and doves, from old Persian stories onto a modern canvas.
+Sadegh Tabrizi (1938–2017) was born in Tehran and graduated from the Tehran College of Decorative Arts in 1964.
+He was one of the pioneers of the Saqqakhaneh movement. In 1959 he wrote unreadable letters across a ceramic panel, which some experts see as the first calligraphy painting in Iran.
+His paintings bring back the lovers and horsemen of Persian love stories, in flat patterns, dots of colour and gold.
+In 1962 he showed in Fourteen Contemporary Iranians at the Ben and Abby Grey Foundation in Minnesota, curated by Parviz Tanavoli. Two of his round paintings from 1972 are now in the Grey Art Museum at New York University.
+He died in London in 2017, aged 79.
+Day 10 of 30 · Masters of Modern Iranian Art. Tomorrow: Massoud Arabshahi.
+© Estate of Sadegh Tabrizi · images courtesy Grey Art Museum, New York University Art Collection, Gift of Abby Weed Grey, and Christie's · portrait: Mehr News Agency.
+#iranianart #saqqakhaneh #sadeghtabrizi
+
+**Voiceover with biography (Shadi records, ~25 s, one line per shot):**
+1. Old Persian love stories, on a modern canvas.
+2. Sadegh Tabrizi was born in Tehran in 1938.
+3. He studied at the Tehran College of Decorative Arts.
+4. He was one of the pioneers of the Saqqakhaneh movement.
+5. His lovers and horsemen come from Persian stories, painted in dots of colour and gold.
+6. In 1959 he wrote unreadable letters across a ceramic panel. Some call it Iran's first calligraphy painting.
+7. Two of his round paintings are now at New York University's Grey Art Museum.
+8. He died in London in 2017, at seventy-nine.

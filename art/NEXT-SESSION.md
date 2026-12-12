@@ -12,9 +12,13 @@ Shadi's feedback (10 Dec 2026):
 Christie's image URLs for Zenderoudi are in the Christie's search results (provider christies-com, auction-lots/search_lots, query "Zenderoudi"), e.g. Saiee Cetareha 1962, Rahim 1969, Faka + Lamlam 1969, Saad 1981, De chaque cote les etoiles fusent 1977, Tch + Tch + Tchh 1972.
 
 ## State on 11 Dec 2026
-- Packages written: Days 1 to 9 (Day 9 Faramarz Pilaram, with biography voiceover). Next: Day 10 Sadegh Tabrizi.
+- Packages written: Days 1 to 10 (Day 10 Sadegh Tabrizi, 12 Dec, with biography voiceover). Next: Day 11 Massoud Arabshahi.
 - Videos made: Days 1 to 8 in art/reels/. Sepehri has a voice version with English subtitles (day06-sohrab-sepehri-voice-subtitles.mp4) and its caption (day06-caption-voice.txt).
 - New standing rules from Shadi: every voiceover video gets burned-in English subtitles timed to her voice; every caption tells the biography; one separate video per artist.
 - To do: rebuild Days 2, 3, 4, 5, 8 (and 9) with real downloaded images, full-screen pans, dissolves, her voice and subtitles once she sends recordings. Scripts are in the plan file.
 - Images Shadi already sent are only in the old session's uploads; ask her to resend if needed, or download fresh ones.
 - Build script: art/reels/build-reel.sh (music-only 8-shot version).
+
+## 12 Dec 2026
+- Image list with credits: art/images/SOURCES.md. Christie's images cannot be downloaded from the cloud computer (blocked); Wikimedia rate-limits it. Grey Art Museum (NYU) downloads work.
+- Downloaded: Zenderoudi portrait, two Tabrizi works (Grey Art Museum).
