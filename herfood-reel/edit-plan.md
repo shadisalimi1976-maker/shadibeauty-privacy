@@ -1,6 +1,7 @@
 # Herfood reel: best meal against hair loss (edit plan)
 
-Source files needed: herfood1 (Shadi talking), herfood2 (reference video + pictures).
+Source files needed: herfood1 (Shadi talking), herfood2 (reference video).
+All videos and pictures used in the edit come from herfood2 (Shadi, Dec 13). No new AI images or clips.
 Pictures come from herfood2 frames. No new AI images.
 Style: shadi-motion-style-menu (black, turquoise, saturated yellow; glass panels; never over her face).
 Timing: speech-to-page-timing on her own words in herfood1.
