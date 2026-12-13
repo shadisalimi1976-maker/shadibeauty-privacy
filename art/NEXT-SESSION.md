@@ -22,3 +22,6 @@ Christie's image URLs for Zenderoudi are in the Christie's search results (provi
 ## 12 Dec 2026
 - Image list with credits: art/images/SOURCES.md. Christie's images cannot be downloaded from the cloud computer (blocked); Wikimedia rate-limits it. Grey Art Museum (NYU) downloads work.
 - Downloaded: Zenderoudi portrait, two Tabrizi works (Grey Art Museum).
+
+## 13 Dec 2026
+- Day 11 Arabshahi voice video made from Shadi's recording: art/reels/day11-massoud-arabshahi-voice-subtitles.mp4 (35.2 s, her voice, English subtitles, name card on shot 3, full-screen pans, 0.5 s dissolves, cuts on her pauses). Built with art/reels/build-voice-reel.py + day11-*-shots.json + day11-*-subtitles.ass. Uses only the two Met works; swap in the Christie's 1978 painting on shot 7 and a portrait on shot 3 if she sends them. No music yet.
