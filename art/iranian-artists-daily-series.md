@@ -61,7 +61,7 @@ Weekly arcs so the page builds a series, not one-off posts.
 | 8 | Hossein Zenderoudi (b.1937) | "Letters that stopped being words." |
 | 9 | Faramarz Pilaram (1937–1983) | "Calligraphy he never meant to be read." |
 | 10 | Sadegh Tabrizi (1938–2017) | "Old Persian love stories, on a modern canvas." |
-| 11 | Massoud Arabshahi | "Ancient Persian reliefs, painted like the future." |
+| 11 | Massoud Arabshahi (1935–2019) | "Ancient Persian reliefs, painted like the future." |
 | 12 | Jazeh Tabatabai (1931–2008) | "Sculptures from car parts and scrap." |
 | 13 | Mohammad Ehsai (b.1939) | "Calligraphy as pure movement." |
 | 14 | Explainer: what is Saqqakhaneh? | "The movement that made Iranian modernism." |
@@ -86,7 +86,7 @@ Weekly arcs so the page builds a series, not one-off posts.
 | 29 | Abbas Kiarostami as photographer (1940–2016) | "The filmmaker's quiet photographs of roads and trees." |
 | 30 | Finale: where to see Iranian modern art in Dubai and the world | "Where these works live today." |
 
-Dates marked here are checked again on the day each reel is made. Day 11 years left blank on purpose until verified.
+Dates marked here are checked again on the day each reel is made.
 
 ---
 
@@ -473,3 +473,48 @@ Day 10 of 30 · Masters of Modern Iranian Art. Tomorrow: Massoud Arabshahi.
 6. In 1959 he wrote unreadable letters across a ceramic panel. Some call it Iran's first calligraphy painting.
 7. Two of his round paintings are now at New York University's Grey Art Museum.
 8. He died in London in 2017, at seventy-nine.
+
+---
+
+### Day 11 · Massoud Arabshahi (estate: camera and light motion only)
+
+Facts checked 13 Dec 2026: British Museum biography (BIOG148158), The Met collection pages 817407 and 817408, Wikipedia (sourced to Grove Art Online, Grigor 2014, BBC Persian 2019), Christie's lot archive.
+Notes: the British Museum gives a BA from the College of Decorative Arts in 1965; Wikipedia says 1968. We say only that he studied there. Died 16 September 2019 in Tehran (Christie's and BBC Persian agree on 2019 and Tehran). His highest Christie's result found is USD 277,000 (Dubai, 30 April 2008); we call it a sale, not a record.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the silver figure with the round gold head, top centre of *Untitled*, 1962–64 · art/images/arabshahi/01-untitled-1962-64-met-817407.jpg · metmuseum.org/art/collection/search/817407 · The Met, Gift of the heirs of Eric and Sheila Azari, 2020 | `extreme slow push-in on the silver figure, a thin line of light slides down the metallic paint, nothing else moves` |
+| 2 | The same work, full screen | `slow vertical pan from the top row of figures to the bottom row, soft light grazes the surface` |
+| 3 | Portrait photo of Arabshahi · photo in the BBC Persian obituary, bbc.com/persian/arts-49754614 (save by hand, credit as given on the page) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | Macro of the arched gate, lower right of *Untitled*, 1962–64 · art/images/arabshahi/02-untitled-1962-64-met-817408.jpg · metmuseum.org/art/collection/search/817408 · The Met, Gift of the heirs of Eric and Sheila Azari, 2020 | `slow push-in toward the arch, cool silver light passes from left to right` |
+| 5 | The same work, full screen | `slow lateral slide across the silver and rust shapes, light catches the raised edges` |
+| 6 | *Untitled*, 1978, oil on aluminium on canvas, 230 x 200 cm · christies.com/en/lot/lot-5059597 · image courtesy Christie's (save by hand) | `slow drift right, a soft light sweep across the aluminium` |
+| 7 | *Soleil d'Or*, 1970, oil and metallic paint · onlineonly.christies.com/sso?ObjectID=22443.57&LotNumber=57 · image courtesy Christie's (save by hand) | `slow push-in on the gold disc, light glows on the metallic paint` |
+| 8 | *Untitled*, 1962–64 (Met 817408), wide | `slow pull-back, hold` |
+
+Images 1, 2, 4, 5 and 8 are downloaded (The Met's display images, about 450 x 600 px, upscale in Higgsfield without changing the work). Shots 3, 6 and 7 need saving by hand.
+On-screen (shot 3 only): Massoud Arabshahi · 1935–2019
+Music: low ney and a slow frame-drum pulse, ancient and spacious.
+Grade: silver, bronze and olive gold, taken from the two Met works.
+
+**Caption:**
+Ancient Persian reliefs, painted like machines from the future.
+Massoud Arabshahi (1935–2019) was born in Tehran. He studied at the Public High School for Fine Arts and then the College of Decorative Arts in Tehran. His first solo show opened at the Iran-India Centre in 1964.
+He looked back to Achaemenid, Assyrian and Babylonian carving, and gave those old forms a modern, almost mechanical look. He is counted among the artists of the Saqqakhaneh movement.
+He also made large bas-reliefs for buildings, in Tehran in 1971 and in Santa Rosa, California, in 1985.
+In 1964 he was one of the founders of Iran Gallery in Tehran, and in 1975 he joined Marcos Grigorian in founding the Independent Artists Group.
+Today two of his early works are in The Met. In 2008 a large painting of his from 1978 sold for USD 277,000 at Christie's Dubai.
+He died in Tehran in 2019.
+Day 11 of 30 · Masters of Modern Iranian Art. Tomorrow: Jazeh Tabatabai.
+© Estate of Massoud Arabshahi · images courtesy The Metropolitan Museum of Art (Gift of the heirs of Eric and Sheila Azari, 2020) and Christie's.
+#iranianart #saqqakhaneh #arabshahi
+
+**Voiceover with biography (Shadi records, ~25 s, one line per shot):**
+1. Ancient Persian reliefs, painted like the future.
+2. Massoud Arabshahi was born in Tehran in 1935.
+3. He studied at the College of Decorative Arts in Tehran.
+4. He looked back to Persepolis, Assyria and Babylon.
+5. And turned those old carvings into something almost mechanical.
+6. He built huge reliefs for buildings, in Tehran and in California.
+7. In 2008, one of his paintings sold for 277,000 dollars at Christie's Dubai.
+8. Today his early works are in The Met.

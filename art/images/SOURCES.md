@@ -104,3 +104,13 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | tabrizi/00-portrait-tabrizi.jpg | Portrait, undated | https://www.tehrantimes.com/news/420884 (image: https://media.mehrnews.com/d/2018/01/31/4/2703972.jpg) | Photo: Mehr News Agency | to save by hand (site blocked here) |
 | tabrizi/03-horses-of-cypress-battle-1965.jpg | Untitled (The Horses of Cypress Battle), 1965, ink and gouache on parchment | https://www.christies.com/en/lot/lot-6024947 | Image courtesy Christie's | to save by hand |
 | tabrizi/04-calligraphy-c2000.jpg | Untitled, c. 2000, ink on parchment | https://www.christies.com/en/lot/lot-5059512 | Image courtesy Christie's | to save by hand |
+
+## Massoud Arabshahi (1935–2019) · Day 11 · © Estate of Massoud Arabshahi
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| arabshahi/01-untitled-1962-64-met-817407.jpg | Untitled, 1962–64, oil and silver and gold metallic paints on paper | https://www.metmuseum.org/art/collection/search/817407 | The Metropolitan Museum of Art, Gift of the heirs of Eric and Sheila Azari, 2020 | downloaded (450 x 600) |
+| arabshahi/02-untitled-1962-64-met-817408.jpg | Untitled, 1962–64, silver and copper metallic paints and oil on paper | https://www.metmuseum.org/art/collection/search/817408 | same | downloaded (447 x 600) |
+| arabshahi/00-portrait-arabshahi.jpg | Portrait | https://www.bbc.com/persian/arts-49754614 | as credited on the page | to save by hand (Wikipedia's 2007 photo is not free to reuse) |
+| arabshahi/03-untitled-1978.jpg | Untitled, 1978, oil on aluminium on canvas, USD 277,000 | https://www.christies.com/en/lot/lot-5059597 | Image courtesy Christie's | to save by hand |
+| arabshahi/04-soleil-dor-1970.jpg | Soleil d'Or, 1970 | https://onlineonly.christies.com/sso?ObjectID=22443.57&LotNumber=57 | Image courtesy Christie's | to save by hand |
