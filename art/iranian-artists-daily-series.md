@@ -465,6 +465,7 @@ Day 10 of 30 · Masters of Modern Iranian Art. Tomorrow: Massoud Arabshahi.
 #iranianart #saqqakhaneh #sadeghtabrizi
 
 **Voiceover with biography (Shadi records, ~25 s, one line per shot):**
+(Recorded 14 Dec without the opening line, so the video opens on his name.)
 1. Old Persian love stories, on a modern canvas.
 2. Sadegh Tabrizi was born in Tehran in 1938.
 3. He studied at the Tehran College of Decorative Arts.

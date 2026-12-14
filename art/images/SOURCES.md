@@ -126,3 +126,5 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | tabatabai/04-how-are-you-dinner-is-ready-1981.jpg | How are you? Dinner is Ready!, 1981, welded scrap iron, USD 50,000 (Dubai, 16 Mar 2016) | https://www.christies.com/en/lot/lot-5976721 | Image courtesy Christie's | to save by hand |
 | tabatabai/00-portrait-tabatabai-bbc-upscaled.png | portrait above, upscaled in Higgsfield (2160 x 2801) | | Photo: BBC Persian | made 14 Dec |
 | tabatabai/01-face-in-the-tree-branches-1961-upscaled.png | watercolour above, upscaled in Higgsfield (2160 x 2903) | | Grey Art Museum, NYU | made 14 Dec |
+| tabrizi/01-my-blue-heaven-1972-upscaled.png | My Blue Heaven, upscaled in Higgsfield (2177 x 2160) | | Grey Art Museum, NYU | made 14 Dec |
+| tabrizi/02-riders-1972-upscaled.png | Riders, upscaled in Higgsfield (2177 x 2160) | | Grey Art Museum, NYU | made 14 Dec |
