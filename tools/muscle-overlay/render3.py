@@ -52,11 +52,11 @@ for k in range(46):
     FIL.append((tgt,RNG.normal(0,0.22),RNG.uniform(0.35,1.0),RNG.normal(0,0.35),RNG.uniform(0.6,1.3)))
 DOTS=RNG.normal(0,1,(14,2))
 def star(L,c,fw,col,t,targets,grow):
-    R=fw*0.21*grow; col=np.array(col,np.float32); edge=np.array([235,190,110],np.float32); white=np.array([255,250,240],np.float32)
+    R=fw*0.21*grow*(0.9+0.1*np.sin(t*5)); col=np.array(col,np.float32); edge=np.array([235,190,110],np.float32); white=np.array([255,250,240],np.float32)
     for tg,jit,ln,cur,thk in FIL:
         if tg>=0 and tg<len(targets): base=np.arctan2(*(targets[tg]-c)[::-1])
         else: base=jit*14
-        ang=base+jit*0.8+0.05*np.sin(t*3+ln*10)
+        ang=base+jit*0.8+0.12*np.sin(t*2.5+ln*10)+0.04*np.sin(t*7+cur*5)
         L_=R*ln*(0.92+0.08*np.sin(t*4+cur*7))
         d=np.array([np.cos(ang),np.sin(ang)]); n=np.array([-d[1],d[0]])
         pts=[c+d*L_*u+n*cur*L_*0.6*np.sin(np.pi*u*0.9) for u in np.linspace(0,1,16)]
@@ -68,6 +68,17 @@ def star(L,c,fw,col,t,targets,grow):
         p=c+dd*fw*0.015*grow; r=max(3,int(fw*0.010))
         cv2.circle(L,tuple(np.int32(p)),r,(240,205,140),-1,cv2.LINE_AA)
         cv2.circle(L,tuple(np.int32(p-[r*0.25,r*0.25])),max(2,int(r*0.6)),tuple(float(x) for x in white*0.9),-1,cv2.LINE_AA)
+STABLE=[168,6,197,195,5,4,1,33,133,362,263,234,454,93,323,116,345,123,352,50,280]
+gap_all=np.linalg.norm(F[:,13]-F[:,14],axis=1)/np.linalg.norm(F[:,234]-F[:,454],axis=1)
+cand=[k for k in range(N) if LP[k].max()<0.02] or list(range(N))
+REF=min(cand,key=lambda k:gap_all[k])
+fr=F[REF][:468]; fwr=np.linalg.norm(fr[234]-fr[454])
+MODREF=[fr[61]+(fr[61]-fr[291])/np.linalg.norm(fr[61]-fr[291])*fwr*0.035, fr[291]+(fr[291]-fr[61])/np.linalg.norm(fr[291]-fr[61])*fwr*0.035]
+MOD=np.zeros((N,2,2))
+for k in range(N):
+    Mk,_=cv2.estimateAffinePartial2D(fr[STABLE].astype(np.float32),F[k][STABLE].astype(np.float32))
+    for sd in (0,1): MOD[k,sd]=Mk[:,:2]@MODREF[sd]+Mk[:,2]
+MOD=gaussian_filter1d(MOD,2.0,axis=0)
 SIDES=dict(corner=(61,291),other=(291,61),zyg=(123,352),lao=(205,425),ris=(132,361),dao=(150,379),llsI=(39,269),bucc=(93,323),dli=(84,314),ulip=(40,270),llip=(91,321))
 vw=None
 for i in (only if only else range(N)):
@@ -96,7 +107,7 @@ for i in (only if only else range(N)):
     tend=cv2.GaussianBlur(np.clip((0.35-sat)/0.25,0,1)*np.clip((val-0.6)/0.3,0,1),(0,0),1.5)  # white seams
     # local focus around the modiolus during the lip part
     yy,xx=np.mgrid[0:img.shape[0],0:img.shape[1]]
-    g=lambda k:f[SIDES[k][sa]]; cnr=g('corner')+(g('corner')-g('other'))*0.06
+    g=lambda k:f[SIDES[k][sa]]; cnr=MOD[i,sa]
     near=np.exp(-((xx-cnr[0])**2+(yy-cnr[1])**2)/(2*(fw*0.22)**2))
     focus=(1-lp)*0.9+lp*(0.3+0.8*near)
     var=0.6+0.4*fib[...,0]                                          # uneven opacity: some parts lighter, some stronger
@@ -114,13 +125,6 @@ for i in (only if only else range(N)):
         img+=rad[...,None]*np.array([70,60,45],np.float32)
         tg=[g('zyg'),g('lao'),g('ris'),g('dao'),g('bucc'),g('ulip'),g('llip')]
         SL=np.zeros_like(img); star(SL,cnr,fw,CY,t,tg,grow)
-        # same knot seen inside the mouth: second star just inside the corner
-        inner=f[308 if sa==1 else 78]; ctr=f[INLIP].mean(0)
-        gap=np.linalg.norm(f[13]-f[14])/fw
-        if gap>0.06:
-            ip=inner+(ctr-inner)*0.38
-            SI=np.zeros_like(img); star(SI,ip,fw*0.55,CY,t+1.3,[ip+(ip-cnr)*3+np.array([0,-fw*0.2]),ip+(ip-cnr)*3+np.array([0,fw*0.2]),ip+np.array([0,-fw]),ip+np.array([0,fw])],grow)
-            SL=np.maximum(SL,SI*np.clip((gap-0.06)/0.05,0,1))
         gl=np.maximum(SL,cv2.GaussianBlur(SL,(0,0),fw*0.012)*0.9)+cv2.GaussianBlur(SL,(0,0),fw*0.04)*0.35
         sm=np.clip(SL.max(2)/200.0,0,0.85); sm=cv2.GaussianBlur(sm,(0,0),1.2)*lp
         img=img*(1-sm[...,None])+SL*sm[...,None]
