@@ -86,6 +86,14 @@ for (oa,ob,en,ar) in SUBS:
     ev(st,en_,"{\\an2\\pos(540,1425)\\fad(80,80)}"+" ".join(parts),"En",8)
     arc="&H00E6E6E6&" if palAt(a)=="navy" else GREY
     ev(st,en_,f"{{\\an2\\pos(540,1592)\\fad(80,80)\\1c{arc}}}{ar}","Ar",9)
+# ---- v2 keyword labels under the popped object
+for name in KW:
+    pal=[s for s in S if s[0]==name][0][3]; A=bgr(P[pal][3])
+    for d in kw_timeline(name):
+        a,b=d["t0"]+0.08,d["t1"]+0.12
+        ev(a,b,f"{{\\an5\\pos(540,1188)\\fnInter\\b1\\fs46\\fsp3\\c{DARK}{POP}\\fad(0,120)}}{d['en']}","G",7)
+        ev(a+0.06,b,f"{{\\an5\\pos(540,1252)\\fnNoto Naskh Arabic\\b1\\fs66\\c{A}\\fad(150,120)}}{d['ar']}","GA",7)
+
 HEAD_=r"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080

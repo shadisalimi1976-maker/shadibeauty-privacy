@@ -75,3 +75,36 @@ SUBS=[ # (orig start,end, EN, AR)
  (57.8,61.4,"A proposal turns a curatorial idea into a project","المقترح يحوّل الفكرة القيّمية إلى مشروع"),
  (61.4,65.23,"that others can understand, evaluate and support.","يستطيع الآخرون فهمه وتقييمه ودعمه."),
 ]
+# ---- v2: keyword objects that pop up (with a ding) when spoken: (orig word time, emoji, EN, AR)
+KW={
+ "s1":[(11.42,"🏷️","WORKING TITLE","العنوان المبدئي"),(12.64,"📝","ONE-SENTENCE SUMMARY","ملخّص في جملة واحدة")],
+ "s2":[(14.92,"💡","CURATORIAL IDEA","الفكرة القيّمية"),(16.28,"⭐","WHY IT MATTERS","لماذا يهمّ المشروع")],
+ "s3":[(18.70,"👥","PRIMARY AUDIENCE","الجمهور الأساسي"),(20.08,"👁️","VISITOR EXPERIENCE","تجربة الزائر")],
+ "s4":[(22.64,"📋","PRELIMINARY LIST","قائمة أولية"),(23.68,"🎨","ARTISTS","الفنانون"),(24.36,"🖼️","ARTWORKS","الأعمال الفنية"),(25.50,"✅","A CLEAR REASON","سبب واضح لكل اختيار")],
+ "s5":[(30.05,"📍","VENUE","المكان"),(30.92,"📅","DATES","التواريخ"),(31.68,"⏳","DURATION","المدة"),(32.62,"🎤","PUBLIC PROGRAMMES","البرامج العامة"),(33.80,"🤝","PARTNERS","الشركاء")],
+ "s6":[(35.86,"🔦","DISPLAY METHOD","طريقة العرض"),(37.04,"🧰","TECHNICAL NEEDS","المتطلبات التقنية"),(38.40,"🚚","TRANSPORT","النقل"),(39.58,"🛡️","INSURANCE","التأمين"),(40.52,"🔒","SECURITY","الأمن")],
+ "s7":[(42.00,"💰","BUDGET","الميزانية"),(42.92,"🪙","INCOME","الدخل"),(43.88,"🏦","FUNDING","التمويل"),(45.52,"❔","UNCERTAINTIES","العوامل غير المؤكدة")],
+ "s8":[(47.54,"📣","MARKETING","التسويق"),(48.28,"🛍️","SALES STRATEGY","استراتيجية المبيعات")],
+ "s9":[(49.54,"🗓️","EXECUTION TIMELINE","الجدول الزمني"),(51.20,"👤","RESPONSIBILITIES","المسؤوليات"),(52.32,"✅","EACH TASK","كل مهمة"),(53.18,"🔀","DECISION POINTS","نقاط القرار")],
+ "s10":[(54.66,"⚠️","MAJOR RISKS","المخاطر الكبرى"),(56.36,"🛡️","MITIGATION PLAN","خطة الحدّ من المخاطر")],
+}
+POPC=(540,920); POPS=250; TRAY_Y=770
+def kw_timeline(name):
+    """list of dicts: emoji,en,ar,t0 (pop), t1 (start flying to tray), idx, n"""
+    sec=[s for s in S if s[0]==name][0]; a,b=sec[1],sec[2]; L=KW[name]; out=[]
+    for i,(wt,e,en,ar) in enumerate(L):
+        t0=max(f(wt)-0.06,a+0.12)
+        nxt=max(f(L[i+1][0])-0.06,a+0.12) if i+1<len(L) else b-0.25
+        t1=max(t0+0.45,min(t0+1.25,nxt-0.12))
+        if i+1==len(L): t1=max(t0+0.45,min(t0+1.4,b-0.7))
+        out.append(dict(e=e,en=en,ar=ar,t0=t0,t1=t1,i=i,n=len(L)))
+    return out
+def tray_x(i,n): return 540+(i-(n-1)/2)*190
+def dings():
+    D=[]
+    for k in KW:
+        for d in kw_timeline(k): D.append((d["t0"],d["i"]))
+    for i,(wt,_,_) in enumerate(INTRO): D.append((f(wt)-0.1,i))
+    for i,(wt,_,_) in enumerate(OUTRO): D.append((f(wt)-0.1,i+2))
+    D.append((f(29.06)-0.05,4)); D.append((f(59.82)-0.06,1)); D.append((f(61.14)-0.06,3))
+    return sorted(D)

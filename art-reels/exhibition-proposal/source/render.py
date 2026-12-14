@@ -99,25 +99,42 @@ def draw_scene(fr,k,t):
             x,y,sc,dp=SLOTS[i]; ox,oy,r=float_off(t,i)
             paste(fr,sprite(ch,pal,2),x+ox,y+oy+80,BASE*sc*0.9,r,min(1,u/0.5)*0.32)
         return
-    # standard section: hero doc pops then bursts into objects
-    hero="⚙️" if name=="exec" else "📄"
-    hp=u/0.35
     if name=="exec":
         for i,(x,y,s) in enumerate([(540,900,430),(250,640,200),(850,1200,240)]):
             e=eob(u/0.5); paste(fr,sprite("⚙️",pal,0 if i==0 else 1),x,y,s*e*(1+0.15*ex),(t*40*(1 if i!=1 else -1.6))%360,1-ex)
         return
-    if u<0.6:
-        s=eob(hp) if u<0.35 else 1-eio((u-0.35)/0.25)
-        paste(fr,sprite(hero,pal,0),540,880,330*s,-12*(1-min(1,hp)),1)
-    for i,ch in enumerate(objs):
-        x,y,sc,dp=SLOTS[i%len(SLOTS)]
-        st=0.32+i*0.045; p=(u-st)/0.6
-        if p<=0: continue
-        e=eob(p); ox,oy,r=float_off(t,i)
-        cx=540+(x-540)*e; cy=880+(y-880)*e
-        # outward drift on exit
-        cx+= (x-540)*0.25*ex; cy+=(y-880)*0.25*ex
-        paste(fr,sprite(ch,pal,dp),cx+ox,cy+oy,BASE*sc*min(1,0.3+0.7*e)*(1+0.2*ex),r+20*(1-min(1,p)),min(1,p*2.5)*(1-ex))
+    # faint depth decor at the edges
+    kws=set(d[1] for d in KW[name])
+    dec=[c for c in objs if c not in kws][:3]
+    for i,(x,y) in enumerate([(70,1230),(1010,600),(1000,1250)][:len(dec)]):
+        ox,oy,r=float_off(t,i+9); paste(fr,sprite(dec[i],pal,2),x+ox,y+oy,170,r,min(1,u/0.6)*0.55*(1-ex))
+    TL=kw_timeline(name)
+    # tray discs
+    for d in TL:
+        if t<d["t1"]: continue
+        p=eio((t-d["t1"])/0.4); tx=tray_x(d["i"],d["n"])
+        disc(fr,tx,TRAY_Y,int(78*p),0.55*(1-ex))
+    for d in TL:
+        if t<d["t0"]: continue
+        sp=sprite(d["e"],pal,0); tx=tray_x(d["i"],d["n"]); ox,oy,r=float_off(t,d["i"])
+        if t<d["t1"]:
+            p=(t-d["t0"])/0.35; e=eob(p)
+            disc(fr,POPC[0],POPC[1],int(165*eio(p*1.4)),0.6*(1-ex))
+            paste(fr,sp,POPC[0]+ox*0.5,POPC[1]+90*(1-min(1,p))+oy*0.5,POPS*e,r*0.5+15*(1-min(1,p)),min(1,p*3)*(1-ex))
+        else:
+            q=eio((t-d["t1"])/0.4)
+            if q<1: disc(fr,POPC[0],POPC[1],int(165*(1-q)),0.6*(1-q))
+            x=POPC[0]+(tx-POPC[0])*q; y=POPC[1]+(TRAY_Y-POPC[1])*q-60*math.sin(math.pi*q)
+            paste(fr,sp,x+ox*0.5,y+oy*0.5,POPS+(118-POPS)*q,r*0.5,1-ex)
+_dcache={}
+def disc(fr,x,y,rad,alpha):
+    if rad<4 or alpha<=0.01: return
+    k=(rad,)
+    if k not in _dcache:
+        m=Image.new("L",(rad*2+60,rad*2+60),0); ImageDraw.Draw(m).ellipse([30,30,30+2*rad,30+2*rad],fill=255)
+        _dcache[k]=m.filter(ImageFilter.GaussianBlur(6))
+    m=_dcache[k]; im=Image.new("RGBA",m.size,(255,255,255,0)); im.putalpha(m.point(lambda v:int(v*alpha)))
+    fr.alpha_composite(im,(int(x-m.width/2),int(y-m.height/2)))
 def frame(t):
     k=scene_at(t); name,a,b,pal,_=S[k]
     base=bg(pal)

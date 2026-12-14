@@ -220,3 +220,67 @@ Dialogue: 8,0:00:54.78,0:00:58.20,En,,0,0,0,,{\an2\pos(540,1425)\fad(80,80)}{\kf
 Dialogue: 9,0:00:54.78,0:00:58.20,Ar,,0,0,0,,{\an2\pos(540,1592)\fad(80,80)\1c&H00555555&}المقترح يحوّل الفكرة القيّمية إلى مشروع
 Dialogue: 8,0:00:58.17,0:01:01.82,En,,0,0,0,,{\an2\pos(540,1425)\fad(80,80)}{\kf41\1c&H00262626&\2c&H00A8A8A8&\2a&H00&}that {\kf36\1c&H00262626&\2c&H00A8A8A8&\2a&H00&}others {\kf23\1c&H00262626&\2c&H00A8A8A8&\2a&H00&}can {\kf92\1c&H00262626&\2c&H00A8A8A8&\2a&H00&}understand, {\kf61\1c&H00262626&\2c&H00A8A8A8&\2a&H00&}evaluate {\kf39\1c&H00262626&\2c&H00A8A8A8&\2a&H00&}and {\kf30\1c&H00446689&\2c&H00A8A8A8&\2a&H00&}support.
 Dialogue: 9,0:00:58.17,0:01:01.82,Ar,,0,0,0,,{\an2\pos(540,1592)\fad(80,80)\1c&H00555555&}يستطيع الآخرون فهمه وتقييمه ودعمه.
+Dialogue: 7,0:00:11.09,0:00:12.16,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}WORKING TITLE
+Dialogue: 7,0:00:11.15,0:00:12.16,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H003057A6&\fad(150,120)}العنوان المبدئي
+Dialogue: 7,0:00:12.24,0:00:13.16,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}ONE-SENTENCE SUMMARY
+Dialogue: 7,0:00:12.30,0:00:13.16,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H003057A6&\fad(150,120)}ملخّص في جملة واحدة
+Dialogue: 7,0:00:14.40,0:00:15.60,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}CURATORIAL IDEA
+Dialogue: 7,0:00:14.46,0:00:15.60,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00945136&\fad(150,120)}الفكرة القيّمية
+Dialogue: 7,0:00:15.68,0:00:16.84,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}WHY IT MATTERS
+Dialogue: 7,0:00:15.74,0:00:16.84,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00945136&\fad(150,120)}لماذا يهمّ المشروع
+Dialogue: 7,0:00:17.96,0:00:19.18,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}PRIMARY AUDIENCE
+Dialogue: 7,0:00:18.02,0:00:19.18,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H005D3E9C&\fad(150,120)}الجمهور الأساسي
+Dialogue: 7,0:00:19.26,0:00:20.52,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}VISITOR EXPERIENCE
+Dialogue: 7,0:00:19.32,0:00:20.52,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H005D3E9C&\fad(150,120)}تجربة الزائر
+Dialogue: 7,0:00:21.68,0:00:22.58,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}PRELIMINARY LIST
+Dialogue: 7,0:00:21.74,0:00:22.58,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H004A693E&\fad(150,120)}قائمة أولية
+Dialogue: 7,0:00:22.66,0:00:23.22,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}ARTISTS
+Dialogue: 7,0:00:22.72,0:00:23.22,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H004A693E&\fad(150,120)}الفنانون
+Dialogue: 7,0:00:23.30,0:00:24.30,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}ARTWORKS
+Dialogue: 7,0:00:23.36,0:00:24.30,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H004A693E&\fad(150,120)}الأعمال الفنية
+Dialogue: 7,0:00:24.38,0:00:25.82,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}A CLEAR REASON
+Dialogue: 7,0:00:24.44,0:00:25.82,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H004A693E&\fad(150,120)}سبب واضح لكل اختيار
+Dialogue: 7,0:00:28.75,0:00:29.41,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}VENUE
+Dialogue: 7,0:00:28.81,0:00:29.41,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00944A5D&\fad(150,120)}المكان
+Dialogue: 7,0:00:29.49,0:00:30.13,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}DATES
+Dialogue: 7,0:00:29.55,0:00:30.13,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00944A5D&\fad(150,120)}التواريخ
+Dialogue: 7,0:00:30.21,0:00:31.01,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}DURATION
+Dialogue: 7,0:00:30.27,0:00:31.01,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00944A5D&\fad(150,120)}المدة
+Dialogue: 7,0:00:31.09,0:00:32.13,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}PUBLIC PROGRAMMES
+Dialogue: 7,0:00:31.15,0:00:32.13,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00944A5D&\fad(150,120)}البرامج العامة
+Dialogue: 7,0:00:32.21,0:00:32.97,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}PARTNERS
+Dialogue: 7,0:00:32.27,0:00:32.97,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00944A5D&\fad(150,120)}الشركاء
+Dialogue: 7,0:00:34.15,0:00:35.18,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}DISPLAY METHOD
+Dialogue: 7,0:00:34.21,0:00:35.18,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H0069512E&\fad(150,120)}طريقة العرض
+Dialogue: 7,0:00:35.26,0:00:36.47,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}TECHNICAL NEEDS
+Dialogue: 7,0:00:35.32,0:00:36.47,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H0069512E&\fad(150,120)}المتطلبات التقنية
+Dialogue: 7,0:00:36.55,0:00:37.58,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}TRANSPORT
+Dialogue: 7,0:00:36.61,0:00:37.58,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H0069512E&\fad(150,120)}النقل
+Dialogue: 7,0:00:37.66,0:00:38.47,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}INSURANCE
+Dialogue: 7,0:00:37.72,0:00:38.47,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H0069512E&\fad(150,120)}التأمين
+Dialogue: 7,0:00:38.55,0:00:39.04,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}SECURITY
+Dialogue: 7,0:00:38.61,0:00:39.04,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H0069512E&\fad(150,120)}الأمن
+Dialogue: 7,0:00:39.94,0:00:40.73,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}BUDGET
+Dialogue: 7,0:00:40.00,0:00:40.73,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00176D8F&\fad(150,120)}الميزانية
+Dialogue: 7,0:00:40.81,0:00:41.64,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}INCOME
+Dialogue: 7,0:00:40.87,0:00:41.64,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00176D8F&\fad(150,120)}الدخل
+Dialogue: 7,0:00:41.72,0:00:43.01,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}FUNDING
+Dialogue: 7,0:00:41.78,0:00:43.01,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00176D8F&\fad(150,120)}التمويل
+Dialogue: 7,0:00:43.26,0:00:43.82,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}UNCERTAINTIES
+Dialogue: 7,0:00:43.32,0:00:43.82,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00176D8F&\fad(150,120)}العوامل غير المؤكدة
+Dialogue: 7,0:00:45.17,0:00:45.79,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}MARKETING
+Dialogue: 7,0:00:45.23,0:00:45.79,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H003246A3&\fad(150,120)}التسويق
+Dialogue: 7,0:00:45.87,0:00:46.37,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}SALES STRATEGY
+Dialogue: 7,0:00:45.93,0:00:46.37,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H003246A3&\fad(150,120)}استراتيجية المبيعات
+Dialogue: 7,0:00:47.15,0:00:48.44,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}EXECUTION TIMELINE
+Dialogue: 7,0:00:47.21,0:00:48.44,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00616D1F&\fad(150,120)}الجدول الزمني
+Dialogue: 7,0:00:48.62,0:00:49.60,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}RESPONSIBILITIES
+Dialogue: 7,0:00:48.68,0:00:49.60,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00616D1F&\fad(150,120)}المسؤوليات
+Dialogue: 7,0:00:49.68,0:00:50.41,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}EACH TASK
+Dialogue: 7,0:00:49.74,0:00:50.41,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00616D1F&\fad(150,120)}كل مهمة
+Dialogue: 7,0:00:50.49,0:00:51.23,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}DECISION POINTS
+Dialogue: 7,0:00:50.55,0:00:51.23,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00616D1F&\fad(150,120)}نقاط القرار
+Dialogue: 7,0:00:52.01,0:00:53.30,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}MAJOR RISKS
+Dialogue: 7,0:00:52.07,0:00:53.30,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00614A46&\fad(150,120)}المخاطر الكبرى
+Dialogue: 7,0:00:53.49,0:00:54.30,G,,0,0,0,,{\an5\pos(540,1188)\fnInter\b1\fs46\fsp3\c&H00262626&\fscx60\fscy60\alpha&HFF&\t(0,200,\fscx104\fscy104\alpha&H00&)\t(200,300,\fscx100\fscy100)\fad(0,120)}MITIGATION PLAN
+Dialogue: 7,0:00:53.55,0:00:54.30,GA,,0,0,0,,{\an5\pos(540,1252)\fnNoto Naskh Arabic\b1\fs66\c&H00614A46&\fad(150,120)}خطة الحدّ من المخاطر
