@@ -18,7 +18,7 @@ Save this for the next time you plan an exhibition.
 
 ## Hashtags
 
-#LesSens #Curation #ContemporaryArt #تنسيق_فني #فن_معاصر
+#Curation #ContemporaryArt #تنسيق_فني #فن_معاصر
 
 ## Voice-over (English)
 
