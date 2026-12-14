@@ -118,3 +118,15 @@
 - For: dry, blemished, dull and rough skin.
 - متن استوری: «لک‌ها کم‌رنگ‌تر، پوستت یکدست‌تر و پرنورتر.»
 - Story line: "Spots look lighter, your skin looks more even and glowing."
+
+## ۱۱. سرم آزلائیک اسید ۱۰ + هیالورون آنوا | Anua Azelaic Acid 10 + Hyaluron Redness Soothing Serum
+- چیست: سرم سبک و آرام‌کننده با آزلائیک اسید و هیالورونیک اسید، ۳۰ میل.
+- What: a light, soothing serum with azelaic acid and hyaluronic acid, 30 ml.
+- برای چه مشکلی: قرمزی، پوست تحریک‌شده و حساس.
+- Problem: redness, irritated and sensitive skin.
+- ویژگی: روی بسته‌بندی نوشته شده غیرکومدون‌زا (منافذ را نمی‌بندد).
+- Feature: the packaging says non-comedogenic (does not clog pores).
+- مناسب: پوست حساس و تحریک‌شده.
+- For: sensitive, irritated skin.
+- متن استوری: «اون قرمزی که هر روز تو آینه می‌بینی، آروم‌تر.»
+- Story line: "That redness you see in the mirror every day, calmer."
