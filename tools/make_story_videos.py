@@ -57,6 +57,36 @@ def panel(text, sz, fg, bg, accent=None, sub=None):
         w_, b = tw(d, sub, sf); d.text(((W-w_)//2 - b[0], y - b[1] + 6), sub, font=sf, fill=accent or fg, direction="rtl", language="fa")
     return img
 
+
+def make_badge(D=520):
+    im = Image.new("RGBA", (D, D), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = D/2
+    pts = []
+    for k in range(48):
+        r = c*0.98 if k % 2 == 0 else c*0.88; a = math.pi*2*k/48
+        pts.append((c + r*math.cos(a), c + r*math.sin(a)))
+    sh = Image.new("RGBA", (D, D), (0, 0, 0, 0)); ImageDraw.Draw(sh).polygon([(x+6, y+10) for x, y in pts], fill=(0, 0, 0, 110))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d.polygon(pts, fill=(201, 150, 40, 255))
+    # gold gradient disc
+    g = Image.new("RGBA", (D, D), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+    for i in range(int(c*0.84), 0, -2):
+        t = i/(c*0.84); col = (int(255-40*t), int(222-70*t), int(110-80*t), 255)
+        gd.ellipse((c-i, c-i, c+i, c+i), fill=col)
+    im.alpha_composite(g)
+    d.ellipse((c*0.22, c*0.22, D-c*0.22, D-c*0.22), outline=(120, 80, 10, 255), width=5)
+    d.ellipse((c*0.27, c*0.27, D-c*0.27, D-c*0.27), outline=(255, 245, 200, 255), width=3)
+    def ctext(txt, y, sz, col, w=800):
+        f = ImageFont.truetype(f"{FD}/Vaz-{w}.ttf", sz)
+        b = d.textbbox((0, 0), txt, font=f, direction="rtl", language="fa")
+        d.text((c-(b[2]-b[0])/2-b[0], y-b[1]), txt, font=f, fill=col, direction="rtl", language="fa")
+    ctext("بهترین‌های", c*0.50, 52, (70, 40, 0, 255))
+    ctext("۲۰۲۶", c*0.78, 120, (90, 20, 20, 255))
+    ctext("انتخاب شادی\u200cبیوتی", c*1.36, 33, (70, 40, 0, 255), 800)
+    for sx in (-1, 1):
+        x = c + sx*c*0.60; y = c*1.05; r = 14
+        d.polygon([(x, y-r), (x+r*0.3, y-r*0.3), (x+r, y), (x+r*0.3, y+r*0.3), (x, y+r), (x-r*0.3, y+r*0.3), (x-r, y), (x-r*0.3, y-r*0.3)], fill=(120, 30, 30, 255))
+    return im.resize((D//2, D//2), Image.LANCZOS)
+
 def ease(x): x = max(0, min(1, x)); return x*x*(3-2*x)
 
 def audio(path, seed):
@@ -104,6 +134,7 @@ def render(i):
     mask = Image.new("L", (IW, IH), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, IW-1, IH-1), 40, fill=255)
     big = base.resize((int(IW*1.25), int(IH*1.25)), Image.LANCZOS)
     def top(img): return 100 + max(0, (262 - img.height)//2)
+    BADGE = make_badge(); BX, BY = IX+IW-200, IY-40
     beats = [(A, 0.2, 5.0, top(A)), (B, 5.3, 10.6, top(B)), (C, 11.0, DUR, top(C))]
     for fr in range(FPS*DUR):
         t = fr/FPS
@@ -119,6 +150,19 @@ def render(i):
             od.ellipse((x-r, y-r, x+r, y+r), fill=(255, 255, 255, max(0, al)))
         inner.alpha_composite(ov); inner.alpha_composite(wm.crop(((W-IW)//2, 0, (W-IW)//2+IW, 80)), (0, IH-95))
         frame = bg.copy(); frame.paste(inner, (IX, IY), mask)
+        if t > 0.5:
+            u = min(1, (t-0.5)/0.5); sc = 1 + 0.25*math.sin(u*math.pi)*(1-u) if u < 1 else 1
+            sc = sc*ease(u*2) if u < 0.5 else sc
+            sc *= 1 + 0.03*math.sin(t*3)
+            ang = 6*math.sin(t*1.6)
+            bimg = BADGE.rotate(ang, resample=Image.BICUBIC, expand=True)
+            sz_ = max(2, int(bimg.width*sc)); bimg = bimg.resize((sz_, sz_), Image.BILINEAR)
+            if 0 < (t % 4) < 0.6:
+                sh_ = Image.new("RGBA", bimg.size, (0, 0, 0, 0)); xx = int((t % 4)/0.6*sz_*1.6)-sz_//3
+                ImageDraw.Draw(sh_).polygon([(xx, 0), (xx+40, 0), (xx-sz_//2+40, sz_), (xx-sz_//2, sz_)], fill=(255, 255, 255, 120))
+                sh_.putalpha(Image.fromarray(np.minimum(np.array(sh_.getchannel("A")), np.array(bimg.getchannel("A")))))
+                bimg = bimg.copy(); bimg.alpha_composite(sh_)
+            frame.alpha_composite(bimg, (BX+130-sz_//2, BY+130-sz_//2))
         for (img, s, e, y) in beats:
             if s <= t <= e:
                 a = ease((t-s)/0.45) * (1 if e >= DUR else ease((e-t)/0.35))
