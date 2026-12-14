@@ -524,7 +524,7 @@ Day 11 of 30 · Masters of Modern Iranian Art. Tomorrow: Jazeh Tabatabai.
 ### Day 12 · Jazeh Tabatabai (estate: camera and light motion only)
 
 Facts checked 14 Dec 2026: BBC Persian obituary (9 Feb 2008), Wikipedia, artnet, Grey Art Museum NYU collection page, Christie's lot archive.
-Notes: born 17 January 1931 in Tehran, died 9 February 2008 in Tehran, aged 77 (BBC Persian, artnet). BBC Persian lists the Louvre and The Met among collections, but The Met's own collection search returns nothing, so we leave both out. Wikipedia calls his gallery "the first in Iran"; that is not true (Grigorian's Galerie Esthétique came earlier), so we say "one of the first private galleries", as Khosrow Sinai told BBC Persian. Auction: two scrap-iron sculptures sold at Christie's for 50,000 each (GBP 2019 London, USD 2016 Dubai); we mention this softly.
+Notes: "the Picasso of Iran" is a popular nickname, used in quotation marks in the BBC Persian headline and widely in Persian media; never write that the BBC called him that. Born 17 January 1931 in Tehran, died 9 February 2008 in Tehran, aged 77 (BBC Persian, artnet). BBC Persian lists the Louvre and The Met among collections, but The Met's own collection search returns nothing, so we leave both out. Wikipedia calls his gallery "the first in Iran"; that is not true (Grigorian's Galerie Esthétique came earlier), so we say "one of the first private galleries", as Khosrow Sinai told BBC Persian. Auction: two scrap-iron sculptures sold at Christie's for 50,000 each (GBP 2019 London, USD 2016 Dubai); we mention this softly.
 
 | Shot | Real image (source · credit) | Motion prompt |
 |---|---|---|
@@ -547,7 +547,7 @@ He welded old car parts and scrap iron into people with faces, moods and jokes.
 Jazeh Tabatabai (1931–2008) was born in Tehran. He was a painter, sculptor, poet and playwright, and published more than 40 books of stories, poems, plays and art criticism.
 His paintings drew on Qajar painting and the folklore of the city. His sculptures, welded from scrap iron and old machine parts, are what made him famous.
 In Tehran he founded and ran the Modern Iranian Art Gallery, one of the first private galleries in Iran. He lived among his iron sculptures until the end.
-When he died in Tehran in February 2008, BBC Persian called him "the Picasso of Iran".
+He died in Tehran in February 2008. In Iran many people know him by the nickname "the Picasso of Iran".
 His 1961 watercolour Face in the Tree Branches is in the Grey Art Museum at New York University.
 Day 12 of 30 · Masters of Modern Iranian Art. Tomorrow: Mohammad Ehsai.
 © Estate of Jazeh Tabatabai · images courtesy Christie's and Grey Art Museum, New York University Art Collection, Gift of Abby Weed Grey · photos: BBC Persian.
@@ -561,4 +561,4 @@ Day 12 of 30 · Masters of Modern Iranian Art. Tomorrow: Mohammad Ehsai.
 5. His paintings looked back to old Qajar art and the stories of the city.
 6. He opened one of the first private galleries in Iran.
 7. He lived among his iron sculptures until the very end.
-8. When he died in 2008, the BBC called him the Picasso of Iran.
+(Line 8 dropped 14 Dec: "the Picasso of Iran" is a popular nickname that BBC Persian quoted in its headline, not the BBC's own words. In the video the lines run 3, 4, 1, 2, 5, 6, 7 so it opens on his name.)
