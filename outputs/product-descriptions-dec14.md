@@ -106,3 +106,15 @@
 - For: skin showing signs of aging.
 - متن استوری: «برای روزهایی که پوستت دیگه مثل قبل سفت نیست.»
 - Story line: "For the days your skin isn't as firm as it used to be."
+
+## ۱۰. سرم نیاسین ترانگزامیک ۱۳٪ درما فکتوری | Derma Factory Niacin Tranexamic 13% Serum
+- چیست: سرم روشن‌کننده با نیاسینامید و ترانگزامیک اسید، بدون عطر، pH 6.4.
+- What: a brightening serum with niacinamide and tranexamic acid, no fragrance, pH 6.4.
+- برای چه مشکلی: لک، رنگ ناصاف پوست و کدری.
+- Problem: dark spots, uneven skin tone and dullness.
+- روی برچسب: آبرسان، سفت‌کننده، روشن‌کننده، احیاکننده.
+- On the label: moisturizing, firming, brightening, revitalizing.
+- مناسب: پوست خشک، لک‌دار، کدر و زبر.
+- For: dry, blemished, dull and rough skin.
+- متن استوری: «لک‌ها کم‌رنگ‌تر، پوستت یکدست‌تر و پرنورتر.»
+- Story line: "Spots look lighter, your skin looks more even and glowing."
