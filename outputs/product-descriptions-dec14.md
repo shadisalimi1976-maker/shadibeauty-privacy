@@ -144,3 +144,17 @@
 - **نکته:** قبل از هر ادعای بیشتر، لیست کامل ترکیبات را روی جعبه واقعی چک کن.
 - **Story line:** "When your skin feels tight and thirsty, give it a drink."
 - **متن استوری:** «وقتی پوستت کشیده و تشنه‌ست، بهش آب بده.»
+
+## 13. ISOV Complex AC Bubble Cleanser (150 ml)
+## ۱۳. فوم شستشوی ایزوو کمپلکس AC (۱۵۰ میل)
+
+- **What:** a foaming pump face wash from ISOV's Complex AC line (the AC line is for blemish-prone skin).
+- **چیست:** فوم شستشوی پمپی صورت از خط Complex AC ایزوو (خط AC برای پوست مستعد جوش است).
+- **Problem:** oily skin, clogged pores and breakouts; skin that never feels really clean.
+- **برای چه مشکلی:** پوست چرب، منافذ بسته و جوش؛ پوستی که هیچ‌وقت حس تمیزی واقعی ندارد.
+- **For:** all skin types (box says "All Skin Type"), especially oily and acne-prone skin.
+- **برای چه کسی:** همه پوست‌ها (روی جعبه: «All Skin Type»)، مخصوصاً پوست چرب و جوش‌دار.
+- **Note:** the small lines under the name were unreadable in the photo; check the real bottle before using them.
+- **نکته:** خط‌های ریز زیر اسم در عکس خوانا نبود؛ قبل از استفاده روی بطری واقعی چک کن.
+- **Story line:** "Clean skin that doesn't feel tight or dry."
+- **متن استوری:** «پوست تمیز، بدون کشیدگی و خشکی.»
