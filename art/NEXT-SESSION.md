@@ -12,7 +12,7 @@ Shadi's feedback (10 Dec 2026):
 Christie's image URLs for Zenderoudi are in the Christie's search results (provider christies-com, auction-lots/search_lots, query "Zenderoudi"), e.g. Saiee Cetareha 1962, Rahim 1969, Faka + Lamlam 1969, Saad 1981, De chaque cote les etoiles fusent 1977, Tch + Tch + Tchh 1972.
 
 ## State on 11 Dec 2026
-- Packages written: Days 1 to 11 (Day 11 Massoud Arabshahi, 13 Dec). Next: Day 12 Jazeh Tabatabai. The Met display images download fine (collectionapi iiif "restricted" link from the page).
+- Packages written: Days 1 to 12 (Day 12 Jazeh Tabatabai, 14 Dec). Next: Day 13 Mohammad Ehsai. The Met display images download fine (collectionapi iiif "restricted" link from the page).
 - Videos made: Days 1 to 8 in art/reels/. Sepehri has a voice version with English subtitles (day06-sohrab-sepehri-voice-subtitles.mp4) and its caption (day06-caption-voice.txt).
 - New standing rules from Shadi: every voiceover video gets burned-in English subtitles timed to her voice; every caption tells the biography; one separate video per artist.
 - To do: rebuild Days 2, 3, 4, 5, 8 (and 9) with real downloaded images, full-screen pans, dissolves, her voice and subtitles once she sends recordings. Scripts are in the plan file.

@@ -114,3 +114,13 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | arabshahi/00-portrait-arabshahi.jpg | Portrait | https://www.bbc.com/persian/arts-49754614 | as credited on the page | to save by hand (Wikipedia's 2007 photo is not free to reuse) |
 | arabshahi/03-untitled-1978.jpg | Untitled, 1978, oil on aluminium on canvas, USD 277,000 | https://www.christies.com/en/lot/lot-5059597 | Image courtesy Christie's | to save by hand |
 | arabshahi/04-soleil-dor-1970.jpg | Soleil d'Or, 1970 | https://onlineonly.christies.com/sso?ObjectID=22443.57&LotNumber=57 | Image courtesy Christie's | to save by hand |
+
+## Jazeh Tabatabai (1931–2008) · Day 12 · © Estate of Jazeh Tabatabai
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| tabatabai/00-portrait-tabatabai-bbc.jpg | Tabatabai with one of his metal instruments | https://www.bbc.com/persian/arts/story/2008/02/080209_m-mz-jazeh-tabatabaei-death | Photo: BBC Persian | downloaded (203 x 265) |
+| tabatabai/01-face-in-the-tree-branches-1961.jpg | Face in the Tree Branches, 1961, watercolour and ink on paper | https://greyartmuseum.nyu.edu/collection?artist=jazeh-tabatabai | Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.118 | downloaded (372 x 500) |
+| tabatabai/02-painting-bbc-persian.jpg | Three horses, painting (untitled, undated) | same BBC Persian page | Photo: BBC Persian | downloaded (203 x 152, very small) |
+| tabatabai/03-untitled-scrap-iron-1970s.jpg | Untitled, c. 1970s, welded scrap iron, GBP 50,000 (London, 23 Oct 2019) | https://www.christies.com/en/lot/lot-6230354 | Image courtesy Christie's | to save by hand |
+| tabatabai/04-how-are-you-dinner-is-ready-1981.jpg | How are you? Dinner is Ready!, 1981, welded scrap iron, USD 50,000 (Dubai, 16 Mar 2016) | https://www.christies.com/en/lot/lot-5976721 | Image courtesy Christie's | to save by hand |

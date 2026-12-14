@@ -518,3 +518,47 @@ Day 11 of 30 · Masters of Modern Iranian Art. Tomorrow: Jazeh Tabatabai.
 6. He built huge reliefs for buildings, in Tehran and in California.
 7. In 2008, one of his paintings sold for 277,000 dollars at Christie's Dubai.
 8. Today his early works are in The Met.
+
+---
+
+### Day 12 · Jazeh Tabatabai (estate: camera and light motion only)
+
+Facts checked 14 Dec 2026: BBC Persian obituary (9 Feb 2008), Wikipedia, artnet, Grey Art Museum NYU collection page, Christie's lot archive.
+Notes: born 17 January 1931 in Tehran, died 9 February 2008 in Tehran, aged 77 (BBC Persian, artnet). BBC Persian lists the Louvre and The Met among collections, but The Met's own collection search returns nothing, so we leave both out. Wikipedia calls his gallery "the first in Iran"; that is not true (Grigorian's Galerie Esthétique came earlier), so we say "one of the first private galleries", as Khosrow Sinai told BBC Persian. Auction: two scrap-iron sculptures sold at Christie's for 50,000 each (GBP 2019 London, USD 2016 Dubai); we mention this softly.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the head of *Untitled*, c. 1970s, welded scrap iron, 120 cm · christies.com/en/lot/lot-6230354 · image courtesy Christie's (save by hand) | `extreme slow push-in on the welded iron face, a warm light slides over the rusted metal, nothing else moves` |
+| 2 | The same sculpture, full screen | `slow orbit of the camera, sculpture stays still, soft studio light` |
+| 3 | Tabatabai singing with one of his metal instruments, among his iron works · art/images/tabatabai/00-portrait-tabatabai-bbc.jpg · bbc.com/persian/arts/story/2008/02/080209_m-mz-jazeh-tabatabaei-death · photo: BBC Persian | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *How are you? Dinner is Ready!*, 1981, welded scrap iron, 125 cm · christies.com/en/lot/lot-5976721 · image courtesy Christie's (save by hand) | `slow vertical pan from the head down to the feet, light catches the iron edges` |
+| 5 | Macro of the face hidden in the branches, *Face in the Tree Branches*, 1961 · art/images/tabatabai/01-face-in-the-tree-branches-1961.jpg · greyartmuseum.nyu.edu/collection?artist=jazeh-tabatabai · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.118 | `slow push-in on the face in the branches, colour glows as soft light passes` |
+| 6 | The same watercolour, full screen | `slow vertical pan from the treetops down to the written lines and his signature` |
+| 7 | Three horses, painting shown in the BBC Persian obituary (title and date not given) · art/images/tabatabai/02-painting-bbc-persian.jpg · photo: BBC Persian | `slow drift right across the three horses' heads, nothing else moves` |
+| 8 | *Untitled* scrap-iron sculpture, wide | `slow pull-back, hold` |
+
+Downloaded: shots 3, 5, 6, 7 (small files: upscale in Higgsfield without changing anything; shot 7 is very small, 203 px, so use it short or swap for a better photo). Shots 1, 2, 4, 8 need saving from the two Christie's pages.
+On-screen (shot 3 only): Jazeh Tabatabai · 1931–2008
+Music: playful santur and a light tonbak, with a soft metallic chime on the cuts.
+Grade: rust, iron grey and warm watercolour colours.
+
+**Caption:**
+He welded old car parts and scrap iron into people with faces, moods and jokes.
+Jazeh Tabatabai (1931–2008) was born in Tehran. He was a painter, sculptor, poet and playwright, and published more than 40 books of stories, poems, plays and art criticism.
+His paintings drew on Qajar painting and the folklore of the city. His sculptures, welded from scrap iron and old machine parts, are what made him famous.
+In Tehran he founded and ran the Modern Iranian Art Gallery, one of the first private galleries in Iran. He lived among his iron sculptures until the end.
+When he died in Tehran in February 2008, BBC Persian called him "the Picasso of Iran".
+His 1961 watercolour Face in the Tree Branches is in the Grey Art Museum at New York University.
+Day 12 of 30 · Masters of Modern Iranian Art. Tomorrow: Mohammad Ehsai.
+© Estate of Jazeh Tabatabai · images courtesy Christie's and Grey Art Museum, New York University Art Collection, Gift of Abby Weed Grey · photos: BBC Persian.
+#iranianart #iraniansculpture #jazehtabatabai
+
+**Voiceover with biography (Shadi records, ~25 s, one line per shot):**
+1. Sculptures made from car parts and scrap.
+2. Every piece of junk became a person, with a face and a mood.
+3. Jazeh Tabatabai was born in Tehran in 1931.
+4. He was a painter, a sculptor, a poet and a playwright.
+5. His paintings looked back to old Qajar art and the stories of the city.
+6. He opened one of the first private galleries in Iran.
+7. He lived among his iron sculptures until the very end.
+8. When he died in 2008, the BBC called him the Picasso of Iran.
