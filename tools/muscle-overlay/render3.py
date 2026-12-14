@@ -29,13 +29,23 @@ def warp(f,shape):
         reg[:]=reg*(1-mm)+patch*mm
     return outI
 def lipphase():
+    from scipy.ndimage import maximum_filter1d, minimum_filter1d
     fw=np.linalg.norm(F[:,234]-F[:,454],axis=1); dist=np.full((N,2),9e9)
-    for s,ci in enumerate((61,291)):
+    for s_,ci in enumerate((61,291)):
         for h in range(2):
-            for tip in (4,8,12):
-                dd=np.linalg.norm(H[:,h,tip]-F[:,ci],axis=1)/fw; dist[:,s]=np.fmin(dist[:,s],np.nan_to_num(dd,nan=9e9))
-    on=gaussian_filter1d((dist<0.22).astype(float),4,axis=0); return np.clip(on*1.6,0,1)
-LP=lipphase(); SA=np.argmax(gaussian_filter1d(LP,15,axis=0),axis=1); ONSET=[int(np.argmax(LP[:,s]>0.05)) for s in (0,1)]
+            dd=np.nanmin(np.linalg.norm(H[:,h,:,:]-F[:,ci][:,None,:],axis=2),axis=1)/fw if True else 0
+            dist[:,s_]=np.fmin(dist[:,s_],np.nan_to_num(dd,nan=9e9))
+    on=(dist<0.30).astype(float)
+    gap=np.linalg.norm(F[:,13]-F[:,14],axis=1)/fw
+    first=np.argmax(on.max(1)>0) if on.max()>0 else N
+    side=int(np.argmax(on.sum(0)))
+    mouth=((gap>0.07)&(np.arange(N)>=first)).astype(float)
+    on[:,side]=np.maximum(on[:,side],mouth)
+    on=minimum_filter1d(maximum_filter1d(on,45,axis=0),45,axis=0)   # fill short tracking gaps
+    on=gaussian_filter1d(on,4,axis=0); return np.clip(on*1.6,0,1)
+LP=lipphase(); SA=np.argmax(gaussian_filter1d(LP,15,axis=0)+np.array([0,1e-6]),axis=1)
+for k in range(1,N):
+    if LP[k].max()<0.05 or abs(LP[k,0]-LP[k,1])<0.05: SA[k]=SA[k-1]; ONSET=[int(np.argmax(LP[:,s]>0.05)) for s in (0,1)]
 def handmask(i,shape,fw):
     m=np.zeros(shape[:2],np.uint8)
     bones=[(0,1),(1,2),(2,3),(3,4),(0,5),(5,6),(6,7),(7,8),(5,9),(9,10),(10,11),(11,12),(9,13),(13,14),(14,15),(15,16),(13,17),(17,18),(18,19),(19,20),(0,17)]
@@ -68,7 +78,7 @@ def star(L,c,fw,col,t,targets,grow):
         p=c+dd*fw*0.015*grow; r=max(3,int(fw*0.010))
         cv2.circle(L,tuple(np.int32(p)),r,(240,205,140),-1,cv2.LINE_AA)
         cv2.circle(L,tuple(np.int32(p-[r*0.25,r*0.25])),max(2,int(r*0.6)),tuple(float(x) for x in white*0.9),-1,cv2.LINE_AA)
-STABLE=[168,6,197,195,5,4,1,33,133,362,263,234,454,93,323,116,345,123,352,50,280]
+LOCAL=([205,207,187,192,214,210,135,169,170,140,50,123],[425,427,411,416,434,430,364,394,395,369,280,352])
 gap_all=np.linalg.norm(F[:,13]-F[:,14],axis=1)/np.linalg.norm(F[:,234]-F[:,454],axis=1)
 cand=[k for k in range(N) if LP[k].max()<0.02] or list(range(N))
 REF=min(cand,key=lambda k:gap_all[k])
@@ -76,9 +86,10 @@ fr=F[REF][:468]; fwr=np.linalg.norm(fr[234]-fr[454])
 MODREF=[fr[61]+(fr[61]-fr[291])/np.linalg.norm(fr[61]-fr[291])*fwr*0.035, fr[291]+(fr[291]-fr[61])/np.linalg.norm(fr[291]-fr[61])*fwr*0.035]
 MOD=np.zeros((N,2,2))
 for k in range(N):
-    Mk,_=cv2.estimateAffinePartial2D(fr[STABLE].astype(np.float32),F[k][STABLE].astype(np.float32))
-    for sd in (0,1): MOD[k,sd]=Mk[:,:2]@MODREF[sd]+Mk[:,2]
-MOD=gaussian_filter1d(MOD,2.0,axis=0)
+    for sd in (0,1):
+        Mk,_=cv2.estimateAffine2D(fr[LOCAL[sd]].astype(np.float32),F[k][LOCAL[sd]].astype(np.float32))
+        MOD[k,sd]=Mk[:,:2]@MODREF[sd]+Mk[:,2]
+MOD=gaussian_filter1d(MOD,3.0,axis=0)
 SIDES=dict(corner=(61,291),other=(291,61),zyg=(123,352),lao=(205,425),ris=(132,361),dao=(150,379),llsI=(39,269),bucc=(93,323),dli=(84,314),ulip=(40,270),llip=(91,321))
 vw=None
 for i in (only if only else range(N)):
@@ -125,6 +136,12 @@ for i in (only if only else range(N)):
         img+=rad[...,None]*np.array([70,60,45],np.float32)
         tg=[g('zyg'),g('lao'),g('ris'),g('dao'),g('bucc'),g('ulip'),g('llip')]
         SL=np.zeros_like(img); star(SL,cnr,fw,CY,t,tg,grow)
+        # same junction seen from inside the mouth (only when the mouth is open)
+        gap=np.linalg.norm(f[13]-f[14])/fw
+        if gap>0.07:
+            il=f[INLIP]; ctr=il.mean(0); ip=il[np.argmin(np.linalg.norm(il-cnr,axis=1))]; ip=ip+(ctr-ip)*0.22
+            SI=np.zeros_like(img); star(SI,ip,fw*0.7,CY,t+0.7,[ip+(ip-ctr),ip+np.array([0,-fw]),ip+np.array([0,fw]),ctr],grow)
+            SL=np.maximum(SL,SI*np.clip((gap-0.07)/0.05,0,1))
         gl=np.maximum(SL,cv2.GaussianBlur(SL,(0,0),fw*0.012)*0.9)+cv2.GaussianBlur(SL,(0,0),fw*0.04)*0.35
         sm=np.clip(SL.max(2)/200.0,0,0.85); sm=cv2.GaussianBlur(sm,(0,0),1.2)*lp
         img=img*(1-sm[...,None])+SL*sm[...,None]
