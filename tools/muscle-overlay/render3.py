@@ -45,15 +45,30 @@ def handmask(i,shape,fw):
         for a,b in bones: cv2.line(m,tuple(p[a].astype(int)),tuple(p[b].astype(int)),255,int(fw*0.12))
         cv2.fillPoly(m,[cv2.convexHull(p[[0,1,2,5,9,13,17]].astype(np.int32))],255)
     return cv2.GaussianBlur(m,(0,0),fw*0.015)/255.0
-def star(L,c,fw,col,t,targets):
-    r=fw*0.08
-    for k in range(20):
-        ang=k*np.pi/10+0.25*np.sin(t*2+k); ln=r*(0.5+0.6*abs(np.sin(k*1.7+t*3)))
-        cv2.line(L,tuple(c.astype(int)),tuple((c+np.array([np.cos(ang),np.sin(ang)])*ln).astype(int)),col,max(2,int(fw*0.005)),cv2.LINE_AA)
-    for tg in targets:
-        cv2.line(L,tuple(c.astype(int)),tuple((c+(tg-c)*0.55).astype(int)),col,max(2,int(fw*0.007)),cv2.LINE_AA)
-    cv2.circle(L,tuple(c.astype(int)),int(fw*0.03),col,-1,cv2.LINE_AA); cv2.circle(L,tuple(c.astype(int)),int(fw*0.015),(255,255,255),-1,cv2.LINE_AA)
-SIDES=dict(corner=(61,291),other=(291,61),zyg=(123,352),lao=(205,425),ris=(132,361),dao=(150,379))
+RNG=np.random.default_rng(7)
+FIL=[]  # filament set: (target_index or -1, angle jitter, length, curvature, thickness)
+for k in range(46):
+    tgt=k%7 if k<35 else -1
+    FIL.append((tgt,RNG.normal(0,0.22),RNG.uniform(0.35,1.0),RNG.normal(0,0.35),RNG.uniform(0.6,1.3)))
+DOTS=RNG.normal(0,1,(14,2))
+def star(L,c,fw,col,t,targets,grow):
+    R=fw*0.21*grow; col=np.array(col,np.float32); edge=np.array([235,190,110],np.float32); white=np.array([255,250,240],np.float32)
+    for tg,jit,ln,cur,thk in FIL:
+        if tg>=0 and tg<len(targets): base=np.arctan2(*(targets[tg]-c)[::-1])
+        else: base=jit*14
+        ang=base+jit*0.8+0.05*np.sin(t*3+ln*10)
+        L_=R*ln*(0.92+0.08*np.sin(t*4+cur*7))
+        d=np.array([np.cos(ang),np.sin(ang)]); n=np.array([-d[1],d[0]])
+        pts=[c+d*L_*u+n*cur*L_*0.6*np.sin(np.pi*u*0.9) for u in np.linspace(0,1,16)]
+        for j in range(15):
+            u=j/15; w=max(1,int(fw*0.0075*thk*(1-u)**0.8)+1)
+            cc=(col*(1-u)+edge*u)*(1-0.35*u)
+            cv2.line(L,tuple(np.int32(pts[j])),tuple(np.int32(pts[j+1])),tuple(float(x) for x in cc),w,cv2.LINE_AA)
+    for dd in DOTS:   # bead-like core
+        p=c+dd*fw*0.015*grow; r=max(3,int(fw*0.010))
+        cv2.circle(L,tuple(np.int32(p)),r,(240,205,140),-1,cv2.LINE_AA)
+        cv2.circle(L,tuple(np.int32(p-[r*0.25,r*0.25])),max(2,int(r*0.6)),tuple(float(x) for x in white*0.9),-1,cv2.LINE_AA)
+SIDES=dict(corner=(61,291),other=(291,61),zyg=(123,352),lao=(205,425),ris=(132,361),dao=(150,379),llsI=(39,269),bucc=(93,323),dli=(84,314),ulip=(40,270),llip=(91,321))
 vw=None
 for i in (only if only else range(N)):
     img=cv2.imread(files[i]).astype(np.float32); f=F[i][:468]; t=i/30
@@ -69,23 +84,48 @@ for i in (only if only else range(N)):
     A=A*(1-0.75*cv2.GaussianBlur(lipm,(0,0),fw*0.01)/255.0)   # keep her own lips mostly visible
     hm=handmask(i,img.shape,fw); A=A*(1-hm)
     a_in=min(1,t/0.7)
-    # keep her real light & shadow: modulate texture by skin luminance
+    # --- pale, see-through muscle style (like the sample close-up) ---
     lum=cv2.cvtColor(np.clip(img,0,255).astype(np.uint8),cv2.COLOR_BGR2GRAY).astype(np.float32)
-    lum=cv2.GaussianBlur(lum,(0,0),fw*0.02); med=np.median(lum[m>0])
-    Wl=np.clip(W*(0.55+0.45*lum/med)[...,None],0,255)
-    hsv=cv2.cvtColor(np.clip(W,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV)
-    satw=cv2.GaussianBlur(np.clip(hsv[...,1].astype(np.float32)/110.0,0,1),(0,0),2)
-    alpha=(A*0.85*a_in*(1-0.25*lp)*(0.35+0.65*satw))[...,None]
-    img=img*(1-alpha)+Wl*alpha
+    lum=cv2.GaussianBlur(lum,(0,0),fw*0.02); med=np.median(lum[m>0]); shade=(0.6+0.4*lum/med)[...,None]
+    hsv=cv2.cvtColor(np.clip(W,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV).astype(np.float32)
+    sat=hsv[...,1]/255.0; val=hsv[...,2]/255.0
+    fib=np.clip((val-0.35)/0.6,0,1)[...,None]                        # fibre light/dark detail
+    DARK=np.array([55,75,170],np.float32); LIGHT=np.array([150,175,238],np.float32)
+    peach=(DARK*(1-fib)+LIGHT*fib)*shade
+    musc=cv2.GaussianBlur(np.clip((sat-0.25)/0.35,0,1),(0,0),1.5)    # where there is muscle
+    tend=cv2.GaussianBlur(np.clip((0.35-sat)/0.25,0,1)*np.clip((val-0.6)/0.3,0,1),(0,0),1.5)  # white seams
+    # local focus around the modiolus during the lip part
+    yy,xx=np.mgrid[0:img.shape[0],0:img.shape[1]]
+    g=lambda k:f[SIDES[k][sa]]; cnr=g('corner')+(g('corner')-g('other'))*0.06
+    near=np.exp(-((xx-cnr[0])**2+(yy-cnr[1])**2)/(2*(fw*0.22)**2))
+    focus=(1-lp)*0.9+lp*(0.3+0.8*near)
+    var=0.6+0.4*fib[...,0]                                          # uneven opacity: some parts lighter, some stronger
+    alpha=np.clip(A*a_in*focus*musc*var*0.95,0,0.9)
+    img=img*(1-alpha[...,None])+peach*alpha[...,None]
+    wt=A*a_in*tend*(0.15+0.85*lp*near)
+    WHITE=np.array([255,248,235],np.float32)
+    img=img*(1-0.7*wt[...,None])+WHITE*0.7*wt[...,None]
+    img+=cv2.GaussianBlur(wt,(0,0),fw*0.006)[...,None]*np.array([90,80,60],np.float32)
     if lp>0.01:
-        g=lambda k:f[SIDES[k][sa]]; cnr=g('corner')+(g('corner')-g('other'))*0.035
-        k=np.clip((i-ONSET[sa])/30.0,0,1)
-        col=np.array([60,170,255])*(1-k)+np.array([255,215,80])*k
-        yy,xx=np.mgrid[0:img.shape[0],0:img.shape[1]]
-        rad=np.exp(-((xx-cnr[0])**2+(yy-cnr[1])**2)/(2*(fw*0.13)**2))*(1-hm)*A*lp
-        img=img+rad[...,None]*col*0.45
-        SL=np.zeros_like(img); star(SL,cnr,fw,tuple(float(x) for x in col),t,[g('zyg'),g('lao'),g('ris'),g('dao')])
-        img+=(SL*0.9+cv2.GaussianBlur(SL,(0,0),fw*0.025)*2.0)*lp*(0.85+0.15*np.sin(t*8))
+        grow=np.clip((i-ONSET[sa])/12.0,0.15,1)
+        CY=(255,245,215)   # blue-white
+        # white glow where the fibres join
+        rad=np.exp(-((xx-cnr[0])**2+(yy-cnr[1])**2)/(2*(fw*0.06)**2))*lp*grow
+        img+=rad[...,None]*np.array([70,60,45],np.float32)
+        tg=[g('zyg'),g('lao'),g('ris'),g('dao'),g('bucc'),g('ulip'),g('llip')]
+        SL=np.zeros_like(img); star(SL,cnr,fw,CY,t,tg,grow)
+        # same knot seen inside the mouth: second star just inside the corner
+        inner=f[308 if sa==1 else 78]; ctr=f[INLIP].mean(0)
+        gap=np.linalg.norm(f[13]-f[14])/fw
+        if gap>0.06:
+            ip=inner+(ctr-inner)*0.38
+            SI=np.zeros_like(img); star(SI,ip,fw*0.55,CY,t+1.3,[ip+(ip-cnr)*3+np.array([0,-fw*0.2]),ip+(ip-cnr)*3+np.array([0,fw*0.2]),ip+np.array([0,-fw]),ip+np.array([0,fw])],grow)
+            SL=np.maximum(SL,SI*np.clip((gap-0.06)/0.05,0,1))
+        gl=np.maximum(SL,cv2.GaussianBlur(SL,(0,0),fw*0.012)*0.9)+cv2.GaussianBlur(SL,(0,0),fw*0.04)*0.35
+        sm=np.clip(SL.max(2)/200.0,0,0.85); sm=cv2.GaussianBlur(sm,(0,0),1.2)*lp
+        img=img*(1-sm[...,None])+SL*sm[...,None]
+        glow=(cv2.GaussianBlur(SL,(0,0),fw*0.008)*0.6+cv2.GaussianBlur(SL,(0,0),fw*0.035)*0.9)*np.array([1.0,0.85,0.55],np.float32)*lp*(0.9+0.1*np.sin(t*6))
+        img=255-(255-img)*(1-np.clip(glow,0,255)/255.0)
     img=np.clip(img,0,255).astype(np.uint8)
     if only: cv2.imwrite(out.replace('.png',f'_{i}.png'),img); continue
     if vw is None: vw=cv2.VideoWriter(out,cv2.VideoWriter_fourcc(*'mp4v'),30,(img.shape[1],img.shape[0]))
