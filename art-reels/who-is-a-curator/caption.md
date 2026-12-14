@@ -44,5 +44,10 @@ Which exhibition changed the way you see art?
   storage racks, tape measure, wall label, art handlers, sculpture under spotlight, selection wall,
   visitor before a large painting, corridor for the end card. No real artists or exhibitions named.
 - Voice-over: Shadi's own recording (Curator_.mp3), cleaned and level-matched; photos and subtitles synced to it.
+- Cover: cover.jpg (1080x1920; title block sits inside the 3:4 grid crop).
+- Animated infographics: Latin root card (cūrāre), expanding rings, curator network (artwork, artist, space,
+  institution, audience), in/out decision tags, placement reticle, wall-label card, story timeline,
+  CURATION ≠ DECORATION, three cards Selection / Context / Experience, gold progress bar.
+- Captions: English large with gold word-by-word highlight, Arabic smaller underneath.
 - Edit: slow push-ins, pull-outs and pans on every photo, 0.3 s dissolves, soft film grain and vignette,
   quiet ambient pad under the voice. Cover 0 to 2.4 s, end card 34.9 to 39.3 s.

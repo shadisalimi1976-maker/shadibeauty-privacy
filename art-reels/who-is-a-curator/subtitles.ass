@@ -7,50 +7,159 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: En,Inter,46,&H00DCE6EC,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,1,0,1,0,2,2,70,70,520,1
-Style: Ar,Noto Naskh Arabic,98,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,0,2,2,70,70,350,-1
-Style: Box,Inter,10,&H99000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
-Style: Title,Playfair Display,136,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,0,3,5,60,60,0,1
-Style: TitleAr,Amiri,150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,0,3,5,60,60,0,-1
-Style: Small,Inter,38,&H00D8E6EE,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,5,60,60,0,1
-Style: Gold,Inter,10,&H0070B8D4,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: En,Inter,68,&H00FFFFFF,&H70FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,0,3,2,80,80,445,1
+Style: Ar,Noto Naskh Arabic,74,&H00E2EBF0,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,0,2,2,80,80,335,-1
+Style: Box,Inter,10,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: G,Inter,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1
+Style: GA,Noto Naskh Arabic,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,0,2,5,0,0,0,-1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:02.45,Box,,0,0,0,,{\an7\pos(0,0)\p1\fad(0,250)}m 0 0 l 1080 0 1080 1920 0 1920{\p0}
-Dialogue: 1,0:00:00.00,0:00:02.45,Title,,0,0,0,,{\pos(540,800)\fad(150,250)}WHO IS A\NCURATOR?
-Dialogue: 1,0:00:00.00,0:00:02.45,Gold,,0,0,0,,{\an7\pos(460,975)\fad(250,250)\p1}m 0 0 l 160 0 160 4 0 4{\p0}
-Dialogue: 1,0:00:00.00,0:00:02.45,TitleAr,,0,0,0,,{\pos(540,1095)\fad(250,250)}مَن هو القيّم الفني؟
-Dialogue: 2,0:00:02.50,0:00:04.04,En,,0,0,0,,{\fad(100,100)}A curator is not simply
-Dialogue: 2,0:00:02.50,0:00:04.04,Ar,,0,0,0,,{\fad(100,100)}القيّم الفني ليس مجرد
-Dialogue: 2,0:00:04.04,0:00:06.30,En,,0,0,0,,{\fad(100,100)}the person who chooses artworks.
-Dialogue: 2,0:00:04.04,0:00:06.30,Ar,,0,0,0,,{\fad(100,100)}الشخص الذي يختار الأعمال الفنية.
-Dialogue: 2,0:00:06.59,0:00:08.80,En,,0,0,0,,{\fad(100,100)}The word originally relates to care,
-Dialogue: 2,0:00:06.59,0:00:08.80,Ar,,0,0,0,,{\fad(100,100)}تعود الكلمة في أصلها إلى معنى الرعاية،
-Dialogue: 2,0:00:09.16,0:00:11.55,En,,0,0,0,,{\fad(100,100)}but today the role is much broader.
-Dialogue: 2,0:00:09.16,0:00:11.55,Ar,,0,0,0,,{\fad(100,100)}لكن الدور اليوم أوسع بكثير.
-Dialogue: 2,0:00:11.85,0:00:14.50,En,,0,0,0,,{\fad(100,100)}A curator connects the artwork, artist,
-Dialogue: 2,0:00:11.85,0:00:14.50,Ar,,0,0,0,,{\fad(100,100)}القيّم الفني يربط بين العمل الفني والفنان،
-Dialogue: 2,0:00:14.50,0:00:17.45,En,,0,0,0,,{\fad(100,100)}space, institution and audience.
-Dialogue: 2,0:00:14.50,0:00:17.45,Ar,,0,0,0,,{\fad(100,100)}والمكان والمؤسسة والجمهور.
-Dialogue: 2,0:00:17.95,0:00:21.10,En,,0,0,0,,{\fad(100,100)}Every decision—what enters, what stays out,
-Dialogue: 2,0:00:17.95,0:00:21.10,Ar,,0,0,0,,{\fad(100,100)}كل قرار: ما يدخل، وما يبقى خارجًا،
-Dialogue: 2,0:00:21.10,0:00:22.16,En,,0,0,0,,{\fad(100,100)}where a work is placed
-Dialogue: 2,0:00:21.10,0:00:22.16,Ar,,0,0,0,,{\fad(100,100)}وأين يوضع العمل،
-Dialogue: 2,0:00:22.16,0:00:23.80,En,,0,0,0,,{\fad(100,100)}and how it is explained—
-Dialogue: 2,0:00:22.16,0:00:23.80,Ar,,0,0,0,,{\fad(100,100)}وكيف يُشرح،
-Dialogue: 2,0:00:24.10,0:00:26.15,En,,0,0,0,,{\fad(100,100)}shapes the story of the exhibition.
-Dialogue: 2,0:00:24.10,0:00:26.15,Ar,,0,0,0,,{\fad(100,100)}يصوغ قصة المعرض.
-Dialogue: 2,0:00:26.70,0:00:28.75,En,,0,0,0,,{\fad(100,100)}Curation is not decoration.
-Dialogue: 2,0:00:26.70,0:00:28.75,Ar,,0,0,0,,{\fad(100,100)}التقييم الفني ليس زخرفة.
-Dialogue: 2,0:00:29.20,0:00:30.90,En,,0,0,0,,{\fad(100,100)}It is the practice of creating meaning
-Dialogue: 2,0:00:29.20,0:00:30.90,Ar,,0,0,0,,{\fad(100,100)}إنه ممارسة صناعة المعنى
-Dialogue: 2,0:00:30.90,0:00:32.20,En,,0,0,0,,{\fad(100,100)}through selection,
-Dialogue: 2,0:00:30.90,0:00:32.20,Ar,,0,0,0,,{\fad(100,100)}من خلال الاختيار،
-Dialogue: 2,0:00:32.45,0:00:34.60,En,,0,0,0,,{\fad(100,100)}context and experience.
-Dialogue: 2,0:00:32.45,0:00:34.60,Ar,,0,0,0,,{\fad(100,100)}والسياق، والتجربة.
-Dialogue: 0,0:00:34.85,0:00:39.25,Box,,0,0,0,,{\an7\pos(0,0)\p1\fad(500,0)}m 0 0 l 1080 0 1080 1920 0 1920{\p0}
-Dialogue: 1,0:00:35.15,0:00:39.25,Title,,0,0,0,,{\pos(540,820)\fs104\fad(500,0)}Art.\NContext.\NExperience.
-Dialogue: 1,0:00:35.65,0:00:39.25,Gold,,0,0,0,,{\an7\pos(460,1060)\fad(400,0)\p1}m 0 0 l 160 0 160 4 0 4{\p0}
-Dialogue: 1,0:00:35.65,0:00:39.25,TitleAr,,0,0,0,,{\pos(540,1175)\fs128\fad(400,0)}الفن. السياق. التجربة.
-Dialogue: 1,0:00:36.15,0:00:39.25,Small,,0,0,0,,{\pos(540,1340)\fad(400,0)}@artdxb1975
+Dialogue: 3,0:00:00.00,0:00:02.45,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H000000&\1a&H90&\fad(0,250)}m 0 0 l 1080 0 1080 1920 0 1920{\p0}
+Dialogue: 6,0:00:00.00,0:00:02.45,G,,0,0,0,,{\an5\pos(540,540)\fnInter\b1\fs30\fsp9\c&H005FC8E8&\fad(150,250)}ART · CONTEXT · EXPERIENCE
+Dialogue: 6,0:00:00.00,0:00:02.45,G,,0,0,0,,{\an5\pos(540,680)\fnPlayfair Display\b1\fs112\fsp4\fad(100,250)}WHO IS A
+Dialogue: 6,0:00:00.00,0:00:02.45,G,,0,0,0,,{\an5\pos(540,850)\fnPlayfair Display\b1\fs176\c&H005FC8E8&\shad4\4a&H50&\fad(100,250)\t(0,1800,\fscx104\fscy104)}CURATOR?
+Dialogue: 6,0:00:00.00,0:00:02.45,Box,,0,0,0,,{\an7\pos(430,985)\p1\1c&H005FC8E8&\fad(300,250)}m 0 0 l 220 0 220 5 0 5{\p0}
+Dialogue: 6,0:00:00.00,0:00:02.45,GA,,0,0,0,,{\an5\pos(540,1110)\fnAmiri\b1\fs138\fad(250,250)}مَن هو القيّم الفني؟
+Dialogue: 6,0:00:00.00,0:00:02.45,G,,0,0,0,,{\an5\pos(540,1290)\fnInter\fs34\fsp3\c&H00D9E2E8&\fad(300,250)}The person behind every exhibition
+Dialogue: 6,0:00:00.00,0:00:02.45,G,,0,0,0,,{\an5\pos(540,1560)\fnInter\b1\fs30\fsp4\c&H00D9E2E8&\fad(300,250)}@artdxb1975
+Dialogue: 9,0:00:02.45,0:00:34.70,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H005FC8E8&\clip(0,0,0,20)\t(0,32150,\clip(0,0,1080,20))}m 0 0 l 1080 0 1080 7 0 7{\p0}
+Dialogue: 8,0:00:02.42,0:00:03.96,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf20}A {\kf28\1c&H005FC8E8&}curator{\1c&HFFFFFF&} {\kf52}is {\kf20}not {\kf42}simply
+Dialogue: 8,0:00:02.42,0:00:03.96,Ar,,0,0,0,,{\fad(90,90)}القيّم الفني ليس مجرد
+Dialogue: 8,0:00:03.96,0:00:06.14,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf34}the {\kf26}person {\kf34}who {\kf40}chooses {\kf54}artworks.
+Dialogue: 8,0:00:03.96,0:00:06.14,Ar,,0,0,0,,{\fad(90,90)}الشخص الذي يختار الأعمال الفنية.
+Dialogue: 8,0:00:06.46,0:00:08.90,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf18}The {\kf22}word {\kf60}originally {\kf56}relates {\kf26}to {\kf32\1c&H005FC8E8&}care,{\1c&HFFFFFF&}
+Dialogue: 8,0:00:06.46,0:00:08.90,Ar,,0,0,0,,{\fad(90,90)}تعود الكلمة في أصلها إلى معنى الرعاية،
+Dialogue: 8,0:00:09.04,0:00:11.44,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf16}but {\kf32}today {\kf42}the {\kf22}role {\kf28}is {\kf28}much {\kf42\1c&H005FC8E8&}broader.{\1c&HFFFFFF&}
+Dialogue: 8,0:00:09.04,0:00:11.44,Ar,,0,0,0,,{\fad(90,90)}لكن الدور اليوم أوسع بكثير.
+Dialogue: 8,0:00:11.88,0:00:14.60,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf10}A {\kf30}curator {\kf60\1c&H005FC8E8&}connects{\1c&HFFFFFF&} {\kf30}the {\kf76}artwork, {\kf38}artist,
+Dialogue: 8,0:00:11.88,0:00:14.60,Ar,,0,0,0,,{\fad(90,90)}القيّم الفني يربط بين العمل الفني والفنان،
+Dialogue: 8,0:00:14.60,0:00:17.42,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf96}space, {\kf54}institution {\kf58}and {\kf44}audience.
+Dialogue: 8,0:00:14.60,0:00:17.42,Ar,,0,0,0,,{\fad(90,90)}والمكان والمؤسسة والجمهور.
+Dialogue: 8,0:00:17.74,0:00:21.08,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf30}Every {\kf100\1c&H005FC8E8&}decision—{\1c&HFFFFFF&} {\kf26}what {\kf78}enters, {\kf8}what {\kf28}stays {\kf34}out,
+Dialogue: 8,0:00:17.74,0:00:21.08,Ar,,0,0,0,,{\fad(90,90)}كل قرار: ما يدخل، وما يبقى خارجًا،
+Dialogue: 8,0:00:21.32,0:00:22.08,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf8}where {\kf18}a {\kf16}work {\kf20}is {\kf22}placed
+Dialogue: 8,0:00:21.32,0:00:22.08,Ar,,0,0,0,,{\fad(90,90)}وأين يوضع العمل،
+Dialogue: 8,0:00:22.08,0:00:23.80,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf50}and {\kf26}how {\kf16}it {\kf10}is {\kf40}explained—
+Dialogue: 8,0:00:22.08,0:00:23.80,Ar,,0,0,0,,{\fad(90,90)}وكيف يُشرح،
+Dialogue: 8,0:00:24.10,0:00:26.08,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf22}shapes {\kf32}the {\kf40\1c&H005FC8E8&}story{\1c&HFFFFFF&} {\kf24}of {\kf14}the {\kf36}exhibition.
+Dialogue: 8,0:00:24.10,0:00:26.08,Ar,,0,0,0,,{\fad(90,90)}يصوغ قصة المعرض.
+Dialogue: 8,0:00:26.60,0:00:28.54,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf48}Curation {\kf40}is {\kf38}not {\kf38\1c&H005FC8E8&}decoration.{\1c&HFFFFFF&}
+Dialogue: 8,0:00:26.60,0:00:28.54,Ar,,0,0,0,,{\fad(90,90)}التقييم الفني ليس زخرفة.
+Dialogue: 8,0:00:29.04,0:00:30.82,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf18}It {\kf14}is {\kf14}the {\kf32}practice {\kf32}of {\kf34}creating {\kf42\1c&H005FC8E8&}meaning{\1c&HFFFFFF&}
+Dialogue: 8,0:00:29.04,0:00:30.82,Ar,,0,0,0,,{\fad(90,90)}إنه ممارسة صناعة المعنى
+Dialogue: 8,0:00:30.82,0:00:32.10,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf62}through {\kf36\1c&H005FC8E8&}selection,{\1c&HFFFFFF&}
+Dialogue: 8,0:00:30.82,0:00:32.10,Ar,,0,0,0,,{\fad(90,90)}من خلال الاختيار،
+Dialogue: 8,0:00:32.36,0:00:34.42,En,,0,0,0,,{\fad(90,90)\fscx96\fscy96\t(0,140,\fscx100\fscy100)}{\kf42\1c&H005FC8E8&}context{\1c&HFFFFFF&} {\kf54}and {\kf50\1c&H005FC8E8&}experience.{\1c&HFFFFFF&}
+Dialogue: 8,0:00:32.36,0:00:34.42,Ar,,0,0,0,,{\fad(90,90)}والسياق، والتجربة.
+Dialogue: 4,0:00:06.54,0:00:08.97,Box,,0,0,0,,{\an7\pos(170,430)\p1\1c&H101010&\1a&H58&\bord2\3c&H005FC8E8&\3a&HA0&\fad(200,250)\blur0.6}m 28 0 l 712 0 b 740 0 740 0 740 28 l 740 392 b 740 420 740 420 712 420 l 28 420 b 0 420 0 420 0 392 l 0 28 b 0 0 0 0 28 0{\p0}
+Dialogue: 5,0:00:06.54,0:00:08.97,G,,0,0,0,,{\an5\pos(540,500)\fnInter\b1\fs28\fsp8\c&H005FC8E8&\fad(200,250)}THE WORD COMES FROM LATIN
+Dialogue: 5,0:00:06.54,0:00:08.97,G,,0,0,0,,{\an5\pos(540,615)\fnPlayfair Display\i1\fs120\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}cūrāre
+Dialogue: 5,0:00:06.54,0:00:08.97,Box,,0,0,0,,{\an7\pos(480,690)\p1\1c&H005FC8E8&\fad(400,250)}m 0 0 l 120 0 120 4 0 4{\p0}
+Dialogue: 5,0:00:08.18,0:00:08.97,G,,0,0,0,,{\an5\pos(540,745)\fnInter\b1\fs50\c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}“to take care of”
+Dialogue: 5,0:00:08.18,0:00:08.97,GA,,0,0,0,,{\an5\pos(540,815)\fnNoto Naskh Arabic\b1\fs60\fad(250,250)}أي: يعتني ويرعى
+Dialogue: 5,0:00:09.02,0:00:11.76,Box,,0,0,0,,{\an5\pos(540,720)\p1\1a&HFF&\bord4\3c&H005FC8E8&\3a&H30&\fscx30\fscy30\t(0,1600,\fscx330\fscy330\3a&HFF&)}m 120.0 0.0 b 186.3 0.0 240.0 53.7 240.0 120.0 b 240.0 186.3 186.3 240.0 120.0 240.0 b 53.7 240.0 0.0 186.3 0.0 120.0 b 0.0 53.7 53.7 0.0 120.0 0.0{\p0}
+Dialogue: 5,0:00:09.02,0:00:11.76,Box,,0,0,0,,{\an5\pos(540,720)\p1\1a&HFF&\bord4\3c&H005FC8E8&\3a&H30&\fscx30\fscy30\t(350,1950,\fscx330\fscy330\3a&HFF&)}m 120.0 0.0 b 186.3 0.0 240.0 53.7 240.0 120.0 b 240.0 186.3 186.3 240.0 120.0 240.0 b 53.7 240.0 0.0 186.3 0.0 120.0 b 0.0 53.7 53.7 0.0 120.0 0.0{\p0}
+Dialogue: 5,0:00:09.02,0:00:11.76,Box,,0,0,0,,{\an5\pos(540,720)\p1\1a&HFF&\bord4\3c&H005FC8E8&\3a&H30&\fscx30\fscy30\t(700,2300,\fscx330\fscy330\3a&HFF&)}m 120.0 0.0 b 186.3 0.0 240.0 53.7 240.0 120.0 b 240.0 186.3 186.3 240.0 120.0 240.0 b 53.7 240.0 0.0 186.3 0.0 120.0 b 0.0 53.7 53.7 0.0 120.0 0.0{\p0}
+Dialogue: 5,0:00:09.02,0:00:11.76,G,,0,0,0,,{\an5\pos(540,720)\fnInter\b1\fs40\fsp10\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}MUCH BROADER
+Dialogue: 5,0:00:09.02,0:00:11.76,GA,,0,0,0,,{\an5\pos(540,780)\fnNoto Naskh Arabic\b1\fs58\c&H005FC8E8&\fad(300,250)}أوسع بكثير
+Dialogue: 4,0:00:11.83,0:00:17.57,Box,,0,0,0,,{\an7\pos(40,300)\p1\1c&H101010&\1a&H70&\bord2\3c&H005FC8E8&\3a&HA0&\fad(200,250)\blur0.6}m 28 0 l 972 0 b 1000 0 1000 0 1000 28 l 1000 812 b 1000 840 1000 840 972 840 l 28 840 b 0 840 0 840 0 812 l 0 28 b 0 0 0 0 28 0{\p0}
+Dialogue: 5,0:00:13.13,0:00:17.57,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H005FC8E8&\1a&H40&\alpha&HFF&\t(0,250,\alpha&H40&)\fad(0,250)}m 541.5 595.0 l 541.5 433.5 l 538.5 433.5 l 538.5 595.0{\p0}
+Dialogue: 6,0:00:13.13,0:00:17.57,Box,,0,0,0,,{\an5\pos(540,376)\p1\1c&H1A1A1A&\bord3\3c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 58.0 0.0 b 90.0 0.0 116.0 26.0 116.0 58.0 b 116.0 90.0 90.0 116.0 58.0 116.0 b 26.0 116.0 0.0 90.0 0.0 58.0 b 0.0 26.0 26.0 0.0 58.0 0.0{\p0}
+Dialogue: 7,0:00:13.13,0:00:17.57,Box,,0,0,0,,{\an5\pos(540,376)\p1\1c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 10.0 0.0 b 15.5 0.0 20.0 4.5 20.0 10.0 b 20.0 15.5 15.5 20.0 10.0 20.0 b 4.5 20.0 0.0 15.5 0.0 10.0 b 0.0 4.5 4.5 0.0 10.0 0.0{\p0}
+Dialogue: 7,0:00:13.13,0:00:17.57,G,,0,0,0,,{\an5\pos(540,211)\fnInter\b1\fs38\fsp2\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}ARTWORK
+Dialogue: 7,0:00:13.13,0:00:17.57,GA,,0,0,0,,{\an5\pos(540,259)\fnNoto Naskh Arabic\b1\fs46\c&H005FC8E8&\fad(250,250)}العمل الفني
+Dialogue: 5,0:00:13.89,0:00:17.57,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H005FC8E8&\1a&H40&\alpha&HFF&\t(0,250,\alpha&H40&)\fad(0,250)}m 635.5 662.1 l 797.2 612.2 l 796.3 609.3 l 634.7 659.2{\p0}
+Dialogue: 6,0:00:13.89,0:00:17.57,Box,,0,0,0,,{\an5\pos(853,593)\p1\1c&H1A1A1A&\bord3\3c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 58.0 0.0 b 90.0 0.0 116.0 26.0 116.0 58.0 b 116.0 90.0 90.0 116.0 58.0 116.0 b 26.0 116.0 0.0 90.0 0.0 58.0 b 0.0 26.0 26.0 0.0 58.0 0.0{\p0}
+Dialogue: 7,0:00:13.89,0:00:17.57,Box,,0,0,0,,{\an5\pos(853,593)\p1\1c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 10.0 0.0 b 15.5 0.0 20.0 4.5 20.0 10.0 b 20.0 15.5 15.5 20.0 10.0 20.0 b 4.5 20.0 0.0 15.5 0.0 10.0 b 0.0 4.5 4.5 0.0 10.0 0.0{\p0}
+Dialogue: 7,0:00:13.89,0:00:17.57,G,,0,0,0,,{\an5\pos(853,685)\fnInter\b1\fs38\fsp2\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}ARTIST
+Dialogue: 7,0:00:13.89,0:00:17.57,GA,,0,0,0,,{\an5\pos(853,733)\fnNoto Naskh Arabic\b1\fs46\c&H005FC8E8&\fad(250,250)}الفنان
+Dialogue: 5,0:00:14.63,0:00:17.57,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H005FC8E8&\1a&H40&\alpha&HFF&\t(0,250,\alpha&H40&)\fad(0,250)}m 597.6 767.8 l 697.5 898.4 l 699.9 896.6 l 600.0 765.9{\p0}
+Dialogue: 6,0:00:14.63,0:00:17.57,Box,,0,0,0,,{\an5\pos(733,943)\p1\1c&H1A1A1A&\bord3\3c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 58.0 0.0 b 90.0 0.0 116.0 26.0 116.0 58.0 b 116.0 90.0 90.0 116.0 58.0 116.0 b 26.0 116.0 0.0 90.0 0.0 58.0 b 0.0 26.0 26.0 0.0 58.0 0.0{\p0}
+Dialogue: 7,0:00:14.63,0:00:17.57,Box,,0,0,0,,{\an5\pos(733,943)\p1\1c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 10.0 0.0 b 15.5 0.0 20.0 4.5 20.0 10.0 b 20.0 15.5 15.5 20.0 10.0 20.0 b 4.5 20.0 0.0 15.5 0.0 10.0 b 0.0 4.5 4.5 0.0 10.0 0.0{\p0}
+Dialogue: 7,0:00:14.63,0:00:17.57,G,,0,0,0,,{\an5\pos(733,1035)\fnInter\b1\fs38\fsp2\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}SPACE
+Dialogue: 7,0:00:14.63,0:00:17.57,GA,,0,0,0,,{\an5\pos(733,1083)\fnNoto Naskh Arabic\b1\fs46\c&H005FC8E8&\fad(250,250)}المكان
+Dialogue: 5,0:00:15.51,0:00:17.57,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H005FC8E8&\1a&H40&\alpha&HFF&\t(0,250,\alpha&H40&)\fad(0,250)}m 480.0 765.9 l 380.1 896.6 l 382.5 898.4 l 482.4 767.8{\p0}
+Dialogue: 6,0:00:15.51,0:00:17.57,Box,,0,0,0,,{\an5\pos(346,943)\p1\1c&H1A1A1A&\bord3\3c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 58.0 0.0 b 90.0 0.0 116.0 26.0 116.0 58.0 b 116.0 90.0 90.0 116.0 58.0 116.0 b 26.0 116.0 0.0 90.0 0.0 58.0 b 0.0 26.0 26.0 0.0 58.0 0.0{\p0}
+Dialogue: 7,0:00:15.51,0:00:17.57,Box,,0,0,0,,{\an5\pos(346,943)\p1\1c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 10.0 0.0 b 15.5 0.0 20.0 4.5 20.0 10.0 b 20.0 15.5 15.5 20.0 10.0 20.0 b 4.5 20.0 0.0 15.5 0.0 10.0 b 0.0 4.5 4.5 0.0 10.0 0.0{\p0}
+Dialogue: 7,0:00:15.51,0:00:17.57,G,,0,0,0,,{\an5\pos(346,1035)\fnInter\b1\fs38\fsp2\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}INSTITUTION
+Dialogue: 7,0:00:15.51,0:00:17.57,GA,,0,0,0,,{\an5\pos(346,1083)\fnNoto Naskh Arabic\b1\fs46\c&H005FC8E8&\fad(250,250)}المؤسسة
+Dialogue: 5,0:00:16.63,0:00:17.57,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H005FC8E8&\1a&H40&\alpha&HFF&\t(0,250,\alpha&H40&)\fad(0,250)}m 445.3 659.2 l 283.7 609.3 l 282.8 612.2 l 444.5 662.1{\p0}
+Dialogue: 6,0:00:16.63,0:00:17.57,Box,,0,0,0,,{\an5\pos(226,593)\p1\1c&H1A1A1A&\bord3\3c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 58.0 0.0 b 90.0 0.0 116.0 26.0 116.0 58.0 b 116.0 90.0 90.0 116.0 58.0 116.0 b 26.0 116.0 0.0 90.0 0.0 58.0 b 0.0 26.0 26.0 0.0 58.0 0.0{\p0}
+Dialogue: 7,0:00:16.63,0:00:17.57,Box,,0,0,0,,{\an5\pos(226,593)\p1\1c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 10.0 0.0 b 15.5 0.0 20.0 4.5 20.0 10.0 b 20.0 15.5 15.5 20.0 10.0 20.0 b 4.5 20.0 0.0 15.5 0.0 10.0 b 0.0 4.5 4.5 0.0 10.0 0.0{\p0}
+Dialogue: 7,0:00:16.63,0:00:17.57,G,,0,0,0,,{\an5\pos(226,685)\fnInter\b1\fs38\fsp2\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}AUDIENCE
+Dialogue: 7,0:00:16.63,0:00:17.57,GA,,0,0,0,,{\an5\pos(226,733)\fnNoto Naskh Arabic\b1\fs46\c&H005FC8E8&\fad(250,250)}الجمهور
+Dialogue: 6,0:00:11.93,0:00:17.57,Box,,0,0,0,,{\an5\pos(540,690)\p1\1c&H005FC8E8&\1a&H10&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 100.0 0.0 b 155.2 0.0 200.0 44.8 200.0 100.0 b 200.0 155.2 155.2 200.0 100.0 200.0 b 44.8 200.0 0.0 155.2 0.0 100.0 b 0.0 44.8 44.8 0.0 100.0 0.0{\p0}
+Dialogue: 7,0:00:11.93,0:00:17.57,G,,0,0,0,,{\an5\pos(540,676)\fnInter\b1\fs34\c&H101010&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}CURATOR
+Dialogue: 7,0:00:11.93,0:00:17.57,GA,,0,0,0,,{\an5\pos(540,720)\fnNoto Naskh Arabic\b1\fs49\c&H101010&\fad(250,250)}القيّم
+Dialogue: 4,0:00:17.72,0:00:21.20,Box,,0,0,0,,{\an7\pos(140,470)\p1\1c&H101010&\1a&H58&\bord2\3c&H005FC8E8&\3a&HA0&\fad(200,250)\blur0.6}m 28 0 l 772 0 b 800 0 800 0 800 28 l 800 392 b 800 420 800 420 772 420 l 28 420 b 0 420 0 420 0 392 l 0 28 b 0 0 0 0 28 0{\p0}
+Dialogue: 5,0:00:17.72,0:00:21.20,G,,0,0,0,,{\an5\pos(540,540)\fnInter\b1\fs30\fsp8\c&H005FC8E8&\fad(200,250)}EVERY DECISION
+Dialogue: 6,0:00:18.99,0:00:21.20,Box,,0,0,0,,{\an5\pos(250,660)\p1\1c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 42.0 0.0 b 65.2 0.0 84.0 18.8 84.0 42.0 b 84.0 65.2 65.2 84.0 42.0 84.0 b 18.8 84.0 0.0 65.2 0.0 42.0 b 0.0 18.8 18.8 0.0 42.0 0.0{\p0}
+Dialogue: 7,0:00:18.99,0:00:21.20,G,,0,0,0,,{\an5\pos(250,660)\fnDejaVu Sans\b1\fs46\c&H101010&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}✓
+Dialogue: 7,0:00:18.99,0:00:21.20,G,,0,0,0,,{\an4\pos(320,642)\fnInter\b1\fs46\c&HFFFFFF&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}WHAT ENTERS
+Dialogue: 7,0:00:18.99,0:00:21.20,GA,,0,0,0,,{\an4\pos(320,692)\fnNoto Naskh Arabic\b1\fs52\c&H005FC8E8&\fad(250,250)}ما يدخل
+Dialogue: 6,0:00:20.03,0:00:21.20,Box,,0,0,0,,{\an5\pos(250,800)\p1\1a&HFF&\bord3\3c&HB0B0B0&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 42.0 0.0 b 65.2 0.0 84.0 18.8 84.0 42.0 b 84.0 65.2 65.2 84.0 42.0 84.0 b 18.8 84.0 0.0 65.2 0.0 42.0 b 0.0 18.8 18.8 0.0 42.0 0.0{\p0}
+Dialogue: 7,0:00:20.03,0:00:21.20,G,,0,0,0,,{\an5\pos(250,800)\fnDejaVu Sans\b1\fs46\c&HD0D0D0&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}✕
+Dialogue: 7,0:00:20.03,0:00:21.20,G,,0,0,0,,{\an4\pos(320,782)\fnInter\b1\fs46\c&HB8B8B8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}WHAT STAYS OUT
+Dialogue: 7,0:00:20.03,0:00:21.20,GA,,0,0,0,,{\an4\pos(320,832)\fnNoto Naskh Arabic\b1\fs52\c&H005FC8E8&\fad(250,250)}ما يبقى خارجًا
+Dialogue: 6,0:00:21.30,0:00:22.06,Box,,0,0,0,,{\an7\pos(370,550)\p1\1c&H005FC8E8&\alpha&HFF&\t(0,250,\alpha&H00&)\fad(0,200)}m 0 0 l 60 0 l 60 6 l 6 6 l 6 60 l 0 60{\p0}
+Dialogue: 6,0:00:21.30,0:00:22.06,Box,,0,0,0,,{\an7\pos(710,550)\p1\1c&H005FC8E8&\alpha&HFF&\t(0,250,\alpha&H00&)\fad(0,200)}m 0 0 l -60 0 l -60 6 l -6 6 l -6 60 l 0 60{\p0}
+Dialogue: 6,0:00:21.30,0:00:22.06,Box,,0,0,0,,{\an7\pos(370,890)\p1\1c&H005FC8E8&\alpha&HFF&\t(0,250,\alpha&H00&)\fad(0,200)}m 0 0 l 60 0 l 60 -6 l 6 -6 l 6 -60 l 0 -60{\p0}
+Dialogue: 6,0:00:21.30,0:00:22.06,Box,,0,0,0,,{\an7\pos(710,890)\p1\1c&H005FC8E8&\alpha&HFF&\t(0,250,\alpha&H00&)\fad(0,200)}m 0 0 l -60 0 l -60 -6 l -6 -6 l -6 -60 l 0 -60{\p0}
+Dialogue: 5,0:00:21.30,0:00:22.06,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&HFFFFFF&\1a&H50&\fad(250,200)}m 539.0 600.0 l 539.0 840.0 l 541.0 840.0 l 541.0 600.0{\p0}
+Dialogue: 5,0:00:21.30,0:00:22.06,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&HFFFFFF&\1a&H50&\fad(250,200)}m 420.0 721.0 l 660.0 721.0 l 660.0 719.0 l 420.0 719.0{\p0}
+Dialogue: 6,0:00:21.30,0:00:22.06,Box,,0,0,0,,{\an5\pos(540,720)\p1\1c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,200)}m 14.0 0.0 b 21.7 0.0 28.0 6.3 28.0 14.0 b 28.0 21.7 21.7 28.0 14.0 28.0 b 6.3 28.0 0.0 21.7 0.0 14.0 b 0.0 6.3 6.3 0.0 14.0 0.0{\p0}
+Dialogue: 7,0:00:21.30,0:00:22.06,G,,0,0,0,,{\an5\pos(540,965)\fnInter\b1\fs40\fsp10\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,200)}PLACEMENT
+Dialogue: 7,0:00:21.30,0:00:22.06,GA,,0,0,0,,{\an5\pos(540,1020)\fnNoto Naskh Arabic\b1\fs55\c&H005FC8E8&\fad(250,200)}الموضع
+Dialogue: 4,0:00:22.11,0:00:23.93,Box,,0,0,0,,{\an7\pos(240,470)\p1\1c&H101010&\1a&H40&\bord2\3c&H005FC8E8&\3a&HA0&\fad(200,250)\blur0.6}m 28 0 l 572 0 b 600 0 600 0 600 28 l 600 332 b 600 360 600 360 572 360 l 28 360 b 0 360 0 360 0 332 l 0 28 b 0 0 0 0 28 0{\p0}
+Dialogue: 6,0:00:22.11,0:00:23.93,Box,,0,0,0,,{\an7\pos(300,540)\p1\1c&HF2F2F2&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 10 0 l 140 0 b 150 0 150 0 150 10 l 150 100 b 150 110 150 110 140 110 l 10 110 b 0 110 0 110 0 100 l 0 10 b 0 0 0 0 10 0{\p0}
+Dialogue: 7,0:00:22.11,0:00:23.93,Box,,0,0,0,,{\an7\pos(320,558)\p1\1c&H555555&\alpha&HFF&\t(0,200,\alpha&H00&)\fad(0,250)}m 0 0 l 110 0 110 8 0 8{\p0}
+Dialogue: 7,0:00:22.26,0:00:23.93,Box,,0,0,0,,{\an7\pos(320,578)\p1\1c&H555555&\alpha&HFF&\t(0,200,\alpha&H00&)\fad(0,250)}m 0 0 l 90 0 90 8 0 8{\p0}
+Dialogue: 7,0:00:22.41,0:00:23.93,Box,,0,0,0,,{\an7\pos(320,598)\p1\1c&H555555&\alpha&HFF&\t(0,200,\alpha&H00&)\fad(0,250)}m 0 0 l 120 0 120 8 0 8{\p0}
+Dialogue: 7,0:00:22.56,0:00:23.93,Box,,0,0,0,,{\an7\pos(320,618)\p1\1c&H555555&\alpha&HFF&\t(0,200,\alpha&H00&)\fad(0,250)}m 0 0 l 70 0 70 8 0 8{\p0}
+Dialogue: 7,0:00:22.11,0:00:23.93,G,,0,0,0,,{\an4\pos(480,575)\fnInter\b1\fs40\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}HOW IT IS
+Dialogue: 7,0:00:22.11,0:00:23.93,G,,0,0,0,,{\an4\pos(480,625)\fnInter\b1\fs40\c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}EXPLAINED
+Dialogue: 7,0:00:22.31,0:00:23.93,GA,,0,0,0,,{\an5\pos(540,745)\fnNoto Naskh Arabic\b1\fs58\fad(250,250)}وكيف يُقدَّم ويُشرح
+Dialogue: 4,0:00:24.08,0:00:26.48,Box,,0,0,0,,{\an7\pos(60,520)\p1\1c&H101010&\1a&H58&\bord2\3c&H005FC8E8&\3a&HA0&\fad(200,250)\blur0.6}m 28 0 l 932 0 b 960 0 960 0 960 28 l 960 392 b 960 420 960 420 932 420 l 28 420 b 0 420 0 420 0 392 l 0 28 b 0 0 0 0 28 0{\p0}
+Dialogue: 5,0:00:24.08,0:00:26.48,G,,0,0,0,,{\an5\pos(540,590)\fnInter\b1\fs30\fsp8\c&H005FC8E8&\fad(200,250)}THE STORY OF THE EXHIBITION
+Dialogue: 5,0:00:24.08,0:00:26.48,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H005FC8E8&\clip(180,0,180,1920)\t(0,1700,\clip(180,0,880,1920))\fad(0,250)}m 180.0 742.0 l 880.0 742.0 l 880.0 738.0 l 180.0 738.0{\p0}
+Dialogue: 6,0:00:24.08,0:00:26.48,Box,,0,0,0,,{\an5\pos(180,740)\p1\1c&HFFFFFF&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 20.0 0.0 b 31.0 0.0 40.0 9.0 40.0 20.0 b 40.0 31.0 31.0 40.0 20.0 40.0 b 9.0 40.0 0.0 31.0 0.0 20.0 b 0.0 9.0 9.0 0.0 20.0 0.0{\p0}
+Dialogue: 7,0:00:24.08,0:00:26.48,G,,0,0,0,,{\an5\pos(180,810)\fnInter\b1\fs32\c&H00FFFFFF&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}ENTER
+Dialogue: 7,0:00:24.08,0:00:26.48,GA,,0,0,0,,{\an5\pos(180,865)\fnNoto Naskh Arabic\b1\fs46\fad(250,250)}يدخل
+Dialogue: 6,0:00:24.61,0:00:26.48,Box,,0,0,0,,{\an5\pos(400,740)\p1\1c&HFFFFFF&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 20.0 0.0 b 31.0 0.0 40.0 9.0 40.0 20.0 b 40.0 31.0 31.0 40.0 20.0 40.0 b 9.0 40.0 0.0 31.0 0.0 20.0 b 0.0 9.0 9.0 0.0 20.0 0.0{\p0}
+Dialogue: 7,0:00:24.61,0:00:26.48,G,,0,0,0,,{\an5\pos(400,810)\fnInter\b1\fs32\c&H00FFFFFF&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}PLACE
+Dialogue: 7,0:00:24.61,0:00:26.48,GA,,0,0,0,,{\an5\pos(400,865)\fnNoto Naskh Arabic\b1\fs46\fad(250,250)}يوضع
+Dialogue: 6,0:00:25.15,0:00:26.48,Box,,0,0,0,,{\an5\pos(620,740)\p1\1c&HFFFFFF&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 20.0 0.0 b 31.0 0.0 40.0 9.0 40.0 20.0 b 40.0 31.0 31.0 40.0 20.0 40.0 b 9.0 40.0 0.0 31.0 0.0 20.0 b 0.0 9.0 9.0 0.0 20.0 0.0{\p0}
+Dialogue: 7,0:00:25.15,0:00:26.48,G,,0,0,0,,{\an5\pos(620,810)\fnInter\b1\fs32\c&H00FFFFFF&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}EXPLAIN
+Dialogue: 7,0:00:25.15,0:00:26.48,GA,,0,0,0,,{\an5\pos(620,865)\fnNoto Naskh Arabic\b1\fs46\fad(250,250)}يُشرح
+Dialogue: 6,0:00:25.78,0:00:26.48,Box,,0,0,0,,{\an5\pos(880,740)\p1\1c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}m 30.0 0.0 b 46.6 0.0 60.0 13.4 60.0 30.0 b 60.0 46.6 46.6 60.0 30.0 60.0 b 13.4 60.0 0.0 46.6 0.0 30.0 b 0.0 13.4 13.4 0.0 30.0 0.0{\p0}
+Dialogue: 7,0:00:25.78,0:00:26.48,G,,0,0,0,,{\an5\pos(880,810)\fnInter\b1\fs40\c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,250)}STORY
+Dialogue: 7,0:00:25.78,0:00:26.48,GA,,0,0,0,,{\an5\pos(880,865)\fnNoto Naskh Arabic\b1\fs46\fad(250,250)}القصة
+Dialogue: 3,0:00:26.58,0:00:29.02,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H000000&\1a&H90&\fad(200,200)}m 0 0 l 1080 0 1080 1920 0 1920{\p0}
+Dialogue: 5,0:00:26.58,0:00:29.02,G,,0,0,0,,{\an5\pos(540,560)\fnPlayfair Display\b1\fs128\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,200)}CURATION
+Dialogue: 6,0:00:27.38,0:00:29.02,G,,0,0,0,,{\an5\pos(540,700)\fnDejaVu Sans\b1\fs150\c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,200)}≠
+Dialogue: 6,0:00:27.76,0:00:29.02,G,,0,0,0,,{\an5\pos(540,840)\fnPlayfair Display\b1\fs112\c&HC8C8C8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,200)}DECORATION
+Dialogue: 7,0:00:28.11,0:00:29.02,Box,,0,0,0,,{\an7\pos(160,838)\p1\1c&H005FC8E8&\clip(200,0,200,1920)\t(0,300,\clip(200,0,880,1920))\fad(0,200)}m 0 0 l 760 0 760 10 0 10{\p0}
+Dialogue: 7,0:00:30.04,0:00:34.52,G,,0,0,0,,{\an5\pos(540,330)\fnInter\b1\fs34\fsp8\c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,300)}CREATING MEANING
+Dialogue: 7,0:00:30.04,0:00:34.52,GA,,0,0,0,,{\an5\pos(540,385)\fnNoto Naskh Arabic\b1\fs52\fad(250,300)}صناعة المعنى
+Dialogue: 5,0:00:31.34,0:00:34.52,Box,,0,0,0,,{\an7\pos(130,470)\p1\1c&H101010&\1a&H48&\bord2\3c&H005FC8E8&\3a&H60&\alpha&HFF&\t(0,250,\alpha&H00&\1a&H48&\3a&H60&)\fad(0,300)}m 24 0 l 796 0 b 820 0 820 0 820 24 l 820 146 b 820 170 820 170 796 170 l 24 170 b 0 170 0 170 0 146 l 0 24 b 0 0 0 0 24 0{\p0}
+Dialogue: 7,0:00:31.34,0:00:34.52,G,,0,0,0,,{\an4\pos(175,555)\fnPlayfair Display\b1\fs84\c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,300)}01
+Dialogue: 7,0:00:31.34,0:00:34.52,G,,0,0,0,,{\an4\pos(330,532)\fnInter\b1\fs58\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,300)}SELECTION
+Dialogue: 7,0:00:31.34,0:00:34.52,GA,,0,0,0,,{\an4\pos(330,592)\fnNoto Naskh Arabic\b1\fs58\c&H00D9E2E8&\fad(250,300)}الاختيار
+Dialogue: 5,0:00:32.34,0:00:34.52,Box,,0,0,0,,{\an7\pos(130,670)\p1\1c&H101010&\1a&H48&\bord2\3c&H005FC8E8&\3a&H60&\alpha&HFF&\t(0,250,\alpha&H00&\1a&H48&\3a&H60&)\fad(0,300)}m 24 0 l 796 0 b 820 0 820 0 820 24 l 820 146 b 820 170 820 170 796 170 l 24 170 b 0 170 0 170 0 146 l 0 24 b 0 0 0 0 24 0{\p0}
+Dialogue: 7,0:00:32.34,0:00:34.52,G,,0,0,0,,{\an4\pos(175,755)\fnPlayfair Display\b1\fs84\c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,300)}02
+Dialogue: 7,0:00:32.34,0:00:34.52,G,,0,0,0,,{\an4\pos(330,732)\fnInter\b1\fs58\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,300)}CONTEXT
+Dialogue: 7,0:00:32.34,0:00:34.52,GA,,0,0,0,,{\an4\pos(330,792)\fnNoto Naskh Arabic\b1\fs58\c&H00D9E2E8&\fad(250,300)}السياق
+Dialogue: 5,0:00:33.22,0:00:34.52,Box,,0,0,0,,{\an7\pos(130,870)\p1\1c&H101010&\1a&H48&\bord2\3c&H005FC8E8&\3a&H60&\alpha&HFF&\t(0,250,\alpha&H00&\1a&H48&\3a&H60&)\fad(0,300)}m 24 0 l 796 0 b 820 0 820 0 820 24 l 820 146 b 820 170 820 170 796 170 l 24 170 b 0 170 0 170 0 146 l 0 24 b 0 0 0 0 24 0{\p0}
+Dialogue: 7,0:00:33.22,0:00:34.52,G,,0,0,0,,{\an4\pos(175,955)\fnPlayfair Display\b1\fs84\c&H005FC8E8&\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,300)}03
+Dialogue: 7,0:00:33.22,0:00:34.52,G,,0,0,0,,{\an4\pos(330,932)\fnInter\b1\fs58\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)\fad(0,300)}EXPERIENCE
+Dialogue: 7,0:00:33.22,0:00:34.52,GA,,0,0,0,,{\an4\pos(330,992)\fnNoto Naskh Arabic\b1\fs58\c&H00D9E2E8&\fad(250,300)}التجربة
+Dialogue: 3,0:00:34.85,0:00:39.25,Box,,0,0,0,,{\an7\pos(0,0)\p1\1c&H000000&\1a&H58&\fad(500,0)}m 0 0 l 1080 0 1080 1920 0 1920{\p0}
+Dialogue: 7,0:00:35.10,0:00:39.25,G,,0,0,0,,{\an5\pos(540,640)\fnPlayfair Display\b1\fs118\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)}Art.
+Dialogue: 7,0:00:35.20,0:00:39.25,GA,,0,0,0,,{\an5\pos(540,722)\fnAmiri\b1\fs121\c&H005FC8E8&\fad(250,0)}الفن.
+Dialogue: 7,0:00:35.55,0:00:39.25,G,,0,0,0,,{\an5\pos(540,830)\fnPlayfair Display\b1\fs118\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)}Context.
+Dialogue: 7,0:00:35.65,0:00:39.25,GA,,0,0,0,,{\an5\pos(540,912)\fnAmiri\b1\fs121\c&H005FC8E8&\fad(250,0)}السياق.
+Dialogue: 7,0:00:36.00,0:00:39.25,G,,0,0,0,,{\an5\pos(540,1020)\fnPlayfair Display\b1\fs118\fscx40\fscy40\alpha&HFF&\t(0,220,\fscx108\fscy108\alpha&H00&)\t(220,320,\fscx100\fscy100)}Experience.
+Dialogue: 7,0:00:36.10,0:00:39.25,GA,,0,0,0,,{\an5\pos(540,1102)\fnAmiri\b1\fs121\c&H005FC8E8&\fad(250,0)}التجربة.
+Dialogue: 7,0:00:36.60,0:00:39.25,Box,,0,0,0,,{\an7\pos(430,1250)\p1\1c&H005FC8E8&\fad(300,0)}m 0 0 l 220 0 220 5 0 5{\p0}
+Dialogue: 7,0:00:36.80,0:00:39.25,G,,0,0,0,,{\an5\pos(540,1320)\fnInter\b1\fs36\fsp4\c&H00D9E2E8&\fad(300,0)}@artdxb1975
