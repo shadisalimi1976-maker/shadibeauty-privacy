@@ -295,7 +295,7 @@ Slow downward tilt from the bottle cap to the cotton pad, droplets glisten, gent
 ASMR:
 - شات ۱: `Soft room tone, a quiet fingertip tap on the cheek.`
 - شات ۲: `Gentle breath, light fabric rustle.`
-- شات ۳: `Three soft finger snaps of silence, calm room tone.`
+- شات ۳: `Soft hand movement as three fingers rise, calm room tone.`
 - شات ۴: `Glass dropper clicks one after another, serum drops landing on marble.`
 - شات ۵: `Sunscreen cap snap, smooth cream squeeze.`
 - شات ۶: `Soft exhale, faint smile.`
