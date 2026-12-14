@@ -25,3 +25,6 @@ Christie's image URLs for Zenderoudi are in the Christie's search results (provi
 
 ## 13 Dec 2026
 - Day 11 Arabshahi voice video made from Shadi's recording: art/reels/day11-massoud-arabshahi-voice-subtitles.mp4 (35.2 s, her voice, English subtitles, name card on shot 3, full-screen pans, 0.5 s dissolves, cuts on her pauses). Built with art/reels/build-voice-reel.py + day11-*-shots.json + day11-*-subtitles.ass. Uses only the two Met works; swap in the Christie's 1978 painting on shot 7 and a portrait on shot 3 if she sends them. No music yet.
+
+## 14 Dec 2026
+- Day 12 Tabatabai voice video from Shadi's recording (file Tana.mp3, it is Tabatabai, not Tanavoli): art/reels/day12-jazeh-tabatabai-voice-subtitles.mp4, 33.4 s. First 2.09 s of her recording cut (she read 'is the correct Jazeh Tabatabai' before the script). Built from the BBC Persian portrait and the Grey Art Museum watercolour, both upscaled in Higgsfield (2 credits each, files *-upscaled.png). Christie's sculptures not used. Subtitles from a speech-to-text check (faster-whisper small.en, pip install works here).

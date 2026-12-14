@@ -1,0 +1,14 @@
+{"images": {"P": "art/images/tabatabai/00-portrait-tabatabai-bbc-upscaled.png",
+            "W": "art/images/tabatabai/01-face-in-the-tree-branches-1961-upscaled.png"},
+ "content": {"P": [0, 0, 2160, 2801], "W": [20, 20, 2140, 2883]},
+ "duration": 33.4, "dissolve": 0.5,
+ "shots": [
+  {"img": "P", "start": 0.0,   "end": 2.94,  "from": [900, 2100, 1150], "to": [900, 2150, 900]},
+  {"img": "P", "start": 2.94,  "end": 7.56,  "from": [1650, 1650, 900], "to": [1150, 1700, 900]},
+  {"img": "P", "start": 7.56,  "end": 11.63, "from": [860, 900, 1300], "to": [860, 720, 950]},
+  {"img": "W", "start": 11.63, "end": 15.92, "from": [400, 1500, 750], "to": [400, 2150, 750]},
+  {"img": "W", "start": 15.92, "end": 20.65, "from": [1100, 950, 1250], "to": [1100, 900, 950]},
+  {"img": "W", "start": 20.65, "end": 24.02, "from": [1100, 1250, 1400], "to": [1100, 1650, 1400]},
+  {"img": "P", "start": 24.02, "end": 27.65, "from": [700, 1950, 1000], "to": [1300, 1950, 1000]},
+  {"img": "P", "start": 27.65, "end": 33.4,  "from": [860, 800, 950], "to": [1080, 1400, 1575], "hold": 1.0}
+ ]}
