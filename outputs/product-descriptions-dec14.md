@@ -130,3 +130,17 @@
 - For: sensitive, irritated skin.
 - متن استوری: «اون قرمزی که هر روز تو آینه می‌بینی، آروم‌تر.»
 - Story line: "That redness you see in the mirror every day, calmer."
+
+## 12. Purito Seoul Hydro Wave Deep Sea Serum (60 mL)
+## ۱۲. سرم هیدرو ویو دیپ سی پیوریتو سئول (۶۰ میل)
+
+- **What:** a light, watery hydrating serum made with deep sea water (label: "Deep Sea Water, moisture").
+- **چیست:** سرم آبرسان سبک و آبکی با آب اعماق دریا (روی برچسب: «Deep Sea Water، moisture»).
+- **Problem:** dry, thirsty, tight skin that feels dull and uncomfortable.
+- **برای چه مشکلی:** پوست خشک، تشنه و کشیده که بی‌حال و ناراحت به نظر می‌رسد.
+- **For:** most skin types, especially dry or dehydrated skin; a good layer before cream.
+- **برای چه کسی:** بیشتر پوست‌ها، مخصوصاً پوست خشک یا کم‌آب؛ یک لایه خوب قبل از کرم.
+- **Note:** check the real box for the full ingredient list before adding any extra claims.
+- **نکته:** قبل از هر ادعای بیشتر، لیست کامل ترکیبات را روی جعبه واقعی چک کن.
+- **Story line:** "When your skin feels tight and thirsty, give it a drink."
+- **متن استوری:** «وقتی پوستت کشیده و تشنه‌ست، بهش آب بده.»
