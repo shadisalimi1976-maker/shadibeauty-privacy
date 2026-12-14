@@ -23,8 +23,8 @@ P = [
  ("medicube-egf-nad-serum", "اگر دنبال سفتی پوست هستی...", "قطعاً این سرم با داشتن پپتاید، NAD و EGF کمک بسیار خوبی برای توئه", "سرم EGF NAD مدیکیوب"),
  ("derma-factory-niacin-tranexamic", "لک‌ها و ناهمرنگی پوست اذیتت می‌کنه؟", "قدم به قدم به سمت پوستی یکدست‌تر", "سرم نیاسینامید ترانگزامیک ۱۳٪ درما فکتوری"),
  ("anua-azelaic-10-hyaluron", "اون قرمزی که هر روز تو آینه می‌بینی...", "آروم‌تر، با آزلائیک اسید و هیالورون", "سرم آزلائیک اسید ۱۰ آنوا"),
- ("purito-hydro-wave-deep-sea", "پوستت کشیده و تشنه‌ست؟", "یه جرعه آب از عمق دریا برای پوستت", "سرم هیدرو ویو دیپ سی پیوریتو"),
- ("isov-complex-ac-bubble-cleanser", "جوش و منافذ بسته خسته‌ت کرده؟", "پوست تمیز، بدون کشیدگی و خشکی", "فوم شستشوی کمپلکس AC ایزوو"),
+ ("purito-hydro-wave-deep-sea", "پوستت کشیده و تشنه‌ست؟", "با پپتاید مس (GHK-Cu)، یکی از معروف‌ترین پپتایدهای آبرسان", "سرم هیدرو ویو دیپ سی پیوریتو"),
+ ("isov-complex-ac-bubble-cleanser", "جوش، منافذ باز و پوست چرب خسته‌ت کرده؟", "قدم اول، یه فوم شستشوی واقعی با سالیسیلیک اسیده که کمکت کنه از شر این مشکلات رها شی", "فوم شستشوی کمپلکس AC ایزوو"),
 ]
 
 def font(sz, w=800): return ImageFont.truetype(f"{FD}/Vaz-{w}.ttf", sz)
@@ -84,7 +84,10 @@ def render(i):
     base = Image.open(f"{SRC}/{slug}-story-1080x1920.png").convert("RGB")
     big = base.resize((int(W*1.25), int(H*1.25)), Image.LANCZOS)
     A = panel(hook, 52, (25, 25, 25, 255), (255, 255, 255, 228), accent=(0, 168, 160, 255))
-    B = panel(benefit, 52, (25, 25, 25, 255), (255, 255, 255, 228), accent=(0, 168, 160, 255))
+    bs = 52
+    B = panel(benefit, bs, (25, 25, 25, 255), (255, 255, 255, 228), accent=(0, 168, 160, 255))
+    while B.height > 270 and bs > 36:
+        bs -= 3; B = panel(benefit, bs, (25, 25, 25, 255), (255, 255, 255, 228), accent=(0, 168, 160, 255))
     C = panel(name, 46, (255, 255, 255, 255), (12, 12, 12, 222), accent=(255, 212, 0, 255), sub=CTA)
     wm = Image.new("RGBA", (W, 80), (0, 0, 0, 0)); d = ImageDraw.Draw(wm); wf = ImageFont.truetype(f"{FD}/Vaz-500.ttf", 34)
     d.text((W//2, 40), "@shadibeautyy", font=wf, fill=(255, 255, 255, 200), anchor="mm", stroke_width=2, stroke_fill=(0, 0, 0, 90))
