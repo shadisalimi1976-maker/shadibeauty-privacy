@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__Metricool_Social_Media_Management__createScheduledPost",
+      "mcp__Metricool_Social_Media_Management__createScheduledPostForReview",
+      "mcp__Metricool_Social_Media_Management__updateScheduledPost",
+      "mcp__Metricool_Social_Media_Management__sendScheduledPostForReview",
+      "mcp__Make__scenarios_run",
+      "mcp__Make__scenarios_activate",
+      "mcp__Make__s6572029_ig_old_reels_to_you_tube_english_metadata_5_dai",
+      "mcp__Make__s6797140_you_tube_comments_send_reply_batch_on_demand",
+      "mcp__Make__s6940521_you_tube_seo_by_claude_update_descriptions_on_d",
+      "mcp__Make__s6979650_claude_load_old_reels_into_you_tube_queue_on_de",
+      "mcp__Make__s7132856_claude_fetch_current_ig_stories_to_you_tube_on_",
+      "mcp__Make__s7135193_claude_send_one_video_to_telegram_on_demand",
+      "mcp__Make__s7370697_claude_video_url_to_cloudinary_then_telegram_sm",
+      "mcp__Make__s7388033_claude_stories_to_you_tube_via_make_on_demand",
+      "mcp__Make__s7427631_claude_old_reels_to_you_tube_claude_metadata_on",
+      "mcp__Make__s7436071_claude_ig_reply_to_comments_batch_on_demand"
+    ]
+  }
+}
