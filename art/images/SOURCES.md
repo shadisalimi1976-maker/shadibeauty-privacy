@@ -128,3 +128,12 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | tabatabai/01-face-in-the-tree-branches-1961-upscaled.png | watercolour above, upscaled in Higgsfield (2160 x 2903) | | Grey Art Museum, NYU | made 14 Dec |
 | tabrizi/01-my-blue-heaven-1972-upscaled.png | My Blue Heaven, upscaled in Higgsfield (2177 x 2160) | | Grey Art Museum, NYU | made 14 Dec |
 | tabrizi/02-riders-1972-upscaled.png | Riders, upscaled in Higgsfield (2177 x 2160) | | Grey Art Museum, NYU | made 14 Dec |
+
+## Mohammad Ehsai (b.1939) · Day 13 · © Mohammad Ehsai
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| ehsai/01-ruyesh-growth-2012-met-458738.jpg | Ruyesh (Growth), 2012, oil on canvas, 134.6 cm square | https://www.metmuseum.org/art/collection/search/458738 | The Metropolitan Museum of Art, Purchase, 2011 NoRuz at The Met Benefit, 2013 | downloaded (592 x 600) |
+| ehsai/00-portrait-ehsai.jpg | Portrait, 2007 | https://www.flickr.com/photos/masih_azarakhsh/2300074296/ (Commons: File:Mohammad_Ehsaei.jpg) | Photo: Masih Azarakhsh, CC BY-SA 2.0 | to save by hand (Flickr and Wikimedia rate-limited here) |
+| ehsai/02-divine-names-1999.jpg | Divine Names, 1999, USD 102,000 (Dubai, 1 Feb 2007) | https://www.christies.com/en/lot/lot-4859667 | Image courtesy Christie's | to save by hand |
+| ehsai/03-speak-about-companion-2011.jpg | Speak About Companion, 2011, USD 99,750 (Dubai, 16 Apr 2013) | https://www.christies.com/en/lot/lot-5665798 | Image courtesy Christie's | to save by hand |

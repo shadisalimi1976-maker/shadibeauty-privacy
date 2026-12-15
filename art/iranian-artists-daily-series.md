@@ -63,7 +63,7 @@ Weekly arcs so the page builds a series, not one-off posts.
 | 10 | Sadegh Tabrizi (1938–2017) | "Old Persian love stories, on a modern canvas." |
 | 11 | Massoud Arabshahi (1935–2019) | "Ancient Persian reliefs, painted like the future." |
 | 12 | Jazeh Tabatabai (1931–2008) | "Sculptures from car parts and scrap." |
-| 13 | Mohammad Ehsai (b.1939) | "Calligraphy as pure movement." |
+| 13 | Mohammad Ehsai (b.1939, Qazvin) | "Calligraphy as pure movement." |
 | 14 | Explainer: what is Saqqakhaneh? | "The movement that made Iranian modernism." |
 
 **Week 3 · Women who changed it** (زنان)
@@ -563,3 +563,46 @@ Day 12 of 30 · Masters of Modern Iranian Art. Tomorrow: Mohammad Ehsai.
 6. He opened one of the first private galleries in Iran.
 7. He lived among his iron sculptures until the very end.
 (Line 8 dropped 14 Dec: "the Picasso of Iran" is a popular nickname that BBC Persian quoted in its headline, not the BBC's own words. In the video the lines run 3, 4, 1, 2, 5, 6, 7 so it opens on his name.)
+
+---
+
+### Day 13 · Mohammad Ehsai (living artist: camera and light motion only)
+
+Facts checked 15 Dec 2026: The Met collection page 458738, British Museum biography (BIOG149625), Wikipedia (sourced to the Centre for the Great Islamic Encyclopaedia and the University of Tehran), Christie's lot archive.
+Notes: born 29 June 1939. The Met and Christie's say Qazvin, the British Museum says Tehran; Wikipedia explains he was born in Qazvin and moved to Tehran at six. We use Qazvin. Wikipedia says his work is in the British Museum collection, but the museum's own page lists no objects, so we only say his work was in the British Museum's Word into Art exhibition (London 2006, Dubai 2008), which its catalogue confirms. Highest Christie's result found: Divine Names, 1999, USD 102,000, Dubai, 1 February 2007.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the green interlaced letters at the centre of *Ruyesh (Growth)*, 2012 · art/images/ehsai/01-ruyesh-growth-2012-met-458738.jpg · metmuseum.org/art/collection/search/458738 · The Metropolitan Museum of Art, Purchase, 2011 NoRuz at The Met Benefit, 2013 | `extreme slow push-in on the green letterforms, a soft line of light slides along one stroke, nothing else moves` |
+| 2 | *Ruyesh (Growth)*, full screen | `slow vertical pan from the top of the green form down into the dark, soft light` |
+| 3 | Portrait of Ehsai, 2007 · photo by Masih Azarakhsh, CC BY-SA 2.0 · flickr.com/photos/masih_azarakhsh/2300074296 (also on Wikimedia Commons: File:Mohammad_Ehsaei.jpg) · save by hand | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Divine Names*, 1999, oil on canvas, 198 x 133 cm · christies.com/en/lot/lot-4859667 · image courtesy Christie's (save by hand) | `slow vertical pan down the letters, light grazes the paint` |
+| 5 | Detail of the long downward strokes in *Ruyesh* | `slow lateral slide along the strokes, nothing else moves` |
+| 6 | *Speak About Companion*, 2011, oil on canvas · christies.com/en/lot/lot-5665798 · image courtesy Christie's (save by hand) | `slow drift right, soft light sweep across the canvas` |
+| 7 | Close crop of his signature, lower right of *Ruyesh* | `slow push-in` |
+| 8 | *Ruyesh (Growth)*, wide | `slow pull-back, hold` |
+
+Downloaded: shots 1, 2, 5, 7, 8 (The Met's display image, 592 x 600: upscale in Higgsfield, never change the work). Save by hand: shot 3 (Flickr) and shots 4 and 6 (Christie's).
+On-screen (shot 3 only): Mohammad Ehsai · b. 1939
+Music: a single ney over a slow, deep drone, calm and spacious.
+Grade: deep black and leaf green, taken from Ruyesh.
+
+**Caption:**
+Letters that stop being words and start to move.
+Mohammad Ehsai was born in Qazvin in 1939 and grew up in Tehran. He trained as a calligrapher with the master Gholam Hossein Amirkhani, then studied at the Faculty of Fine Arts of the University of Tehran, where he taught as a full professor from 1972.
+He is one of the pioneers of Iranian calligraphic painting. In his canvases the script is enlarged, repeated and woven together until it reads as rhythm, colour and form rather than words.
+He also designed monumental inscriptions, including those for the Iranian Embassy in Abu Dhabi (1988 to 1991). In 2005 he received Iran's National Award for Art and Culture.
+His work was shown in the British Museum's Word into Art exhibition, in London and in Dubai. His 2012 painting Ruyesh (Growth) is in The Met in New York.
+Day 13 of 30 · Masters of Modern Iranian Art. Tomorrow: what is Saqqakhaneh?
+© Mohammad Ehsai · images courtesy The Metropolitan Museum of Art and Christie's · portrait: Masih Azarakhsh, CC BY-SA 2.0.
+#iranianart #calligraphy #mohammadehsai
+
+**Voiceover with biography (Shadi records, ~25 s, one line per shot; first line names him):**
+1. Mohammad Ehsai turns letters into pure movement.
+2. He was born in Qazvin in 1939 and grew up in Tehran.
+3. He trained as a calligrapher with the master Gholam Hossein Amirkhani.
+4. Then he studied at the University of Tehran, and taught there for decades.
+5. In his paintings, the words stop being read. They become rhythm, colour and form.
+6. He also designed the inscriptions for the Iranian Embassy in Abu Dhabi.
+7. In 2007, his painting Divine Names sold for 102,000 dollars at Christie's Dubai.
+8. Today his painting Growth is in The Met in New York.
