@@ -58,10 +58,26 @@ content in skincare work.
 | Ads | `ads` + `ad-creative` |
 | Influencers / collabs | `influencer-marketing` + `co-marketing` |
 | Long content to cut into reels | `ig-repurpose` |
-| Art news reels (@artdxb1975) | `ig-reel` + `social` + `content-strategy` + `ig-caption` (art tone; skincare video rules above do not apply; no @shadibeautyy watermark) |
+| Art news reels (@artdxb1975) | `art-news-reel` (uses `researcher`, `ig-reel`, `social`, `content-strategy`, `ig-caption`; art tone; skincare video rules above do not apply; no @shadibeautyy watermark) |
+| Instagram to YouTube | `youtube-crosspost` (follow the publishing rule below) |
 | Art gallery work | `les-sens-art-scout`, `public-relations`, `events`, `competitor-profiling` (art tone, never skincare) |
 
-Always run final text through `ig-human` so it does not sound like AI.
+Always run final text through `ig-human` so it does not sound like AI, then
+through the `brand-guard` agent before giving it to Shadi.
+
+## Research before answering (always)
+
+Shadi wants answers that were really thought through, not said off the cuff.
+
+- Any fact, trend, ingredient claim, competitor detail, price, art news item or
+  recommendation that depends on the outside world: send the `researcher` agent
+  (several searches, pages actually read, 2 sources per claim, dates checked)
+  before answering. For big questions run 2 to 3 researcher agents in parallel
+  on different angles, then combine.
+- Use real data first: Metricool analytics and `ig-audit` for what worked on her
+  own pages, `ig-viral` for what works in the niche now.
+- Show sources and dates under the answer. Say plainly what could not be verified.
+- Pure writing tasks from her own information need no research.
 
 ## Replies
 
