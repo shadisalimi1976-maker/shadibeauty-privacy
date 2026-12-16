@@ -1,6 +1,6 @@
 ---
 name: art-news-reel
-description: Daily UAE art news reel for Shadi Art (@artdxb1975) - verified, dated news, professional curatorial tone, script, on-screen text and caption. Use for any art news reel request. Never for skincare.
+description: Daily UAE and Paris art news reel for Shadi Art (@artdxb1975) - verified, dated news, professional curatorial tone, script, on-screen text and caption. Use for any art news reel request. Never for skincare.
 ---
 
 # Art news reel (@artdxb1975)
@@ -9,7 +9,7 @@ Art business only. The skincare video rules (ASMR lines, @shadibeautyy watermark
 problem-to-product story) do NOT apply here.
 
 ## 1. Research the news (no guessing)
-Send the `researcher` agent: art news in the UAE (Dubai, Abu Dhabi, Sharjah) from
+Send the `researcher` agent: art news in the UAE (Dubai, Abu Dhabi, Sharjah) and Paris only (Shadi, Dec 16: no other places), from
 the last 7 days - exhibitions opening or closing, art fairs, auctions and results,
 museum and gallery announcements, notable acquisitions, artist news.
 Each item needs its date, the venue, and 2 sources (official venue or organiser

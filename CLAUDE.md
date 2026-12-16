@@ -58,7 +58,7 @@ content in skincare work.
 | Ads | `ads` + `ad-creative` |
 | Influencers / collabs | `influencer-marketing` + `co-marketing` |
 | Long content to cut into reels | `ig-repurpose` |
-| Art news reels (@artdxb1975) | `art-news-reel` (uses `researcher`, `ig-reel`, `social`, `content-strategy`, `ig-caption`; art tone; skincare video rules above do not apply; no @shadibeautyy watermark) |
+| Art news reels (@artdxb1975, UAE and Paris only) | `art-news-reel` (uses `researcher`, `ig-reel`, `social`, `content-strategy`, `ig-caption`; art tone; skincare video rules above do not apply; no @shadibeautyy watermark) |
 | Instagram to YouTube | `youtube-crosspost` (follow the publishing rule below) |
 | Art gallery work | `les-sens-art-scout`, `public-relations`, `events`, `competitor-profiling` (art tone, never skincare) |
 
