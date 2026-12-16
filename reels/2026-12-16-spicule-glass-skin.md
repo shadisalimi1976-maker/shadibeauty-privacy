@@ -44,3 +44,8 @@ Persian text and the @shadibeautyy watermark are added in CapCut only.
 ## Final version (built for Shadi, she asked for everything inside the video)
 File: 2026-12-16-spicule-reel-final.mp4 (18 s). Persian text in Vazirmatn, palette black/turquoise/yellow, @shadibeautyy watermark at the bottom.
 ASMR sounds (Epidemic Sound via Higgsfield): glass micro clinks (2 s), light effervescent fizz (5 s), glassy healing shimmer (9 s and 13 s), jar lid twist and click (15.5 s).
+
+## Full version (2:43), Shadi wanted the whole video, not 18 s
+Her whole 2:41 video, with a 2 s hook added at the start (the burn reaction from 1:49.5), and the 3 animations cut in over her voice at 1:09 (shot 2), 1:51.5 (shot 1) and 2:21 (shot 3).
+Extra text: "ترند گلاسیفایر" at the start, "اسپیکول = سوزن‌های ریز اسفنج دریایی" at 0:15, "قدم آخر: مرطوب‌کننده ویتامین C" at 2:11, order invitation over the last 5 s. Watermark throughout. Same ASMR sounds at the animation moments and the moisturizer jar.
+The video file (64 MB) is not stored here; it was sent to Shadi in chat.
