@@ -151,3 +151,47 @@ https://www.grandpalais.fr/en/program/mika-ninagawa-eim-alive-shadows
   "Mika Ninagawa, courtesy of Tomio Koyama Gallery".
 These are press and editorial images. The credits are in each caption. For full peace of mind, ask
 the venue's press office for permission or official press images before posting.
+
+---
+
+## English voiceover scripts (for Shadi to record)
+
+Calm, unhurried read, about 17 seconds per Reel. Small pauses at each "/".
+Only facts confirmed in the sources above.
+
+### Reel 1: Dubai
+| Time | Voiceover |
+|---|---|
+| 0:00–0:03.5 | If land could tell its own story, / who gets to map it? |
+| 0:03.5–0:07 | At NIKA Project Space in Dubai, / The Territory Dreams Back |
+| 0:07–0:14 | brings together five artists, / moving between mythology, memory, / migration and ecology. |
+| 0:14–0:18 | On view in Al Quoz / until the sixteenth of January. |
+
+### Reel 2: Abu Dhabi
+| Time | Voiceover |
+|---|---|
+| 0:00–0:04 | Twenty-eight vessels. / Forty languages. / One story of migration and memory. |
+| 0:04–0:08 | Vivek Vilasini has won the Richard Mille Art Prize / for Dreamings in Arabia. |
+| 0:08–0:14 | Each vessel carries an Arabic letter, / ringed by sounds from languages spoken across the UAE. |
+| 0:14–0:18 | See it at Louvre Abu Dhabi / until the twenty-eighth of February. |
+
+### Reel 3: Paris
+| Time | Voiceover |
+|---|---|
+| 0:00–0:03.5 | When images leave the frame / and become spaces you can walk through. |
+| 0:03.5–0:07 | Mika Ninagawa and her collective EiM / take over the Grand Palais in Paris. |
+| 0:07–0:14 | Photography, video / and immersive installations, / full of flowers, colour and light. |
+| 0:14–0:18 | Alive with Shadows / is on view until the twenty-first of March. |
+
+### Pronunciation guide
+- Vilasini: vi-LAA-si-nee
+- Ninagawa: nee-nah-GAH-wah
+- Grand Palais: grahn pah-LAY
+- Al Quoz: al KOOZ
+- Saadiyat: sah-ah-dee-YAT (not spoken, for reference)
+- EiM: not confirmed by the sources; saying the letters "E-I-M" is the safe choice.
+
+### Recording tips
+- Quiet room with soft things around (curtains, sofa), no echo. Phone 15 to 20 cm from your mouth.
+- One take per Reel, about 17 seconds. Leave 1 second of silence before and after.
+- Send as voice memo (m4a) or wav. I will place it on the video and lower the music under your voice.
