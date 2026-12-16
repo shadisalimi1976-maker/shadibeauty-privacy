@@ -1,8 +1,10 @@
 # Shadi Art: three art Reels (prepared 16 Dec 2026)
 
-STATUS: footage missing. No video files were attached to the request (upload folder was empty).
-The three videos cannot be edited until the footage is supplied. Everything below is ready
-so the edit can be done as soon as the clips arrive. Nothing has been published.
+STATUS: three finished videos are in this folder (1080x1920, 18 s, 30 fps). Nothing has been published.
+Footage: no clips were attached, so per Shadi's instruction the visuals are official exhibition and
+press photos found online with Firecrawl (listed under "Images used"), animated with slow pans and
+gentle dissolves. Music: a soft, quiet ambient bed made for these videos (no licensed track); it can
+be swapped for a calm track from Instagram's music library when posting.
 
 Account check: the request names @art_newsdxb; Shadi's saved art account is @artdxb1975.
 Confirm which handle before posting. No @shadibeautyy watermark on these Reels.
@@ -28,11 +30,11 @@ only. Music: one calm, sparse instrumental track (piano or ambient strings) at l
 ### Edit timeline (18 s)
 | Time | Picture | Text | Sound |
 |---|---|---|---|
-| 0:00–0:03 | [MISSING] slow wide shot of the gallery or one artwork | Hook | music fades in |
-| 0:03–0:07 | [MISSING] artwork footage, clip 1 | Title | music |
-| 0:07–0:10.5 | [MISSING] artwork footage, clip 2 (0.5 s dissolve in) | none | music |
-| 0:10.5–0:14 | [MISSING] artwork or room footage, clip 3 | none | music |
-| 0:14–0:18 | [MISSING] venue exterior or calm room shot, dimmed 30% | End card: name, address, dates | music fades out |
+| 0:00–0:03.5 | Gallery view, orange sculpture and wall works (slow pan) | Hook | music fades in |
+| 0:03.5–0:07 | Orange sculpture, closer (slow pan) | Title | music |
+| 0:07–0:10.5 | Rajni Perera, Dark Matter, 2025 (full work, soft zoom) | Artwork label | music |
+| 0:10.5–0:14 | Installation view, forest photo with video screen (slow tilt) | none | music |
+| 0:14–0:18 | Blurred gallery view | End card: name, address, dates | music fades out |
 
 ### Caption
 إذا استطاعت الأرض أن تروي قصتها، فمن يملك حق رسمها على الخريطة؟
@@ -48,6 +50,8 @@ A group exhibition at NIKA Project Space in Dubai, curated by Marina Vinogradova
 المصادر | Sources:
 https://www.nika-projects.com/exhibitions/the-territory-dreams-back
 https://artmena.com/exhibitions/the-territory-dreams-back-nika-project-space-2026
+
+الصور | Images: NIKA Project Space
 
 #DubaiArt #AlQuoz #ContemporaryArt
 
@@ -66,11 +70,11 @@ https://artmena.com/exhibitions/the-territory-dreams-back-nika-project-space-202
 ### Edit timeline (18 s)
 | Time | Picture | Text | Sound |
 |---|---|---|---|
-| 0:00–0:03 | [MISSING] Dreamings in Arabia, wide shot of the vessels in the steel lattice | Hook | music fades in |
-| 0:03–0:07 | [MISSING] slow pass along the vessels | Title | music |
-| 0:07–0:10.5 | [MISSING] close-up of a letter on a vessel (0.5 s dissolve in) | none | music |
-| 0:10.5–0:14 | [MISSING] installation from another angle or the Art Here gallery | none | music |
-| 0:14–0:18 | [MISSING] Louvre Abu Dhabi dome or entrance, dimmed 30% | End card: name, address, dates | music fades out |
+| 0:00–0:03.5 | Dreamings in Arabia, full installation under the dome (slow push in) | Hook | music fades in |
+| 0:03.5–0:07 | Installation, wide with visitors (slow pan) | Title | music |
+| 0:07–0:10.5 | Close-up of a vessel and its letters (slow pan) | none | music |
+| 0:10.5–0:14 | Vessels in the steel lattice, closer (slow pan) | none | music |
+| 0:14–0:18 | Blurred installation view | End card: name, address, dates | music fades out |
 
 ### Caption
 ٢٨ إناءً. ٤٠ لغة. حكاية واحدة عن الهجرة والذاكرة.
@@ -86,6 +90,8 @@ Vivek Vilasini has won the sixth Richard Mille Art Prize for Dreamings in Arabia
 المصادر | Sources:
 https://www.mediaoffice.abudhabi/en/arts-culture/in-the-presence-of-zayed-bin-sultan-bin-khalifa-richard-mille-and-louvre-abu-dhabi-reveal-winner-of-6th-richard-mille-art-prize/
 https://www.thenationalnews.com/arts-culture/art-design/2026/12/16/kerala-artist-vivek-vilasini-wins-60000-richard-mille-art-prize-at-louvre-abu-dhabi/
+
+الصور | Images: Victor Besa / The National; thisisyungmea.com
 
 #LouvreAbuDhabi #RichardMilleArtPrize #AbuDhabiArt
 
@@ -104,11 +110,11 @@ https://www.thenationalnews.com/arts-culture/art-design/2026/12/16/kerala-artist
 ### Edit timeline (18 s)
 | Time | Picture | Text | Sound |
 |---|---|---|---|
-| 0:00–0:03 | [MISSING] immersive installation, wide, visitors walking through | Hook | music fades in |
-| 0:03–0:07 | [MISSING] installation detail, colour and light | Title | music |
-| 0:07–0:10.5 | [MISSING] photograph or video work (0.5 s dissolve in) | none | music |
-| 0:10.5–0:14 | [MISSING] second installation room | none | music |
-| 0:14–0:18 | [MISSING] Grand Palais exterior or entrance, dimmed 30% | End card: name, address, dates | music fades out |
+| 0:00–0:03.5 | Hanging installation of light and objects (slow pan) | Hook | music fades in |
+| 0:03.5–0:07 | Flower path installation (slow tilt) | Title | music |
+| 0:07–0:10.5 | Living Flower diptych (full work, soft zoom) | none | music |
+| 0:10.5–0:14 | Hanging installation, closer (slow pan) | none | music |
+| 0:14–0:18 | Blurred flower installation | End card: name, address, dates | music fades out |
 
 ### Caption
 حين تغادر الصور إطارها وتصبح أماكن يمكن للناس أن يمشوا داخلها.
@@ -124,6 +130,8 @@ Mika Ninagawa and her creative collective EiM present Alive with Shadows at the 
 المصادر | Sources:
 https://www.grandpalais.fr/en/program/mika-ninagawa-eim-alive-shadows
 
+الصور | Images: Grand Palais; Mika Ninagawa, courtesy of Tomio Koyama Gallery
+
 #GrandPalais #MikaNinagawa #ParisExhibition
 
 ---
@@ -134,8 +142,12 @@ https://www.grandpalais.fr/en/program/mika-ninagawa-eim-alive-shadows
 - Reel 3: dates 16 Dec 2026 to 21 Mar 2027 and "designed to be walked through" from the Grand Palais site.
 - Not checked against a second source: the exact street address wording for NIKA (as supplied by Shadi; ArtMENA lists the same parts in a slightly different order) and for the Grand Palais (as supplied).
 
-## Footage needed (per Reel: 4 artwork/venue clips of 4 s or more, vertical or croppable to 9:16)
-1. NIKA: gallery wide, 3 artwork clips, a calm closing shot.
-2. Louvre Abu Dhabi: Dreamings in Arabia wide, pass, letter close-up, museum exterior.
-3. Grand Palais: installation wide with visitors, detail, a photo/video work, exterior.
-Please only send footage you filmed or have the right to use.
+## Images used (found with Firecrawl, 16 Dec 2026)
+- Reel 1: installation views and artwork images from the NIKA Project Space exhibition page
+  (nika-projects.com/exhibitions/the-territory-dreams-back), including Rajni Perera, Dark Matter, 2025.
+- Reel 2: photos by Victor Besa / The National (article of 16 Dec 2026) and an installation photo from
+  thisisyungmea.com (Art Here 2026 article).
+- Reel 3: official visuals from the Grand Palais exhibition page; Living Flower image credited
+  "Mika Ninagawa, courtesy of Tomio Koyama Gallery".
+These are press and editorial images. The credits are in each caption. For full peace of mind, ask
+the venue's press office for permission or official press images before posting.
