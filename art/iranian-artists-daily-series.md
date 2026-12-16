@@ -606,3 +606,47 @@ Day 13 of 30 · Masters of Modern Iranian Art. Tomorrow: what is Saqqakhaneh?
 6. He also designed the inscriptions for the Iranian Embassy in Abu Dhabi.
 7. In 2007, his painting Divine Names sold for 102,000 dollars at Christie's Dubai.
 8. Today his painting Growth is in The Met in New York.
+
+---
+
+### Day 14 · Explainer: what is Saqqakhaneh? (all works in copyright: camera and light motion only)
+
+Facts checked 16 Dec 2026: The Met essay "Artists of the Saqqakhana Movement" (Rooney and Ekhtiar, 2014), Encyclopaedia Iranica "Saqqā-ḵāna school of art", Christie's lot essays, The Met and Grey Art Museum collection pages.
+Notes: Iranica and Christie's say Karim Emami first used the name in 1962; The Met says 1963, after the Third Tehran Biennial of 1962. We say "in the early 1960s". The Met dates Pilaram 1937 to 1982; our Day 9 uses 1983, so no dates for him here.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the sword blade and gold sun disc, Faramarz Pilaram, *Untitled (Sword of Ali)*, ca. 1960–63 · art/images/saqqakhaneh/pilaram-sword-of-ali-c1960-63-met-817385.jpg · metmuseum.org/art/collection/search/817385 · The Met, Gift of the heirs of Eric and Sheila Azari, 2020 | `extreme slow push-in along the silver blade, a thin line of light slides down the metal paint, nothing else moves` |
+| 2 | The same work, full screen | `slow vertical pan from the top border down to the face at the hilt, soft warm light` |
+| 3 | Faramarz Pilaram, *Village Mosque*, 1962, ink seals, watercolour, silver and gilt · art/images/saqqakhaneh/pilaram-village-mosque-1962.jpg · greyartmuseum.nyu.edu/collection?artist=faramarz-pilaram · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey | `slow lateral slide across the silver shapes, light catches the crumpled foil` |
+| 4 | Parviz Tanavoli, *Poet Turning Into Heech*, 2007, bronze · art/images/saqqakhaneh/tanavoli-poet-turning-into-heech-2007-met-457770.jpg · metmuseum.org/art/collection/search/457770 · The Met, Purchase, 2011 NoRuz at The Met Benefit, 2012 | `slow vertical pan from the turquoise head down to the base, soft studio light` |
+| 5 | Faramarz Pilaram, *Mosques of Isfahan (A)*, 1963, ink, paint and printed seals · art/images/saqqakhaneh/pilaram-mosques-of-isfahan-a-1963.jpg · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey | `slow push-in on the stamped seals, light glows on the gold` |
+| 6 | Sadegh Tabrizi, *Riders*, 1972 · art/images/tabrizi/02-riders-1972-upscaled.png · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.119 | `slow lateral slide across the two riders, warm light` |
+| 7 | Mansour Ghandriz, *Simurg*, c. 1961–64, oil on burlap · art/images/saqqakhaneh/ghandriz-simurg-c1961-64.jpg · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey | `slow vertical pan from the bird's head down its body, light passes over the painted signs` |
+| 8 | Massoud Arabshahi, *Untitled*, 1962–64 · art/images/arabshahi/02-untitled-1962-64-met-817408.jpg · The Met, Gift of the heirs of Eric and Sheila Azari, 2020 | `slow pull-back, hold` |
+
+All 8 images are downloaded (small museum display files: upscale in Higgsfield, never change the work). A real photo of a saqqakhaneh fountain would make a strong shot 2 or 3: search Wikimedia Commons for "saqqakhaneh" and use only a photo with a free licence, credited as the page says.
+On-screen (shot 1 only): Saqqakhaneh · Tehran, 1960s
+Music: santur with a slow daf heartbeat, warm and devotional.
+Grade: gold, silver, rust and deep green, taken from the works.
+
+**Caption:**
+The movement that shaped modern Iranian art took its name from a water fountain.
+A saqqakhaneh is a small public fountain built in memory of the martyrs of Karbala. People tie locks and ribbons to its grille and leave candles and prayers.
+In the early 1960s the critic Karim Emami gave the name to a group of young Tehran artists shown at the Third Tehran Biennial. They took talismans, seals, locks, prayer texts, coffee-house painting and ancient Persian art, and turned them into a modern language.
+The names: Hossein Zenderoudi and Faramarz Pilaram first, then Parviz Tanavoli, Sadegh Tabrizi, Massoud Arabshahi, Mansour Ghandriz and others. Many of them met at the Tehran College of Decorative Arts.
+They never wrote a manifesto. What they shared was the wish for an art that belonged to Iran and still spoke to the world.
+Many of these works were collected in the 1960s and 70s by the American collector Abby Weed Grey and are now at New York University's Grey Art Museum.
+Day 14 of 30 · Masters of Modern Iranian Art. Tomorrow: Iran Darroudi.
+Works © the artists and their estates · images courtesy The Metropolitan Museum of Art and Grey Art Museum, New York University Art Collection, Gift of Abby Weed Grey.
+#iranianart #saqqakhaneh #modernart
+
+**Voiceover (Shadi records, ~30 s, one line per shot; first line names the subject):**
+1. Saqqakhaneh is the movement that shaped modern Iranian art.
+2. A saqqakhaneh is a small public water fountain, built in memory of the martyrs of Karbala.
+3. People tie locks and ribbons to its grille, and leave candles and prayers.
+4. In the early 1960s, the critic Karim Emami gave its name to a group of young Tehran artists.
+5. They took talismans, seals and old prayer texts, and made them modern.
+6. Some looked to coffee-house painting, others to ancient Persia.
+7. Zenderoudi, Pilaram, Tanavoli, Tabrizi, Arabshahi, Ghandriz.
+8. They never wrote a manifesto. They wanted an art that belonged to Iran.

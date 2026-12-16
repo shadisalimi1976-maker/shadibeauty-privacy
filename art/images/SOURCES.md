@@ -137,3 +137,13 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | ehsai/00-portrait-ehsai.jpg | Portrait, 2007 | https://www.flickr.com/photos/masih_azarakhsh/2300074296/ (Commons: File:Mohammad_Ehsaei.jpg) | Photo: Masih Azarakhsh, CC BY-SA 2.0 | to save by hand (Flickr and Wikimedia rate-limited here) |
 | ehsai/02-divine-names-1999.jpg | Divine Names, 1999, USD 102,000 (Dubai, 1 Feb 2007) | https://www.christies.com/en/lot/lot-4859667 | Image courtesy Christie's | to save by hand |
 | ehsai/03-speak-about-companion-2011.jpg | Speak About Companion, 2011, USD 99,750 (Dubai, 16 Apr 2013) | https://www.christies.com/en/lot/lot-5665798 | Image courtesy Christie's | to save by hand |
+
+## Day 14 · Saqqakhaneh explainer
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| saqqakhaneh/pilaram-sword-of-ali-c1960-63-met-817385.jpg | Faramarz Pilaram, Untitled (Sword of Ali), ca. 1960–63 | https://www.metmuseum.org/art/collection/search/817385 | The Met, Gift of the heirs of Eric and Sheila Azari, 2020 | downloaded (248 x 600) |
+| saqqakhaneh/tanavoli-poet-turning-into-heech-2007-met-457770.jpg | Parviz Tanavoli, Poet Turning Into Heech, 2007, bronze | https://www.metmuseum.org/art/collection/search/457770 | The Met, Purchase, 2011 NoRuz at The Met Benefit, 2012 | downloaded (339 x 600) |
+| saqqakhaneh/pilaram-mosques-of-isfahan-a-1963.jpg | Faramarz Pilaram, Mosques of Isfahan (A), 1963 | https://greyartmuseum.nyu.edu/collection?artist=faramarz-pilaram | Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey | downloaded (350 x 500) |
+| saqqakhaneh/pilaram-village-mosque-1962.jpg | Faramarz Pilaram, Village Mosque, 1962 | same page | same | downloaded (388 x 500) |
+| saqqakhaneh/ghandriz-simurg-c1961-64.jpg | Mansour Ghandriz, Simurg, c. 1961–64, oil on burlap | https://greyartmuseum.nyu.edu/collection?artist=mansour-ghandriz | same, G1975.94 | downloaded (296 x 500) |
