@@ -91,6 +91,70 @@ for k in range(N):
         MOD[k,sd]=Mk[:,:2]@MODREF[sd]+Mk[:,2]
 MOD=gaussian_filter1d(MOD,3.0,axis=0)
 SIDES=dict(corner=(61,291),other=(291,61),zyg=(123,352),lao=(205,425),ris=(132,361),dao=(150,379),llsI=(39,269),bucc=(93,323),dli=(84,314),ulip=(40,270),llip=(91,321))
+import json, os
+from PIL import Image, ImageDraw, ImageFont
+SCHED=json.loads(os.environ.get('SCHED','[]'))   # [{"m":"zyg","s":1.0,"e":2.5}, ...]
+FONT_PATH='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+LABEL=dict(oo='ORBICULARIS ORIS',bucc='BUCCINATOR',zyg='ZYGOMATICUS MAJOR',lao='LEVATOR ANGULI ORIS',ris='RISORIUS',dao='DEPRESSOR ANGULI ORIS',mod='MODIOLUS')
+def mpoly(o,ins,wo,wi,fw,bulge=0.0,n=24):
+    v=ins-o; ln=np.linalg.norm(v)+1e-6; nr=np.array([-v[1],v[0]])/ln
+    u=np.linspace(0,1,n)[:,None]
+    mid=o*(1-u)+ins*u+nr*ln*bulge*np.sin(np.pi*u)
+    w=(wo*(1-u)+wi*u)*fw/2
+    return np.vstack([mid+nr*w,(mid-nr*w)[::-1]]).astype(np.int32)
+def muscle_mask(name,f,fw,shape):
+    M=np.zeros(shape[:2],np.uint8); polys=[]
+    for sd in (0,1):
+        c=f[(61,291)[sd]]; o=None
+        if name=='zyg': polys.append(mpoly(f[(123,352)[sd]]*0.6+f[(116,345)[sd]]*0.4,c,0.075,0.03,fw,0.04*(1 if sd else -1)))
+        if name=='lao': polys.append(mpoly(f[(205,425)[sd]]*0.45+f[(50,280)[sd]]*0.55,c,0.055,0.028,fw))
+        if name=='ris': polys.append(mpoly(f[(132,361)[sd]]*0.75+f[(177,401)[sd]]*0.25,c,0.09,0.03,fw))
+        if name=='bucc': polys.append(mpoly(f[(132,361)[sd]]*0.7+f[(227,447)[sd]]*0.3,c,0.17,0.09,fw))
+        if name=='dao': polys.append(mpoly(f[(150,379)[sd]],c,0.13,0.035,fw))
+    for p in polys: cv2.fillPoly(M,[p],255,cv2.LINE_AA)
+    if name=='oo':
+        lip=f[OUTLIP]; cc=lip.mean(0); dd=(lip-cc)/np.linalg.norm(lip-cc,axis=1,keepdims=True)
+        cv2.fillPoly(M,[(lip+dd*fw*0.06).astype(np.int32)],255,cv2.LINE_AA)
+        cv2.fillPoly(M,[f[INLIP].astype(np.int32)],0,cv2.LINE_AA)
+    return M
+def sched_weight(t,e):
+    fi=np.clip((t-e['s'])/0.25,0,1); fo=np.clip((e['e']-t)/0.25,0,1); return min(fi,fo)
+def draw_label(img,text,anchor,fw,wgt):
+    H_,W_=img.shape[:2]; fs=int(fw*0.05); font=ImageFont.truetype(FONT_PATH,fs)
+    pil=Image.new('RGBA',(W_,H_),(0,0,0,0)); dr=ImageDraw.Draw(pil)
+    tw=dr.textlength(text,font=font)
+    lx=int(np.clip(anchor[0]-tw*0.3,20,W_-tw-20)); ly=int(np.clip(anchor[1]-fw*0.22,20,H_-fs-20))
+    a=int(255*wgt)
+    dr.line([(lx+tw*0.3,ly+fs*1.15),(anchor[0],anchor[1])],fill=(255,225,90,a),width=max(2,int(fw*0.004)))
+    r=max(4,int(fw*0.008)); dr.ellipse([anchor[0]-r,anchor[1]-r,anchor[0]+r,anchor[1]+r],outline=(255,225,90,a),width=2)
+    for ox,oy in [(-2,0),(2,0),(0,-2),(0,2),(2,2)]: dr.text((lx+ox,ly+oy),text,font=font,fill=(60,40,0,int(a*0.55)))
+    dr.text((lx,ly),text,font=font,fill=(255,224,70,a))
+    arr=np.array(pil).astype(np.float32); al=arr[...,3:4]/255.0
+    rgb=arr[...,:3][...,::-1]
+    glow=cv2.GaussianBlur(arr[...,:3][...,::-1]*al,(0,0),fs*0.25)*0.5
+    out=img*(1-al)+rgb*al
+    return 255-(255-out)*(1-np.clip(glow,0,255)/255.0)
+ULIP=[61,185,40,39,37,0,267,269,270,409,291]; LLIP=[61,146,91,181,84,17,314,405,321,375,291]
+LRNG=np.random.default_rng(11)
+ULINES=[(u,LRNG.uniform(0.35,0.75),LRNG.normal(0,0.012)) for u in np.linspace(0.18,0.82,12)]
+LLINES=[(u,LRNG.uniform(0.4,0.8),LRNG.normal(0,0.01)) for u in np.linspace(0.3,0.7,6)]
+def along(pts,u):
+    d=np.r_[0,np.cumsum(np.linalg.norm(np.diff(pts,axis=0),axis=1))]; x=u*d[-1]
+    k=min(np.searchsorted(d,x)-1,len(pts)-2); k=max(k,0); a=(x-d[k])/(d[k+1]-d[k]+1e-6)
+    return pts[k]*(1-a)+pts[k+1]*a
+def lip_lines(img,f,fw,wgt,grow,hm):
+    L=np.zeros_like(img); up=(f[2]-f[0]); nose_gap=np.linalg.norm(f[2]-f[0])
+    upn=up/np.linalg.norm(up)
+    for u,ln,j in ULINES:
+        p=along(f[ULIP],u)+upn*nose_gap*0.06; q=p+upn*nose_gap*ln*0.9*grow+np.array([upn[1],-upn[0]])*j*fw
+        cv2.line(L,tuple(np.int32(p)),tuple(np.int32(q)),(235,245,255),max(2,int(fw*0.0032)),cv2.LINE_AA)
+    for u,ln,j in LLINES:
+        p=along(f[LLIP],u)-upn*fw*0.008; q=p-upn*fw*0.09*ln*grow+np.array([upn[1],-upn[0]])*j*fw
+        cv2.line(L,tuple(np.int32(p)),tuple(np.int32(q)),(235,245,255),max(2,int(fw*0.0032)),cv2.LINE_AA)
+    m=(cv2.GaussianBlur(L.max(2),(0,0),1.0)/255.0*wgt*(1-hm))[...,None]
+    img=img*(1-0.85*m)+L*0.85*m
+    glow=cv2.GaussianBlur(L,(0,0),fw*0.012)*np.array([0.6,0.85,1.0])*1.2*wgt
+    return 255-(255-img)*(1-np.clip(glow,0,255)/255.0)
 vw=None
 for i in (only if only else range(N)):
     img=cv2.imread(files[i]).astype(np.float32); f=F[i][:468]; t=i/30
@@ -147,6 +211,27 @@ for i in (only if only else range(N)):
         img=img*(1-sm[...,None])+SL*sm[...,None]
         glow=(cv2.GaussianBlur(SL,(0,0),fw*0.008)*0.6+cv2.GaussianBlur(SL,(0,0),fw*0.035)*0.9)*np.array([1.0,0.85,0.55],np.float32)*lp*(0.9+0.1*np.sin(t*6))
         img=255-(255-img)*(1-np.clip(glow,0,255)/255.0)
+    for e in SCHED:
+        wgt=sched_weight(t,e)
+        if wgt<=0 or e['m']=='mod': continue
+        if e['m']=='lines':
+            img=lip_lines(img,f,fw,wgt,np.clip((t-e['s'])/0.7,0,1),hm); continue
+        M=muscle_mask(e['m'],f,fw,img.shape)
+        Mf=cv2.GaussianBlur(M,(0,0),fw*0.005)/255.0*wgt*(1-hm)
+        YEL=np.array([40,210,255],np.float32)
+        il=cv2.cvtColor(np.clip(img,0,255).astype(np.uint8),cv2.COLOR_BGR2GRAY).astype(np.float32)
+        il=(il/np.median(il[M>0]) if (M>0).any() else il/128)[...,None]
+        yc=np.clip(YEL*(0.3+0.55*fib)*(0.35+0.65*il),0,255)
+        img=img*(1-0.72*Mf[...,None])+yc*0.72*Mf[...,None]
+        img+=cv2.GaussianBlur(Mf,(0,0),fw*0.02)[...,None]*np.array([10,70,90],np.float32)
+    for e in SCHED:
+        wgt=sched_weight(t,e)
+        if wgt<=0 or e['m']=='lines': continue
+        if e['m']=='mod': anc=MOD[i,1]
+        else:
+            M=muscle_mask(e['m'],f,fw,img.shape); half=M.copy(); half[:,:int(f[1][0])]=0
+            ys,xs=np.nonzero(half>128); anc=np.array([xs.mean(),ys.mean()]) if len(xs) else f[291]
+        img=draw_label(np.clip(img,0,255),LABEL[e['m']],anc,fw,wgt)
     img=np.clip(img,0,255).astype(np.uint8)
     if only: cv2.imwrite(out.replace('.png',f'_{i}.png'),img); continue
     if vw is None: vw=cv2.VideoWriter(out,cv2.VideoWriter_fourcc(*'mp4v'),30,(img.shape[1],img.shape[0]))
