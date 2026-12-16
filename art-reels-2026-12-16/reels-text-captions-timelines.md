@@ -1,6 +1,6 @@
 # Shadi Art: three art Reels (prepared 16 Dec 2026)
 
-STATUS: three finished videos are in this folder (1080x1920, 18 s, 30 fps). Nothing has been published.
+STATUS: three finished videos with Shadi's English voiceover are in this folder (1080x1920, 30 fps; Reel 1 18.6 s, Reels 2 and 3 20 s). Picture timing follows her voice; the end card starts on the closing line. Nothing has been published.
 Footage: no clips were attached, so per Shadi's instruction the visuals are official exhibition and
 press photos found online with Firecrawl (listed under "Images used"), animated with slow pans and
 gentle dissolves. Music: a soft, quiet ambient bed made for these videos (no licensed track); it can
@@ -194,3 +194,8 @@ Only facts confirmed in the sources above.
 - Quiet room with soft things around (curtains, sofa), no echo. Phone 15 to 20 cm from your mouth.
 - One take per Reel, about 17 seconds. Leave 1 second of silence before and after.
 - Send as voice memo (m4a) or wav. I will place it on the video and lower the music under your voice.
+
+### Voiceover added (16 Dec 2026)
+- Shadi's recordings: Alqoz.mp3 (Reel 1), Louvre.mp3 (Reel 2), Paris.mp3 (Reel 3).
+- Cleaned (low hum cut, light noise reduction) and levelled to about -16 LUFS; music kept low underneath.
+- Reel 2 recording was 21.8 s: pauses between phrases were shortened and the read sped up 4% (pitch unchanged) to fit 20 s.
