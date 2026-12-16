@@ -40,3 +40,7 @@ Persian text and the @shadibeautyy watermark are added in CapCut only.
 - Sponge spicules make many tiny channels through or into the top layer (stratum corneum), which helps other ingredients get in: Zhang et al., Skin Delivery of siRNA Using Sponge Spicules, PMC7210381 (2020), https://pmc.ncbi.nlm.nih.gov/articles/PMC7210381/
 - Hydrolyzed sponge spicules create dense micro-channels in the stratum corneum; skin barrier fully back by about 72 h; spicules are cleared naturally within days: Research Square preprint rs-10347824 (2025/2026, not peer reviewed yet), https://www.researchsquare.com/article/rs-10347824/latest.pdf
 - Not verified: anything about the exact products in the video. No product claims are made on screen.
+
+## Final version (built for Shadi, she asked for everything inside the video)
+File: 2026-12-16-spicule-reel-final.mp4 (18 s). Persian text in Vazirmatn, palette black/turquoise/yellow, @shadibeautyy watermark at the bottom.
+ASMR sounds (Epidemic Sound via Higgsfield): glass micro clinks (2 s), light effervescent fizz (5 s), glassy healing shimmer (9 s and 13 s), jar lid twist and click (15.5 s).
