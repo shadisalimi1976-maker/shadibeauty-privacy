@@ -199,3 +199,6 @@ Only facts confirmed in the sources above.
 - Shadi's recordings: Alqoz.mp3 (Reel 1), Louvre.mp3 (Reel 2), Paris.mp3 (Reel 3).
 - Cleaned (low hum cut, light noise reduction) and levelled to about -16 LUFS; music kept low underneath.
 - Reel 2 recording was 21.8 s: pauses between phrases were shortened and the read sped up 4% (pitch unchanged) to fit 20 s.
+
+### Covers
+- cover-reel-1-dubai.jpg, cover-reel-2-abu-dhabi.jpg, cover-reel-3-paris.jpg (1080x1920). Text sits inside the centre 4:5 area so it stays visible in the profile grid.
