@@ -6,8 +6,7 @@ press photos found online with Firecrawl (listed under "Images used"), animated 
 gentle dissolves. Music: a soft, quiet ambient bed made for these videos (no licensed track); it can
 be swapped for a calm track from Instagram's music library when posting.
 
-Account check: the request names @art_newsdxb; Shadi's saved art account is @artdxb1975.
-Confirm which handle before posting. No @shadibeautyy watermark on these Reels.
+Account: @art_news_dxb (confirmed by Shadi, 16 Dec 2026). No @shadibeautyy watermark on these Reels.
 
 Format for all three: 9:16 (1080x1920), 18 s, 30 fps. Font: clean sans (e.g. Noto Naskh Arabic /
 Inter), white text with soft 40% black backing, Arabic on top, English directly below, safe zone
