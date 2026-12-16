@@ -83,3 +83,10 @@ steps yourself (commit and push finished work) without asking her to.
   on the YouTube channel itself (video id and status from the YouTube API). A connected Metricool
   or a successful scenario run alone is not proof of publishing.
 - Never publish duplicate content.
+
+## ElevenLabs voice (Shadi, Dec 16; always)
+
+- Every voiceover made in ElevenLabs uses Shadi's own cloned voice "Real Shadi"
+  (voice_id `ASkuBilrtIGkUsC45DtI`). Never pick another voice.
+- Speech made in the ElevenLabs web app (her history) can't be fetched through the connector:
+  generate it from here with her voice, or ask her to send the MP3.
