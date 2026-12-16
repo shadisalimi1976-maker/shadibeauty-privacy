@@ -111,3 +111,12 @@ steps yourself (commit and push finished work) without asking her to.
 - Shopify website akentrade.ae.
 - OpenBot (openbot.run) on Shadi's Windows laptop: runs Claude agents there with her
   Claude plan. Agents made so far: Shadi Researcher, Brand Guard.
+
+## Work log (always)
+
+Shadi loses track of what was done with Claude. Keep her Google Doc
+"Shadi + Claude – Work Log" (in her Google Drive) up to date:
+- At the start of a session, read it to know what is open.
+- At the end of every work session, add today's date at the top with what was done (✅),
+  what is half done (🟡), what waits for Shadi (⏳). Never mark something done without
+  seeing the result. Keep the business details there, not in this public file.
