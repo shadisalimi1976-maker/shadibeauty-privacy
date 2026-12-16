@@ -99,3 +99,15 @@ steps yourself (commit and push finished work) without asking her to.
   on the YouTube channel itself (video id and status from the YouTube API). A connected Metricool
   or a successful scenario run alone is not proof of publishing.
 - Never publish duplicate content.
+
+## Current projects (Shadi, Dec 16)
+
+- Skin class: finished. Hair class: in progress, including its animations.
+- Persian animations.
+- Editing and fixing galleries together.
+- Make scenarios publish to Instagram, YouTube, Telegram and TikTok (not only YouTube).
+  The same care applies to every platform: test one item, confirm it is live on the
+  platform itself, never publish duplicates.
+- Shopify website akentrade.ae.
+- OpenBot (openbot.run) on Shadi's Windows laptop: runs Claude agents there with her
+  Claude plan. Agents made so far: Shadi Researcher, Brand Guard.
