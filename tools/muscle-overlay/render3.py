@@ -118,14 +118,17 @@ def muscle_mask(name,f,fw,shape):
         cv2.fillPoly(M,[f[INLIP].astype(np.int32)],0,cv2.LINE_AA)
     return M
 def sched_weight(t,e):
-    fi=np.clip((t-e['s'])/0.25,0,1); fo=np.clip((e['e']-t)/0.25,0,1); return min(fi,fo)
+    r=e.get('r',0.25); fi=np.clip((t-e['s'])/r,0,1) if e['s']>0 else 1.0; fo=np.clip((e['e']-t)/r,0,1); return min(fi,fo)*e.get('w',1.0)
+CTRL=('base','star','star2','all','lines')
+HAS_BASE=any(e['m']=='base' for e in SCHED); HAS_STAR=any(e['m'] in ('star','star2') for e in SCHED)
+RNG_=os.environ.get('RANGE'); RA,RB=(float(x) for x in RNG_.split(',')) if RNG_ else (0,1e9)
 def draw_label(img,text,anchor,fw,wgt):
-    H_,W_=img.shape[:2]; fs=int(fw*0.05); font=ImageFont.truetype(FONT_PATH,fs)
+    H_,W_=img.shape[:2]; fs=int(max(fw*0.05,W_*0.042)); font=ImageFont.truetype(FONT_PATH,fs)
     pil=Image.new('RGBA',(W_,H_),(0,0,0,0)); dr=ImageDraw.Draw(pil)
     tw=dr.textlength(text,font=font)
-    lx=int(np.clip(anchor[0]-tw*0.3,20,W_-tw-20)); ly=int(np.clip(anchor[1]-fw*0.22,20,H_-fs-20))
+    lx=int(np.clip(anchor[0]-tw*0.5,20,W_-tw-20)); ly=int(np.clip(anchor[1]-max(fw*0.22,W_*0.16),20,H_-fs-20))
     a=int(255*wgt)
-    dr.line([(lx+tw*0.3,ly+fs*1.15),(anchor[0],anchor[1])],fill=(255,225,90,a),width=max(2,int(fw*0.004)))
+    dr.line([(lx+tw*0.5,ly+fs*1.15),(anchor[0],anchor[1])],fill=(255,225,90,a),width=max(2,int(W_*0.003)))
     r=max(4,int(fw*0.008)); dr.ellipse([anchor[0]-r,anchor[1]-r,anchor[0]+r,anchor[1]+r],outline=(255,225,90,a),width=2)
     for ox,oy in [(-2,0),(2,0),(0,-2),(0,2),(2,2)]: dr.text((lx+ox,ly+oy),text,font=font,fill=(60,40,0,int(a*0.55)))
     dr.text((lx,ly),text,font=font,fill=(255,224,70,a))
@@ -147,18 +150,22 @@ def lip_lines(img,f,fw,wgt,grow,hm):
     upn=up/np.linalg.norm(up)
     for u,ln,j in ULINES:
         p=along(f[ULIP],u)+upn*nose_gap*0.06; q=p+upn*nose_gap*ln*0.9*grow+np.array([upn[1],-upn[0]])*j*fw
-        cv2.line(L,tuple(np.int32(p)),tuple(np.int32(q)),(235,245,255),max(2,int(fw*0.0032)),cv2.LINE_AA)
+        cv2.line(L,tuple(np.int32(p)),tuple(np.int32(q)),(235,245,255),max(2,int(img.shape[1]*0.0028)),cv2.LINE_AA)
     for u,ln,j in LLINES:
         p=along(f[LLIP],u)-upn*fw*0.008; q=p-upn*fw*0.09*ln*grow+np.array([upn[1],-upn[0]])*j*fw
-        cv2.line(L,tuple(np.int32(p)),tuple(np.int32(q)),(235,245,255),max(2,int(fw*0.0032)),cv2.LINE_AA)
+        cv2.line(L,tuple(np.int32(p)),tuple(np.int32(q)),(235,245,255),max(2,int(img.shape[1]*0.0028)),cv2.LINE_AA)
     m=(cv2.GaussianBlur(L.max(2),(0,0),1.0)/255.0*wgt*(1-hm))[...,None]
     img=img*(1-0.85*m)+L*0.85*m
     glow=cv2.GaussianBlur(L,(0,0),fw*0.012)*np.array([0.6,0.85,1.0])*1.2*wgt
     return 255-(255-img)*(1-np.clip(glow,0,255)/255.0)
 vw=None
-for i in (only if only else range(N)):
+for i in (only if only else [k for k in range(N) if RA<=k/30<RB]):
     img=cv2.imread(files[i]).astype(np.float32); f=F[i][:468]; t=i/30
-    fw=np.linalg.norm(f[234]-f[454]); lp=LP[i].max(); sa=SA[i]
+    fw=np.linalg.norm(f[234]-f[454]); lp=LP[i].max(); sa=SA[i]; both=False; st0=None
+    if HAS_STAR:
+        act=[(sched_weight(t,e),e) for e in SCHED if e['m'] in ('star','star2')]
+        lp=max([w for w,_ in act]+[0]); both=any(w>0 and e['m']=='star2' for w,e in act)
+        st0=min([e['s'] for w,e in act if w>0]+[t])
     W=warp(f,img.shape)
     m=np.zeros(img.shape[:2],np.uint8); cv2.fillPoly(m,[f[OVAL].astype(np.int32)],255,cv2.LINE_AA)
     m=cv2.erode(m,np.ones((5,5),np.uint8),iterations=int(fw*0.004)+1)
@@ -169,7 +176,7 @@ for i in (only if only else range(N)):
     A=cv2.GaussianBlur(m,(0,0),fw*0.02)/255.0
     A=A*(1-0.75*cv2.GaussianBlur(lipm,(0,0),fw*0.01)/255.0)   # keep her own lips mostly visible
     hm=handmask(i,img.shape,fw); A=A*(1-hm)
-    a_in=min(1,t/0.7)
+    a_in=max([sched_weight(t,e) for e in SCHED if e['m']=='base']+[0]) if HAS_BASE else min(1,t/0.7)
     # --- pale, see-through muscle style (like the sample close-up) ---
     lum=cv2.cvtColor(np.clip(img,0,255).astype(np.uint8),cv2.COLOR_BGR2GRAY).astype(np.float32)
     lum=cv2.GaussianBlur(lum,(0,0),fw*0.02); med=np.median(lum[m>0]); shade=(0.6+0.4*lum/med)[...,None]
@@ -186,14 +193,17 @@ for i in (only if only else range(N)):
     near=np.exp(-((xx-cnr[0])**2+(yy-cnr[1])**2)/(2*(fw*0.22)**2))
     focus=(1-lp)*0.9+lp*(0.3+0.8*near)
     var=0.6+0.4*fib[...,0]                                          # uneven opacity: some parts lighter, some stronger
-    alpha=np.clip(A*a_in*focus*musc*var*0.95,0,0.9)
+    alpha=np.clip(A*a_in*focus*musc*var*0.75,0,0.7)
     img=img*(1-alpha[...,None])+peach*alpha[...,None]
     wt=A*a_in*tend*(0.15+0.85*lp*near)
     WHITE=np.array([255,248,235],np.float32)
     img=img*(1-0.7*wt[...,None])+WHITE*0.7*wt[...,None]
     img+=cv2.GaussianBlur(wt,(0,0),fw*0.006)[...,None]*np.array([90,80,60],np.float32)
-    if lp>0.01:
-        grow=np.clip((i-ONSET[sa])/12.0,0.15,1)
+    for sa in ([0,1] if both else [sa]):
+      if lp<=0.01: break
+      g=lambda k:f[SIDES[k][sa]]; cnr=MOD[i,sa]
+      if True:
+        grow=np.clip((t-st0)/0.4,0.15,1) if st0 is not None else np.clip((i-ONSET[sa])/12.0,0.15,1)
         CY=(255,245,215)   # blue-white
         # white glow where the fibres join
         rad=np.exp(-((xx-cnr[0])**2+(yy-cnr[1])**2)/(2*(fw*0.06)**2))*lp*grow
@@ -213,10 +223,12 @@ for i in (only if only else range(N)):
         img=255-(255-img)*(1-np.clip(glow,0,255)/255.0)
     for e in SCHED:
         wgt=sched_weight(t,e)
-        if wgt<=0 or e['m']=='mod': continue
+        if wgt<=0 or e['m'] in ('mod','base','star','star2'): continue
+        if e['m']=='all':
+            names=['oo','bucc','zyg','lao','ris']
         if e['m']=='lines':
             img=lip_lines(img,f,fw,wgt,np.clip((t-e['s'])/0.7,0,1),hm); continue
-        M=muscle_mask(e['m'],f,fw,img.shape)
+        M=np.max([muscle_mask(nm,f,fw,img.shape) for nm in (names if e['m']=='all' else [e['m']])],axis=0)
         Mf=cv2.GaussianBlur(M,(0,0),fw*0.005)/255.0*wgt*(1-hm)
         YEL=np.array([40,210,255],np.float32)
         il=cv2.cvtColor(np.clip(img,0,255).astype(np.uint8),cv2.COLOR_BGR2GRAY).astype(np.float32)
@@ -226,8 +238,8 @@ for i in (only if only else range(N)):
         img+=cv2.GaussianBlur(Mf,(0,0),fw*0.02)[...,None]*np.array([10,70,90],np.float32)
     for e in SCHED:
         wgt=sched_weight(t,e)
-        if wgt<=0 or e['m']=='lines': continue
-        if e['m']=='mod': anc=MOD[i,1]
+        if wgt<=0 or e['m'] in CTRL: continue
+        if e['m']=='mod': anc=MOD[i,SA[i]]
         else:
             M=muscle_mask(e['m'],f,fw,img.shape); half=M.copy(); half[:,:int(f[1][0])]=0
             ys,xs=np.nonzero(half>128); anc=np.array([xs.mean(),ys.mean()]) if len(xs) else f[291]
