@@ -18,5 +18,8 @@
       "mcp__Make__s7427631_claude_old_reels_to_you_tube_claude_metadata_on",
       "mcp__Make__s7436071_claude_ig_reply_to_comments_batch_on_demand"
     ]
+  },
+  "env": {
+    "DISABLE_AUTO_COMPACT": "1"
   }
 }

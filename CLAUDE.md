@@ -99,3 +99,9 @@ steps yourself (commit and push finished work) without asking her to.
   on the YouTube channel itself (video id and status from the YouTube API). A connected Metricool
   or a successful scenario run alone is not proof of publishing.
 - Never publish duplicate content.
+
+## Auto-compact is always off (Shadi, Dec 17)
+
+Shadi does not want auto-compact. `.claude/settings.json` turns it off for every
+session in this project. Never turn it back on. If a session still shows it on,
+set `autoCompactEnabled` to false in `~/.claude.json` yourself, without asking her.
