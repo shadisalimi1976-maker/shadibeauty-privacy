@@ -21,5 +21,6 @@
   },
   "env": {
     "DISABLE_AUTO_COMPACT": "1"
-  }
+  },
+  "autoCompactEnabled": false
 }
