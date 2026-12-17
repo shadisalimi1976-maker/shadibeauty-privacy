@@ -119,7 +119,7 @@ def muscle_mask(name,f,fw,shape):
     return M
 def sched_weight(t,e):
     r=e.get('r',0.25); fi=np.clip((t-e['s'])/r,0,1) if e['s']>0 else 1.0; fo=np.clip((e['e']-t)/r,0,1); return min(fi,fo)*e.get('w',1.0)
-CTRL=('base','star','star2','all','lines','lift')
+CTRL=('base','star','star2','all','lines','lift','sag')
 HAS_BASE=any(e['m']=='base' for e in SCHED); HAS_STAR=any(e['m'] in ('star','star2') for e in SCHED)
 RNG_=os.environ.get('RANGE'); RA,RB=(float(x) for x in RNG_.split(',')) if RNG_ else (0,1e9)
 def draw_label(img,text,anchor,fw,wgt):
@@ -161,6 +161,28 @@ def dentfix(img,f,fw,hm=None):
     fix=cv2.inpaint(cr,bad,max(3,int(fw*0.02)),cv2.INPAINT_TELEA)
     fix=cv2.GaussianBlur(fix,(0,0),2.0)*0.85*(bad[...,None]/255.0)+cr*(1-bad[...,None]/255.0)
     out=img.copy(); out[y0:y1,x0:x1]=fix; return out
+
+def sag(img,f,fw,w,hm):
+    """Make the lower face look saggy: corners, cheeks and jowls drift down, marionette shadow deepens."""
+    Hh_,W_=img.shape[:2]; yy,xx=np.mgrid[0:Hh_,0:W_].astype(np.float32); DX=np.zeros_like(xx); DY=np.zeros_like(xx); pts=[]
+    for sd in (0,1):
+        out_=np.sign(f[(61,291)[sd]][0]-f[1][0])
+        for idx,dy,dx,sg in [((61,291),0.055,0.012,0.08),((205,425),0.045,0.0,0.10),((172,397),0.06,0.01,0.10),((136,365),0.05,0.0,0.09),((214,434),0.05,0.0,0.08)]:
+            c=f[idx[sd]]; v=np.array([dx*out_,dy])*fw*w; g=np.exp(-((xx-c[0])**2+(yy-c[1])**2)/(2*(sg*fw)**2))
+            DX+=v[0]*g; DY+=v[1]*g; pts.append((c,v,sg*fw))
+    if hm is not None:
+        hp=np.clip(cv2.GaussianBlur((hm>0.05).astype(np.float32),(0,0),fw*0.035)*2.2,0,1); DX*=(1-hp); DY*=(1-hp)
+    img=cv2.remap(img.astype(np.float32),xx-DX,yy-DY,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+    f=f.copy()
+    for c,v,sg in pts: f=f+v*np.exp(-((f-c)**2).sum(1)/(2*sg**2))[:,None]
+    # marionette-line shadow from the mouth corner down toward the jaw
+    sh=np.zeros((Hh_,W_),np.float32)
+    for sd in (0,1):
+        a=f[(61,291)[sd]]; b=f[(176,400)[sd]]*0.6+f[(61,291)[sd]]*0.4+np.array([0,fw*0.06])
+        cv2.line(sh,tuple(np.int32(a)),tuple(np.int32(b)),1.0,max(2,int(fw*0.02)),cv2.LINE_AA)
+    sh=cv2.GaussianBlur(sh,(0,0),fw*0.015)*w*0.35
+    if hm is not None: sh*=(1-hm)
+    return img*(1-sh[...,None]), f
 
 AXES=dict(zyg=lambda f,sd:(f[(123,352)[sd]]*0.6+f[(116,345)[sd]]*0.4),
           lao=lambda f,sd:(f[(205,425)[sd]]*0.45+f[(50,280)[sd]]*0.55),
@@ -215,6 +237,8 @@ for i in (only if only else [k for k in range(N) if RA<=k/30<RB]):
     img=cv2.imread(files[i]).astype(np.float32); f=F[i][:468]; t=i/30
     fw=np.linalg.norm(f[234]-f[454]); lp=LP[i].max(); sa=SA[i]; both=False; st0=None
     img=dentfix(img,f,fw,handmask(i,img.shape,fw))
+    sw_=max([sched_weight(t,e) for e in SCHED if e['m']=='sag']+[0])
+    if sw_>0: img,f=sag(img,f,fw,sw_,handmask(i,img.shape,fw))
     if HAS_STAR:
         act=[(sched_weight(t,e),e) for e in SCHED if e['m'] in ('star','star2')]
         lp=max([w for w,_ in act]+[0]); both=any(w>0 and e['m']=='star2' for w,e in act)
@@ -276,7 +300,7 @@ for i in (only if only else [k for k in range(N) if RA<=k/30<RB]):
         img=255-(255-img)*(1-np.clip(glow,0,255)/255.0)
     for e in SCHED:
         wgt=sched_weight(t,e)
-        if wgt<=0 or e['m'] in ('mod','base','star','star2'): continue
+        if wgt<=0 or e['m'] in ('mod','base','star','star2','sag'): continue
         if e['m']=='all':
             names=['oo','bucc','zyg','lao','ris']
         if e['m']=='lift':
