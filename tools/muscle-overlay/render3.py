@@ -119,7 +119,7 @@ def muscle_mask(name,f,fw,shape):
     return M
 def sched_weight(t,e):
     r=e.get('r',0.25); fi=np.clip((t-e['s'])/r,0,1) if e['s']>0 else 1.0; fo=np.clip((e['e']-t)/r,0,1); return min(fi,fo)*e.get('w',1.0)
-CTRL=('base','star','star2','all','lines')
+CTRL=('base','star','star2','all','lines','lift')
 HAS_BASE=any(e['m']=='base' for e in SCHED); HAS_STAR=any(e['m'] in ('star','star2') for e in SCHED)
 RNG_=os.environ.get('RANGE'); RA,RB=(float(x) for x in RNG_.split(',')) if RNG_ else (0,1e9)
 def draw_label(img,text,anchor,fw,wgt):
@@ -137,6 +137,58 @@ def draw_label(img,text,anchor,fw,wgt):
     glow=cv2.GaussianBlur(arr[...,:3][...,::-1]*al,(0,0),fs*0.25)*0.5
     out=img*(1-al)+rgb*al
     return 255-(255-out)*(1-np.clip(glow,0,255)/255.0)
+INLIP_=[78,191,80,81,82,13,312,311,310,415,308,324,318,402,317,14,87,178,88,95]
+def dentfix(img,f,fw,hm=None):
+    """Hide dark/metal dental fillings inside the open mouth (inpaint grey-dark spots)."""
+    gap=np.linalg.norm(f[13]-f[14])/fw
+    if gap<0.04: return img
+    im8=np.clip(img,0,255).astype(np.uint8)
+    mm=np.zeros(im8.shape[:2],np.uint8); cv2.fillPoly(mm,[f[INLIP_].astype(np.int32)],255)
+    mm=cv2.dilate(mm,np.ones((3,3),np.uint8),iterations=int(fw*0.01)+1)
+    x,y,w,h=cv2.boundingRect(f[INLIP_].astype(np.int32)); p=int(fw*0.05)
+    x0,y0=max(x-p,0),max(y-p,0); x1,y1=min(x+w+p,im8.shape[1]),min(y+h+p,im8.shape[0])
+    cr=im8[y0:y1,x0:x1]; hsv=cv2.cvtColor(cr,cv2.COLOR_BGR2HSV).astype(np.float32)
+    S,V=hsv[...,1],hsv[...,2]; Hh=hsv[...,0]
+    lab=cv2.cvtColor(cr,cv2.COLOR_BGR2LAB).astype(np.float32); A=lab[...,1]-128
+    metal=(A<16)&(S<120)&(V<195)         # grey / dark metal, not red tissue, not bright white teeth
+    bad=(metal&(mm[y0:y1,x0:x1]>0)).astype(np.uint8)*255
+    if hm is not None: bad[hm[y0:y1,x0:x1]>0.3]=0
+    bad=cv2.morphologyEx(bad,cv2.MORPH_OPEN,np.ones((2,2),np.uint8))
+    # only keep blobs that touch a darker grey core (real fillings), ignore thin tooth edges
+    bad=cv2.dilate(bad,np.ones((3,3),np.uint8),iterations=max(2,int(fw*0.014)))
+    bad=bad&mm[y0:y1,x0:x1]
+    if bad.sum()==0: return img
+    fix=cv2.inpaint(cr,bad,max(3,int(fw*0.02)),cv2.INPAINT_TELEA)
+    fix=cv2.GaussianBlur(fix,(0,0),2.0)*0.85*(bad[...,None]/255.0)+cr*(1-bad[...,None]/255.0)
+    out=img.copy(); out[y0:y1,x0:x1]=fix; return out
+
+AXES=dict(zyg=lambda f,sd:(f[(123,352)[sd]]*0.6+f[(116,345)[sd]]*0.4),
+          lao=lambda f,sd:(f[(205,425)[sd]]*0.45+f[(50,280)[sd]]*0.55),
+          ris=lambda f,sd:(f[(132,361)[sd]]*0.75+f[(177,401)[sd]]*0.25),
+          bucc=lambda f,sd:(f[(132,361)[sd]]*0.7+f[(227,447)[sd]]*0.3),
+          dao=lambda f,sd:f[(150,379)[sd]])
+def flow(img,names,f,fw,t,w,hm=None):
+    """Animated pulses + chevrons showing the pull direction of each muscle (corner -> origin)."""
+    L=np.zeros(img.shape[:2],np.float32)
+    for nm in names:
+        if nm=='oo':
+            lip=f[OUTLIP]; cc=lip.mean(0)
+            for k in range(3):
+                u=(t*0.7+k/3)%1; sc=1.35-0.35*u; a=np.sin(np.pi*u)
+                cv2.polylines(L,[(cc+(lip-cc)*sc).astype(np.int32)],True,float(a),max(2,int(fw*0.012)),cv2.LINE_AA)
+            continue
+        for sd in (0,1):
+            c=f[(61,291)[sd]]; o=AXES[nm](f,sd); v=o-c; ln=np.linalg.norm(v)+1e-6; d=v/ln; n=np.array([-d[1],d[0]])
+            for k in range(3):
+                u=(t*0.8+k/3)%1; p=c+v*(0.15+0.8*u); a=np.sin(np.pi*u)**0.8
+                for j in range(10):   # comet: bright head, fading tail behind it
+                    q=p-d*fw*0.11*j/10; r_=max(2,int(fw*0.022*(1-j/12)))
+                    cv2.circle(L,tuple(np.int32(q)),r_,float(a*(1-j/10)**1.5),-1,cv2.LINE_AA)
+    if hm is not None: L*=(1-hm)
+    L=np.clip(L*w,0,1); glow=cv2.GaussianBlur(L,(0,0),fw*0.02)
+    col=np.array([150,240,255],np.float32)
+    img=img*(1-0.85*L[...,None])+np.array([225,255,255],np.float32)*0.85*L[...,None]
+    return 255-(255-img)*(1-np.clip(glow*1.2,0,1)[...,None]*col/255)
 ULIP=[61,185,40,39,37,0,267,269,270,409,291]; LLIP=[61,146,91,181,84,17,314,405,321,375,291]
 LRNG=np.random.default_rng(11)
 ULINES=[(u,LRNG.uniform(0.35,0.75),LRNG.normal(0,0.012)) for u in np.linspace(0.18,0.82,12)]
@@ -162,6 +214,7 @@ vw=None
 for i in (only if only else [k for k in range(N) if RA<=k/30<RB]):
     img=cv2.imread(files[i]).astype(np.float32); f=F[i][:468]; t=i/30
     fw=np.linalg.norm(f[234]-f[454]); lp=LP[i].max(); sa=SA[i]; both=False; st0=None
+    img=dentfix(img,f,fw,handmask(i,img.shape,fw))
     if HAS_STAR:
         act=[(sched_weight(t,e),e) for e in SCHED if e['m'] in ('star','star2')]
         lp=max([w for w,_ in act]+[0]); both=any(w>0 and e['m']=='star2' for w,e in act)
@@ -184,7 +237,7 @@ for i in (only if only else [k for k in range(N) if RA<=k/30<RB]):
     sat=hsv[...,1]/255.0; val=hsv[...,2]/255.0
     fib=np.clip((val-0.35)/0.6,0,1)[...,None]                        # fibre light/dark detail
     DARK=np.array([55,75,170],np.float32); LIGHT=np.array([150,175,238],np.float32)
-    peach=(DARK*(1-fib)+LIGHT*fib)*shade
+    peach=np.clip(img*(0.72+0.5*fib)*np.array([0.80,0.86,1.06],np.float32),0,255)   # keep her own skin tone, add warm fibre texture
     musc=cv2.GaussianBlur(np.clip((sat-0.25)/0.35,0,1),(0,0),1.5)    # where there is muscle
     tend=cv2.GaussianBlur(np.clip((0.35-sat)/0.25,0,1)*np.clip((val-0.6)/0.3,0,1),(0,0),1.5)  # white seams
     # local focus around the modiolus during the lip part
@@ -197,7 +250,7 @@ for i in (only if only else [k for k in range(N) if RA<=k/30<RB]):
     img=img*(1-alpha[...,None])+peach*alpha[...,None]
     wt=A*a_in*tend*(0.15+0.85*lp*near)
     WHITE=np.array([255,248,235],np.float32)
-    img=img*(1-0.7*wt[...,None])+WHITE*0.7*wt[...,None]
+    img=img*(1-0.4*wt[...,None])+WHITE*0.4*wt[...,None]
     img+=cv2.GaussianBlur(wt,(0,0),fw*0.006)[...,None]*np.array([90,80,60],np.float32)
     for sa in ([0,1] if both else [sa]):
       if lp<=0.01: break
@@ -226,9 +279,12 @@ for i in (only if only else [k for k in range(N) if RA<=k/30<RB]):
         if wgt<=0 or e['m'] in ('mod','base','star','star2'): continue
         if e['m']=='all':
             names=['oo','bucc','zyg','lao','ris']
+        if e['m']=='lift':
+            names=['zyg','lao']
         if e['m']=='lines':
             img=lip_lines(img,f,fw,wgt,np.clip((t-e['s'])/0.7,0,1),hm); continue
-        M=np.max([muscle_mask(nm,f,fw,img.shape) for nm in (names if e['m']=='all' else [e['m']])],axis=0)
+        NM=names if e['m'] in ('all','lift') else [e['m']]
+        M=np.max([muscle_mask(nm,f,fw,img.shape) for nm in NM],axis=0)
         Mf=cv2.GaussianBlur(M,(0,0),fw*0.005)/255.0*wgt*(1-hm)
         YEL=np.array([40,210,255],np.float32)
         il=cv2.cvtColor(np.clip(img,0,255).astype(np.uint8),cv2.COLOR_BGR2GRAY).astype(np.float32)
@@ -236,6 +292,7 @@ for i in (only if only else [k for k in range(N) if RA<=k/30<RB]):
         yc=np.clip(YEL*(0.3+0.55*fib)*(0.35+0.65*il),0,255)
         img=img*(1-0.72*Mf[...,None])+yc*0.72*Mf[...,None]
         img+=cv2.GaussianBlur(Mf,(0,0),fw*0.02)[...,None]*np.array([10,70,90],np.float32)
+        if e['m']!='all': img=flow(img,NM,f,fw,t,wgt,hm)
     for e in SCHED:
         wgt=sched_weight(t,e)
         if wgt<=0 or e['m'] in CTRL: continue

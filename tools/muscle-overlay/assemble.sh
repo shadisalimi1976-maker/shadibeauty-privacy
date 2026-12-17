@@ -2,7 +2,7 @@
 # segments: file start dur
 set -e
 VO="$1"; OUT="$2"
-SEG=( "r_m2.mp4 0 7.2" "r_m1.mp4 0 31.8" "card_s5.mp4 0 4.7" "r_m1.mp4 31.8 3.8" "card_s7.mp4 0 7.2" "r_m3.mp4 0 12.1" "r_m2.mp4 7.0 5.2" "r_m3.mp4 14.5 10.9" "card_s11.mp4 0 5.2" "r_m3.mp4 25.15 5.5" )
+SEG=( "r_m2.mp4 0 7.2" "r_m1.mp4 0 16.0" "card_hub.mp4 0 8.2" "r_m1.mp4 24.2 7.6" "card_s5.mp4 0 4.7" "r_m1.mp4 31.8 3.8" "card_s7.mp4 0 7.2" "r_m3.mp4 0 12.1" "r_m2.mp4 7.0 5.2" "r_m3.mp4 14.5 10.9" "card_s11.mp4 0 5.2" "r_m3.mp4 25.15 5.5" )
 IN=(); FC=""; i=0
 for s in "${SEG[@]}"; do set -- $s
   IN+=( -i "$1" )

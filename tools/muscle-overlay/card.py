@@ -68,6 +68,56 @@ def draw_label(img,text,anchor,fw,wgt):
     glow=cv2.GaussianBlur(arr[...,:3][...,::-1]*al,(0,0),fs*0.25)*0.5
     out=img*(1-al)+rgb*al
     return 255-(255-out)*(1-np.clip(glow,0,255)/255.0)
+
+AXES=dict(zyg=lambda f,sd:(f[(123,352)[sd]]*0.6+f[(116,345)[sd]]*0.4),
+          lao=lambda f,sd:(f[(205,425)[sd]]*0.45+f[(50,280)[sd]]*0.55),
+          ris=lambda f,sd:(f[(132,361)[sd]]*0.75+f[(177,401)[sd]]*0.25),
+          bucc=lambda f,sd:(f[(132,361)[sd]]*0.7+f[(227,447)[sd]]*0.3),
+          dao=lambda f,sd:f[(150,379)[sd]])
+def flow(img,names,f,fw,t,w,hm=None):
+    """Animated pulses + chevrons showing the pull direction of each muscle (corner -> origin)."""
+    L=np.zeros(img.shape[:2],np.float32)
+    for nm in names:
+        if nm=='oo':
+            lip=f[OUTLIP]; cc=lip.mean(0)
+            for k in range(3):
+                u=(t*0.7+k/3)%1; sc=1.35-0.35*u; a=np.sin(np.pi*u)
+                cv2.polylines(L,[(cc+(lip-cc)*sc).astype(np.int32)],True,float(a),max(2,int(fw*0.012)),cv2.LINE_AA)
+            continue
+        for sd in (0,1):
+            c=f[(61,291)[sd]]; o=AXES[nm](f,sd); v=o-c; ln=np.linalg.norm(v)+1e-6; d=v/ln; n=np.array([-d[1],d[0]])
+            for k in range(3):
+                u=(t*0.8+k/3)%1; p=c+v*(0.15+0.8*u); a=np.sin(np.pi*u)**0.8
+                for j in range(10):   # comet: bright head, fading tail behind it
+                    q=p-d*fw*0.11*j/10; r_=max(2,int(fw*0.022*(1-j/12)))
+                    cv2.circle(L,tuple(np.int32(q)),r_,float(a*(1-j/10)**1.5),-1,cv2.LINE_AA)
+    if hm is not None: L*=(1-hm)
+    L=np.clip(L*w,0,1); glow=cv2.GaussianBlur(L,(0,0),fw*0.02)
+    col=np.array([150,240,255],np.float32)
+    img=img*(1-0.85*L[...,None])+np.array([225,255,255],np.float32)*0.85*L[...,None]
+    return 255-(255-img)*(1-np.clip(glow*1.2,0,1)[...,None]*col/255)
+
+def motion(img,f,fw,t,act):
+    """Make the mouth corner actually move in the pull direction of the active muscles."""
+    Hh_,W_=img.shape[:2]; yy,xx=np.mgrid[0:Hh_,0:W_].astype(np.float32); DX=np.zeros_like(xx); DY=np.zeros_like(xx)
+    def add(c,v,sig):
+        g=np.exp(-((xx-c[0])**2+(yy-c[1])**2)/(2*sig**2)); DX[:]+=v[0]*g; DY[:]+=v[1]*g
+    pts=[]
+    for nm,wg in act:
+        amp=wg*0.5*(1-np.cos(2*np.pi*t/1.5))
+        if nm=='oo':
+            cc=f[OUTLIP].mean(0)
+            for q in f[[61,291,0,17]]: v=(cc-q)*0.10*amp; add(q,v,fw*0.07); pts.append((q,v,fw*0.07))
+            continue
+        if nm not in AXES: continue
+        for sd in (0,1):
+            c=f[(61,291)[sd]]; o=AXES[nm](f,sd); v=(o-c)/np.linalg.norm(o-c)*fw*0.06*amp
+            add(c,v,fw*0.10); pts.append((c,v,fw*0.10))
+    if not pts: return img,f
+    img=cv2.remap(img.astype(np.float32),xx-DX,yy-DY,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+    f=f.copy()
+    for c,v,sig in pts: f=f+v*np.exp(-((f-c)**2).sum(1)/(2*sig**2))[:,None]
+    return img,f
 W,Hh,FPS=1080,1920,30
 tex=cv2.imread(texf)
 fl=vision.FaceLandmarker.create_from_options(vision.FaceLandmarkerOptions(base_options=BaseOptions(model_asset_path=facetask)))
@@ -92,6 +142,7 @@ for i in range(nf):
     img=cv2.warpAffine(texd,M,(W,Hh),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=(40,38,36))
     f=TP@M[:,:2].T+M[:,2]; fw=np.linalg.norm(f[234]-f[454])
     img=img*vig
+    img,f=motion(img,f,fw,t,[(e['m'],sched_weight(t,e)) for e in SCHED if e['m'] in AXES or e['m']=='oo' if sched_weight(t,e)>0])
     lum=cv2.cvtColor(np.clip(img,0,255).astype(np.uint8),cv2.COLOR_BGR2GRAY).astype(np.float32)/255
     labels=[]
     for e in SCHED:
@@ -106,7 +157,8 @@ for i in range(nf):
             img=255-(255-img)*(1-glow*YEL/255)
             sd=SIDE; anc=f[(61,291)[sd]]*0.5+f[{'zyg':(123,352),'lao':(205,425),'ris':(132,361),'bucc':(132,361),'oo':(0,0),'dao':(150,379)}[e['m']][sd]]*0.5
             if e['m']=='oo': anc=f[0]
-            labels.append((LABEL[e['m']],anc,wg))
+            if e.get('lab',1): labels.append((LABEL[e['m']],anc,wg))
+            img=flow(img,[e['m']],f,fw,t,wg)
     stw=[sched_weight(t,e) for e in SCHED if e['m'] in ('star','star2','mod')]
     sw=max(stw) if stw else 0
     if sw>0:
