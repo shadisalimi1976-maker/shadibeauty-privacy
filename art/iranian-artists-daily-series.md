@@ -650,3 +650,47 @@ Works © the artists and their estates · images courtesy The Metropolitan Museu
 6. Some looked to coffee-house painting, others to ancient Persia.
 7. Zenderoudi, Pilaram, Tanavoli, Tabrizi, Arabshahi, Ghandriz.
 8. They never wrote a manifesto. They wanted an art that belonged to Iran.
+
+---
+
+### Day 15 · Iran Darroudi (estate: camera and light motion only)
+
+Facts checked 17 Dec 2026: Wikipedia (sourced to Financial Tribune 2015, Tavoos and Radio Farda 2021), the artist's official website irandarroudi.com (biography and paintings pages), Wikimedia Commons file page.
+Notes: born 2 September 1936 in Mashhad, died 29 October 2021 in Tehran, aged 85. The ITT commission "Iranian Oil" is dated 1969 by Wikipedia and 1968 by her website, so we say "in the late 1960s". No Christie's results and no works in The Met, so no auction or museum-collection claim. Her website's claims about museum holdings are not repeated. Painting titles are as on her website, in Persian, with our English translation; her website gives no dates.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the bright horizon in *Toghiyan-e Kavir* (Uprising of the Desert) · art/images/darroudi/toghiyan-e-kavir.jpg · irandarroudi.com/en/paints · © Estate of Iran Darroudi | `extreme slow push-in toward the glowing horizon, the light softly brightens, nothing else moves` |
+| 2 | *Toghiyan-e Kavir*, full screen | `slow vertical pan from the pale sky down to the white ground, soft light` |
+| 3 | Portrait of Iran Darroudi, 2006 · photo by Romissa Mofidi, CC BY-SA 3.0 · commons.wikimedia.org/wiki/File:ایران_درودی-_Iran_Darroudi.jpg · save by hand (Wikimedia rate-limits this computer) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Faza* (Space), flowers and ruins · art/images/darroudi/faza.jpg · irandarroudi.com · © Estate of Iran Darroudi | `slow push-in on the red form and floating flowers, light glows softly` |
+| 5 | *Az In Gooneh Rostan* (Growing This Way), red flowers · art/images/darroudi/az-in-gooneh-rostan.jpg | `slow lateral slide from the left flower to the right one, warm light` |
+| 6 | *Marz-e Sookhtan* (The Edge of Burning), city and fire · art/images/darroudi/marz-e-sookhtan.jpg | `slow vertical pan from the dark towers down to the red flames` |
+| 7 | *Sard* (Cold), white orchids and ice · art/images/darroudi/sard.jpg | `slow push-in on the white orchids, cool light passes over the ice` |
+| 8 | *Negar-e Javidan* (Eternal Image), the burst of light, wide · art/images/darroudi/negar-e-javidan.jpg | `slow pull-back from the burst of light, hold` |
+
+Spares, also downloaded: *Labriz-e Jan* (Soul Overflowing) and *Goriz* (Escape). Paintings are 550 to 800 px: upscale in Higgsfield, never change the work.
+On-screen (shot 3 only): Iran Darroudi · 1936–2021
+Music: soft piano and santur with a long reverb, dreamlike.
+Grade: dawn white, ice blue and deep red, taken from the paintings.
+
+**Caption:**
+She painted the light of the desert at dawn.
+Iran Darroudi (1936–2021) was born in Mashhad. She studied painting at the École des Beaux-Arts and art history at the École du Louvre in Paris, then stained glass in Brussels and television directing in New York.
+Her canvases are dreamlike Persian landscapes, flowers, ruins and cities, lit from within. Critics often call her work surreal.
+She also worked in Iranian television with her husband, the director Parviz Moghadasi, wrote art criticism and taught art history. In the late 1960s the ITT corporation commissioned her painting Iranian Oil.
+From 1978 she lived between Paris and Tehran. Her memoir, Distance Between Two Points, was published in 1996.
+She died in Tehran in October 2021, aged 85.
+Day 15 of 30 · Masters of Modern Iranian Art. Tomorrow: Farideh Lashai.
+© Estate of Iran Darroudi · paintings from irandarroudi.com · portrait: Romissa Mofidi, CC BY-SA 3.0.
+#iranianart #irandarroudi #womenartists
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names her):**
+1. Iran Darroudi painted the light of the desert at dawn.
+2. She was born in Mashhad in 1936.
+3. She studied painting in Paris, at the École des Beaux-Arts and the École du Louvre.
+4. Her canvases are dreamlike: Persian landscapes, flowers and ruins, lit from within.
+5. She also made television, wrote art criticism and taught art history.
+6. In the late 1960s, the ITT corporation commissioned her painting Iranian Oil.
+7. From 1978 she lived between Paris and Tehran, and wrote a memoir, Distance Between Two Points.
+8. She died in Tehran in 2021, at eighty-five.

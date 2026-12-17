@@ -147,3 +147,19 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | saqqakhaneh/pilaram-mosques-of-isfahan-a-1963.jpg | Faramarz Pilaram, Mosques of Isfahan (A), 1963 | https://greyartmuseum.nyu.edu/collection?artist=faramarz-pilaram | Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey | downloaded (350 x 500) |
 | saqqakhaneh/pilaram-village-mosque-1962.jpg | Faramarz Pilaram, Village Mosque, 1962 | same page | same | downloaded (388 x 500) |
 | saqqakhaneh/ghandriz-simurg-c1961-64.jpg | Mansour Ghandriz, Simurg, c. 1961–64, oil on burlap | https://greyartmuseum.nyu.edu/collection?artist=mansour-ghandriz | same, G1975.94 | downloaded (296 x 500) |
+
+## Iran Darroudi (1936–2021) · Day 15 · © Estate of Iran Darroudi
+
+Paintings from her official website, https://www.irandarroudi.com/en/paints (titles in Persian, our translation; no dates given). Credit: "© Estate of Iran Darroudi · irandarroudi.com".
+
+| File | Title | Size | Status |
+|---|---|---|---|
+| darroudi/toghiyan-e-kavir.jpg | Toghiyan-e Kavir (Uprising of the Desert) | 800 x 795 | downloaded |
+| darroudi/faza.jpg | Faza (Space) | 800 x 809 | downloaded |
+| darroudi/az-in-gooneh-rostan.jpg | Az In Gooneh Rostan (Growing This Way) | 800 x 793 | downloaded |
+| darroudi/marz-e-sookhtan.jpg | Marz-e Sookhtan (The Edge of Burning) | 800 x 802 | downloaded |
+| darroudi/sard.jpg | Sard (Cold) | 728 x 900 | downloaded |
+| darroudi/negar-e-javidan.jpg | Negar-e Javidan (Eternal Image) | 800 x 801 | downloaded |
+| darroudi/labriz-e-jan.jpg | Labriz-e Jan (Soul Overflowing) | 728 x 900 | downloaded (spare) |
+| darroudi/goriz.jpg | Goriz (Escape) | 549 x 900 | downloaded (spare) |
+| darroudi/00-portrait-darroudi.jpg | Portrait, 2006, photo Romissa Mofidi, CC BY-SA 3.0 | | to save by hand: https://commons.wikimedia.org/wiki/File:%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D8%AF%D8%B1%D9%88%D8%AF%DB%8C-_Iran_Darroudi.jpg |
