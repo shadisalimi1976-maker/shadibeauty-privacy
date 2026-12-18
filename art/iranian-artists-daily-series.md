@@ -694,3 +694,46 @@ Day 15 of 30 · Masters of Modern Iranian Art. Tomorrow: Farideh Lashai.
 6. In the late 1960s, the ITT corporation commissioned her painting Iranian Oil.
 7. From 1978 she lived between Paris and Tehran, and wrote a memoir, Distance Between Two Points.
 8. She died in Tehran in 2021, at eighty-five.
+
+---
+
+### Day 16 · Farideh Lashai (estate: camera and light motion only)
+
+Facts checked 18 Dec 2026: ArtAsiaPacific obituary (27 Feb 2013, archived), Wikipedia (sourced to ILNA, Sharjah Art Foundation and ArtDaily), LACMA collection pages 182403, 252611 and 207229, Harper's Bazaar Arabia on the Prado show, Christie's lot archive.
+Notes: born 1944 in Rasht (ArtAsiaPacific, Payvand); one Christie's catalogue says Tehran, so we follow the obituaries. Died 24 February 2013 in Tehran, aged 68. ArtAsiaPacific calls her women's collective "Neda Group", Wikipedia "Dena Group", so we give no name. Highest Christie's result found: Untitled, 1994, USD 105,750, Dubai, 19 March 2014; not used in the voiceover.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the spotlit print at the centre of *When I count, there are only you… But when I look, there is only a shadow*, 2012–13 · art/images/lashai/02-when-i-count-there-are-only-you-2012-13-lacma.jpg · collections.lacma.org/object/252611 · LACMA, Gift of the 2019 Collectors Committee | `extreme slow push-in on the spotlit print, the circle of light softly breathes, nothing else moves` |
+| 2 | The same work, the wall of 80 prints, full screen | `slow lateral slide along the rows of prints, soft gallery light` |
+| 3 | Portrait of Farideh Lashai, 2009 · photo by Masih Azarakhsh, CC BY-SA 2.0 · commons.wikimedia.org/wiki/File:Farideh_Lashai.jpg (from flickr.com/photos/masih_azarakhsh/8503911743) · save by hand | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Untitled*, 1994, acrylic on canvas, 212 x 175 cm · christies.com/en/lot/lot-5779826 · image courtesy Christie's (save by hand) | `slow vertical pan, light grazes the brushwork` |
+| 5 | *Prelude to Rabbit in Wonderland*, 2012, the white rabbits in the well · art/images/lashai/03-prelude-to-rabbit-in-wonderland-2012-lacma.jpg · collections.lacma.org/object/207229 · LACMA, gift of an anonymous donor | `slow push-in toward the white rabbits, soft light ripples, nothing else moves` |
+| 6 | *Between the motion / And the act / Falls the Shadow*, 2012, installation view · art/images/lashai/01-between-the-motion-and-the-act-falls-the-shadow-2012-lacma.jpg · collections.lacma.org/object/182403 · LACMA | `slow lateral slide from the projected film to the red chairs, dim theatre light` |
+| 7 | *El Amal*, 2011, projected animation on acrylic on canvas · christies.com/en/lot/lot-5486460 · image courtesy Christie's (save by hand) | `slow drift right, light from the projection moves softly over the canvas` |
+| 8 | *When I count…*, the whole wall, wide | `slow pull-back, hold` |
+
+Downloaded: shots 1, 2, 5, 6, 8 (LACMA, 750 px: upscale in Higgsfield, never change the work). Save by hand: shot 3 (Commons or Flickr) and shots 4 and 7 (Christie's).
+On-screen (shot 3 only): Farideh Lashai · 1944–2013
+Music: a single piano line, slow and dark, with a soft cello underneath.
+Grade: black, white and grey with one red accent, taken from the works.
+
+**Caption:**
+She made paintings that move.
+Farideh Lashai (1944–2013) was born in Rasht. She studied at the Academy of Fine Arts in Vienna and worked as a writer, translator and crystal designer in Austria and Germany before she began to paint in the late 1960s.
+Her abstract canvases feel like nature seen from the inside. In her last years she projected animation onto her own paintings, and her final work set moving light over Goya's prints of war.
+She was also a writer: her novel Shal Bamoo (The Jackal Came) came out in 2003. With other women painters in Tehran she founded a collective of 12 artists in the late 1990s.
+She died in Tehran in February 2013, aged 68. In 2016 the Sharjah Art Foundation gave her a full retrospective, and in 2017 the Prado in Madrid showed her Goya work. Today her work is in LACMA.
+Day 16 of 30 · Masters of Modern Iranian Art. Tomorrow: Leyly Matine-Daftary.
+© Estate of Farideh Lashai · images courtesy LACMA and Christie's · portrait: Masih Azarakhsh, CC BY-SA 2.0.
+#iranianart #faridehlashai #womenartists
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names her):**
+1. Farideh Lashai made paintings that move.
+2. She was born in Rasht in 1944.
+3. She studied in Vienna, and designed crystal before she turned to painting.
+4. Her abstract canvases feel like nature seen from the inside.
+5. Later she projected moving light onto her own paintings.
+6. Her last work set that light over Goya's prints of war.
+7. She died in Tehran in 2013, at sixty-eight.
+8. In 2016, the Sharjah Art Foundation gave her a full retrospective.

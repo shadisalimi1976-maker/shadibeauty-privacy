@@ -163,3 +163,14 @@ Paintings from her official website, https://www.irandarroudi.com/en/paints (tit
 | darroudi/labriz-e-jan.jpg | Labriz-e Jan (Soul Overflowing) | 728 x 900 | downloaded (spare) |
 | darroudi/goriz.jpg | Goriz (Escape) | 549 x 900 | downloaded (spare) |
 | darroudi/00-portrait-darroudi.jpg | Portrait, 2006, photo Romissa Mofidi, CC BY-SA 3.0 | | to save by hand: https://commons.wikimedia.org/wiki/File:%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D8%AF%D8%B1%D9%88%D8%AF%DB%8C-_Iran_Darroudi.jpg |
+
+## Farideh Lashai (1944–2013) · Day 16 · © Estate of Farideh Lashai
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| lashai/02-when-i-count-there-are-only-you-2012-13-lacma.jpg | When I count, there are only you… But when I look, there is only a shadow, 2012–13, 80 photo-intaglio prints and video projection | https://collections.lacma.org/object/252611 | LACMA, Gift of the 2019 Collectors Committee | downloaded (750 x 502) |
+| lashai/01-between-the-motion-and-the-act-falls-the-shadow-2012-lacma.jpg | Between the motion / And the act / Falls the Shadow, 2012 | https://collections.lacma.org/object/182403 | LACMA, purchased with funds provided by Hormoz and Fariba Ameri and others | downloaded (750 x 501) |
+| lashai/03-prelude-to-rabbit-in-wonderland-2012-lacma.jpg | Prelude to Rabbit in Wonderland (video version), 2012 | https://collections.lacma.org/object/207229 | LACMA, "For our mothers," gift of an anonymous donor | downloaded (750 x 563) |
+| lashai/00-portrait-lashai-2009.jpg | Portrait, 2009 | https://commons.wikimedia.org/wiki/File:Farideh_Lashai.jpg | Photo: Masih Azarakhsh, CC BY-SA 2.0 | to save by hand |
+| lashai/04-untitled-1994.jpg | Untitled, 1994, USD 105,750 (Dubai, 19 Mar 2014) | https://www.christies.com/en/lot/lot-5779826 | Image courtesy Christie's | to save by hand |
+| lashai/05-el-amal-2011.jpg | El Amal, 2011 | https://www.christies.com/en/lot/lot-5486460 | Image courtesy Christie's | to save by hand |
