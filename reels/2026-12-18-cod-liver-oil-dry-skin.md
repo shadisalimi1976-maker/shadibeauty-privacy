@@ -1,6 +1,6 @@
 # Reel: Dry skin, inside out (cod liver oil) - @shadibeautyy
 
-Format: 9:16, 18 s. Shadi on camera in shots 1, 3, 4, 5, 7. AI only for texture and product shots.
+Format: 9:16, 18 s. Shadi on camera in shots 1, 3, 4, 5, 7. Sold products: Cera-Panthenol and Centella TC (she does not sell cod liver oil). AI only for texture and product shots.
 Persian text, red X and @shadibeautyy watermark: CapCut only.
 
 ## Facts used (checked 2026-12-18)
@@ -9,7 +9,6 @@ Persian text, red X and @shadibeautyy watermark: CapCut only.
 - 1 tablespoon of cod liver oil is above that limit (NIH ODS Vitamin A food table, from memory: re-check on the page). So: label dose only, never spoons. Pregnant, planning pregnancy, or already on a vitamin A supplement: doctor first.
 - Vitamin A supports skin cell turnover. Sources: NIH ODS Vitamin A fact sheet; skin-nutrition articles found 2026-12-18 (weak, non-medical).
 - Rough bumpy "toad skin" (phrynoderma) is linked to low vitamin A and shows mostly on arms and thighs. Sources: medical dictionary entry + general skin article only. NOT strongly verified: keep the hedge "می‌تونن نشونه باشن" and never say common bumpy arms = vitamin A deficiency.
-- Omega-3 + vitamins A and D in cod liver oil: confirm on the real product label before filming.
 
 ## Shot list
 
@@ -33,38 +32,43 @@ Video: `Light ripples slowly across the amber surface.`
 ASMR: `Soft liquid ripple, close and quiet.`
 
 ### Shot 4 (7-10 s) CARROT vs RETINOL - Shadi
-Film: same spot, window light. Shadi holds a carrot in one hand and the real bottle in the other, lifts each as she names it.
-Say: «بتاکاروتن هویج باید تو بدن تبدیل بشه؛ رتینول آماده‌ست.»
+Film: same spot, window light. Shadi holds a carrot in one hand and a fish oil capsule between two fingers in the other, lifts each as she names it.
+Say: «بتاکاروتن هویج باید تو بدن تبدیل بشه؛ رتینولِ ماهی و روغن کبد ماهی آماده‌ست.»
 CapCut text: بتاکاروتن = پیش‌ساز | رتینول = آماده
-ASMR: `Crisp carrot snap, then a glass bottle set down on wood.`
+ASMR: `Crisp carrot snap, then a capsule clicking against a fingernail.`
 
-### Shot 5 (10-13 s) SIGNS - Shadi + found photos
+### Shot 5 (10-12.5 s) SIGNS - Shadi + found photos
 Film: same spot, window light from the side. Shadi runs fingertips over the back of her upper arm, then touches under her eye.
-Say: «پوست زبر پشت بازو، خشکی چشم... می‌تونن نشونه باشن.»
-Cut in 2 found photos (list below), 0.7 s each.
+Say: «پوست زبر پشت بازو، خشکی چشم... می‌تونن نشونه باشن. اول با پزشکت چک کن.»
+Cut in 2 found photos (list below), 0.6 s each.
 ASMR: `Dry fingertips brushing over rough skin, then a soft blink.`
 
-### Shot 6 (13-15 s) INSIDE OUT, THE RELIEF - AI texture
-Image: `A single amber oil drop suspended above still clear water, warm golden glow beneath the surface, dark minimal background, macro, photorealistic, 9:16`
-Video: `The drop falls into the water, a warm golden glow spreads outward in slow rings to the edges of the frame.`
-Voice-over: «پوست نرم، بدون اون حس کشیدگی... از داخل شروع می‌شه.»
-ASMR: `Single deep water drop, then a soft low hum fading out.`
+### Shot 6 (12.5-15 s) INSIDE + OUTSIDE, THE RELIEF - AI cream texture
+Image (Soul): `Thick ivory cream swirl melting into a thin golden oil layer on a glass surface, glossy rich texture, extreme macro, warm soft light, photorealistic, 9:16`
+Video (Kling): `A fingertip slowly sweeps through the cream, the texture folds and glides, a soft sheen spreads across the surface.`
+Voice-over: «داخل رو با غذا بساز، بیرون رو با یه سد محکم نگه دار.»
+ASMR: `Slow creamy swipe, thick and close, then a soft tap of a jar lid.`
 
-### Shot 7 (15-18 s) PRODUCT + ASK - real product photo + Shadi
-Image (Soul, REAL product photo as reference): `The exact product bottle from the reference photo on a warm travertine surface, a single amber softgel beside it, morning sunlight, soft shadow, photorealistic, 9:16`
-Video (1 s only): `Slow orbit around the bottle, sunlight glints across the label.`
-Then Shadi, same spot and window light, bottle at chest height, smiling: «روغن کبد ماهی. برای سفارش، "پوست" رو دایرکت کن.»
-CapCut small text: «فقط دوز روی برچسب. باردار هستی یا مکمل ویتامین A می‌خوری؟ اول با پزشکت.»
-ASMR: `Bottle cap twist and a light rattle of capsules.`
-(If the product is a liquid, change "softgel" in the image and the ASMR to an oil pour.)
+### Shot 7 (15-18 s) PRODUCTS + ASK - real product photos + Shadi
+Image (Soul, REAL photos of both creams as reference): `The two exact cream jars from the reference photos side by side on a warm travertine surface, one open with a smooth swirl of cream, morning sunlight, soft shadow, photorealistic, 9:16`
+Video (1 s only): `Slow push-in, sunlight glides across both labels.`
+Then Shadi, same spot and window light, one jar in each hand, smiling:
+Say: «پوست خشک: سراپانتنول. چرب یا حساس: سنتلا TC. "پوست" رو دایرکت کن، بهت می‌گم مال تو کدومه.»
+CapCut small text: «روغن کبد ماهی فقط با دوز برچسب. باردار هستی یا مکمل ویتامین A می‌خوری؟ اول با پزشکت.»
+ASMR: `Two jar lids unscrewing one after the other, then a fingertip dipping into thick cream.`
+
+## Product facts (checked 2026-12-18, verify on your own boxes)
+- Derma Factory Cera-Panthenol 8% Intensive Cream: ceramide NP, panthenol, squalane, glycerin, shea butter, cholesterol. A barrier cream for dry skin. Sources: CosDNA, SkinSignal ingredient lists.
+- ISOV Centella TC Cream: sellers describe it as a calming moisturizer for oily and sensitive skin, with centella, niacinamide and salicylic acid. Not the first pick for very dry skin, so in the reel it is the option for oily/sensitive skin. Sources: Skin Beauty, Pure Pro Aesthetics, Hwahae.
+- Never say either cream adds vitamin A or fixes a deficiency.
 
 ## Photos to find (licensed stock only)
 | Use | Search words | Where |
 |---|---|---|
 | Rough dry arm skin | `rough dry skin arm close up` | Shutterstock, Adobe Stock, iStock |
 | Dry eye | `woman dry eye drops`, `irritated dry eyes close up` | Pexels, Unsplash (free) |
-| Product | your own photo of the real bottle | phone, daylight, plain background |
+| Products | your own photos of the two real jars | phone, daylight, plain background |
 Do not use photos from medical sites without permission. Do not use "keratosis pilaris" photos: that is a different, common condition.
 
 ## Edit order (CapCut)
-1 > 2 > 3 > 4 > 5 > 6 > 7, cuts on the beat, red X on 1, text bars on 4, safety line on 7, @shadibeautyy watermark.
+1 > 2 > 3 > 4 > 5 > 6 > 7, cuts on the beat, red X on 1, text bars on 4, product names + safety line on 7, @shadibeautyy watermark.
