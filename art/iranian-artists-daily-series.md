@@ -737,3 +737,44 @@ Day 16 of 30 · Masters of Modern Iranian Art. Tomorrow: Leyly Matine-Daftary.
 6. Her last work set that light over Goya's prints of war.
 7. She died in Tehran in 2013, at sixty-eight.
 8. In 2016, the Sharjah Art Foundation gave her a full retrospective.
+
+### Day 17 · Leyly Matine-Daftary (estate: camera and light motion only)
+
+Facts checked 19 Dec 2026: Christie's specialist notes (lots 5935145 and 5828021), Wikipedia (sourced to Asia Society "Iran Modern" and family histories), Centre Pompidou collection record AM 2014-417.
+Notes: born January 1937 in Tehran (sources give the 18th or the 19th, so we give the year only). Died 17 April 2007 in Paris after two years of cancer (Christie's). Her mother was Mossadegh's daughter and her father, Ahmad Matin-Daftari, was also a prime minister. Sent to England at ten (Cheltenham Ladies' College), Fine Art degree from the Slade. Taught sculpture at the Fine Arts Faculty, University of Tehran; Wikipedia's dates (1956 to 1960) clash with her Slade years, so we give no dates. Made posters and costumes for the Shiraz Arts Festival and showed at the Tehran Biennales (Christie's). Christie's says she settled in France before 1979; Wikipedia says she divided her time between Paris and Tehran, so we say "between Tehran and Paris". Highest Christie's result found: *Vase with Flowers No. 5*, USD 68,750, Dubai, 21 October 2014.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Detail: the three persimmons, *Untitled*, 1980, oil on canvas, 55 x 64 cm · art/images/matine-daftary/03-untitled-kakis-1980.jpg · christies.com/en/lot/lot-5935146 · image courtesy Christie's | `extreme slow push-in on the three persimmons, soft daylight, nothing moves` |
+| 2 | *Vase with Flowers No. 5*, before 1965, acrylic on canvas, 70 x 50 cm · art/images/matine-daftary/01-vase-with-flowers-no5-before-1965.jpg · christies.com/en/lot/lot-5828021 · image courtesy Christie's | `slow tilt up from the foot of the vase to the flowers, calm light` |
+| 3 | *Portrait of Aboli*, 1967, oil on canvas · art/images/matine-daftary/05-portrait-of-aboli-1967.jpg · christies.com/en/lot/lot-5132348 · image courtesy Christie's | `very slow push-in toward the face, no change to the painting` |
+| 4 | *Untitled* (stephanotis), 1990, oil on canvas, 143.8 x 112.3 cm, the table with teapot and bread · art/images/matine-daftary/02-untitled-stephanotis-1990.jpg · christies.com/en/lot/lot-5935145 · image courtesy Christie's | `slow lateral slide across the table from the chair to the teapot, soft morning light` |
+| 5 | The same work, the plant climbing | `slow tilt up along the climbing stems, light grazes the leaves` |
+| 6 | *Untitled*, 1990, oil on canvas, 65 x 54 cm, plant in a bowl · art/images/matine-daftary/04-untitled-1990-london.jpg · christies.com/en/lot/lot-6453601 · image courtesy Christie's | `slow tilt up from the pot to the leaves, nothing else moves` |
+| 7 | *Portrait of Lydia Sitbon*, 1975, oil on canvas, 130 x 97 cm · art/images/matine-daftary/06-portrait-of-lydia-sitbon-1975-pompidou.jpg · centrepompidou.fr/en/ressources/oeuvre/ceza8k · Centre Pompidou, Musée national d'art moderne, gift of Kamran Farman Farmaian, 2014 | `slow drift down the orange scarf, soft gallery light` |
+| 8 | The persimmons, wide, the whole canvas | `slow pull-back, hold on the white space` |
+
+All images downloaded. Christie's files are large (up to 3,873 px). The Pompidou file is 612 x 800: upscale in Higgsfield, never change the work. No free photograph of the artist was found, so there is no portrait shot; never use an AI face.
+On-screen (shot 2 only): Leyly Matine-Daftary · 1937–2007
+Music: solo classical guitar or a soft harp, slow, with space between the notes.
+Grade: keep the whites clean and warm. Persimmon orange, lilac and leaf green are the only colours.
+
+**Caption:**
+She painted the quiet things.
+Leyly Matine-Daftary (1937–2007) was born in Tehran. Her grandfather was Prime Minister Mohammad Mossadegh. At ten she was sent to school in England, and she took her Fine Art degree at the Slade in London.
+Back in Tehran she taught sculpture at the University of Tehran, showed at the Tehran Biennales and made posters and costumes for the Shiraz Arts Festival.
+Her paintings are flat and calm: teapots, persimmons, plants, flowers in a vase, a few close friends. Lots of white space, a few soft colours.
+She lived between Tehran and Paris and died in Paris in April 2007. Today the Centre Pompidou holds her Portrait of Lydia Sitbon. At Christie's Dubai in 2014, her Vase with Flowers No. 5 sold for USD 68,750.
+Day 17 of 30 · Masters of Modern Iranian Art. Tomorrow: Shirin Neshat.
+© Estate of Leyly Matine-Daftary · images courtesy Christie's and Centre Pompidou.
+#iranianart #leylymatinedaftary #womenartists
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names her):**
+1. Leyly Matine-Daftary painted the quiet things around her.
+2. She was born in Tehran in 1937. Her grandfather was Prime Minister Mossadegh.
+3. At ten she was sent to school in England, and later she studied at the Slade in London.
+4. Back in Tehran she taught sculpture, and made posters for the Shiraz Arts Festival.
+5. She painted teapots, plants, persimmons, flowers in a vase.
+6. Flat, calm shapes, with lots of white space.
+7. She lived between Tehran and Paris, and died in Paris in 2007.
+8. Today her work is in the Centre Pompidou.

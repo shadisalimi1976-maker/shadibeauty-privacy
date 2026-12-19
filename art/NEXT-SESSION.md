@@ -12,7 +12,7 @@ Shadi's feedback (10 Dec 2026):
 Christie's image URLs for Zenderoudi are in the Christie's search results (provider christies-com, auction-lots/search_lots, query "Zenderoudi"), e.g. Saiee Cetareha 1962, Rahim 1969, Faka + Lamlam 1969, Saad 1981, De chaque cote les etoiles fusent 1977, Tch + Tch + Tchh 1972.
 
 ## State on 11 Dec 2026
-- Packages written: Days 1 to 16 (Day 16 Farideh Lashai, 18 Dec). Next: Day 17 Leyly Matine-Daftary. LACMA images: collections-images.lacma.org/images/ID/ID-1-thumbnail.webp (750 px). The Met display images download fine (collectionapi iiif "restricted" link from the page).
+- Packages written: Days 1 to 17 (Day 17 Leyly Matine-Daftary, 19 Dec). Next: Day 18 Shirin Neshat (living artist: camera and light motion only). Christie's images now download: use the lot's image_url from the christies-com search_lots provider (www.christies.com/img/lotimages/...jpg?mode=max, up to 3200 px). LACMA images: collections-images.lacma.org/images/ID/ID-1-thumbnail.webp (750 px). The Met display images download fine (collectionapi iiif "restricted" link from the page). Centre Pompidou: og:image thumb_large (800 px).
 - Videos made: Days 1 to 8 in art/reels/. Sepehri has a voice version with English subtitles (day06-sohrab-sepehri-voice-subtitles.mp4) and its caption (day06-caption-voice.txt).
 - New standing rules from Shadi: every voiceover video gets burned-in English subtitles timed to her voice; every caption tells the biography; one separate video per artist.
 - To do: rebuild Days 2, 3, 4, 5, 8 (and 9) with real downloaded images, full-screen pans, dissolves, her voice and subtitles once she sends recordings. Scripts are in the plan file.

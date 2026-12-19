@@ -174,3 +174,16 @@ Paintings from her official website, https://www.irandarroudi.com/en/paints (tit
 | lashai/00-portrait-lashai-2009.jpg | Portrait, 2009 | https://commons.wikimedia.org/wiki/File:Farideh_Lashai.jpg | Photo: Masih Azarakhsh, CC BY-SA 2.0 | to save by hand |
 | lashai/04-untitled-1994.jpg | Untitled, 1994, USD 105,750 (Dubai, 19 Mar 2014) | https://www.christies.com/en/lot/lot-5779826 | Image courtesy Christie's | to save by hand |
 | lashai/05-el-amal-2011.jpg | El Amal, 2011 | https://www.christies.com/en/lot/lot-5486460 | Image courtesy Christie's | to save by hand |
+
+## Leyly Matine-Daftary (1937–2007) · Day 17 · © Estate of Leyly Matine-Daftary
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| matine-daftary/01-vase-with-flowers-no5-before-1965.jpg | Vase with Flowers No. 5, before 1965, acrylic on canvas, 70 x 50 cm, USD 68,750 (Dubai, 21 Oct 2014) | https://www.christies.com/en/lot/lot-5828021 | Image courtesy Christie's | downloaded (2259 x 3200) |
+| matine-daftary/02-untitled-stephanotis-1990.jpg | Untitled (stephanotis), 1990, oil on canvas, 143.8 x 112.3 cm, USD 62,500 (Dubai, 20 Oct 2015) | https://www.christies.com/en/lot/lot-5935145 | Image courtesy Christie's | downloaded (2478 x 3200) |
+| matine-daftary/03-untitled-kakis-1980.jpg | Untitled (persimmons), 1980, oil on canvas, 55 x 64 cm | https://www.christies.com/en/lot/lot-5935146 | Image courtesy Christie's | downloaded (3873 x 3200) |
+| matine-daftary/04-untitled-1990-london.jpg | Untitled, 1990, oil on canvas, 65 x 54 cm | https://www.christies.com/en/lot/lot-6453601 | Image courtesy Christie's | downloaded (2671 x 3200) |
+| matine-daftary/05-portrait-of-aboli-1967.jpg | Portrait of Aboli, 1967, oil on canvas | https://www.christies.com/en/lot/lot-5132348 | Image courtesy Christie's | downloaded (1138 x 1987) |
+| matine-daftary/06-portrait-of-lydia-sitbon-1975-pompidou.jpg | Portrait of Lydia Sitbon, 1975, oil on canvas, 130 x 97 cm, AM 2014-417 | https://www.centrepompidou.fr/en/ressources/oeuvre/ceza8k | Centre Pompidou, Musée national d'art moderne, gift of Kamran Farman Farmaian, 2014 | downloaded (612 x 800) |
+
+No free photograph of the artist found (Commons search, 19 Dec).
