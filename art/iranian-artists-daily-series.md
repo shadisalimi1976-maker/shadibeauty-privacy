@@ -778,3 +778,44 @@ Day 17 of 30 · Masters of Modern Iranian Art. Tomorrow: Shirin Neshat.
 6. Flat, calm shapes, with lots of white space.
 7. She lived between Tehran and Paris, and died in Paris in 2007.
 8. Today her work is in the Centre Pompidou.
+
+### Day 18 · Shirin Neshat (living artist: camera and light motion only)
+
+Facts checked 20 Dec 2026: Wikipedia (sourced to Guggenheim, The Guardian, Time, Bomb), Christie's lot archive.
+Notes: born 26 March 1957 in Qazvin. Left Iran to study art in California: Wikipedia says 1975, other sources 1974, so we say "as a teenager" and give no year. BA, MA and MFA at UC Berkeley (graduated 1983), then New York. Went back to Iran in 1990, and began Women of Allah (1993 to 1997), ink on gelatin silver prints. International Award, 48th Venice Biennale, 1999, for *Turbulent* and *Rapture*. Silver Lion for Best Director, 66th Venice Film Festival, 2009, for *Women Without Men*. Lives in New York. Highest Christie's result found: *Whispers*, 1997, USD 265,000, Dubai, 30 April 2008.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | *Offered Eyes*, 1993, ink on gelatin silver print · art/images/neshat/03-offered-eyes-1993.jpg · christies.com/en/lot/lot-5839967 · © Shirin Neshat, image courtesy Christie's | `extreme slow push-in on the eye, no movement in the photograph` |
+| 2 | *Unveiling*, 1993, Women of Allah series · art/images/neshat/01-unveiling-women-of-allah-1993.jpg · christies.com/en/lot/lot-4972528 · © Shirin Neshat, image courtesy Christie's | `slow tilt down from the eyes to the handwritten verse, soft light` |
+| 3 | Shirin Neshat at the Viennale, 2009 · art/images/neshat/00-portrait-neshat-viennale-2009.jpg · commons.wikimedia.org/wiki/File:Viennale_talk_(2),_Shirin_Neshat.jpg · photo Manfred Werner (Tsui), CC BY-SA 3.0 | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Guardians of Revolution*, 1994, Women of Allah series · art/images/neshat/02-guardians-of-revolution-women-of-allah-1994.jpg · christies.com/en/lot/lot-5335626 · © Shirin Neshat, image courtesy Christie's | `slow tilt up from the written palms to the gun, hold` |
+| 5 | Untitled, *Rapture* series, 1999 · art/images/neshat/05-rapture-series-1999.jpg · christies.com/en/lot/lot-4972529 · © Shirin Neshat, image courtesy Christie's | `slow lateral slide across the rows of women in black, dim light` |
+| 6 | *Fervor* series, 2000 · art/images/neshat/08-fervor-series-2000.jpg · christies.com/en/lot/lot-5994166 · © Shirin Neshat, image courtesy Christie's | `slow tilt down along the curtain that divides men and women` |
+| 7 | *Munis and Revolutionary Man*, 2008, Women Without Men series · art/images/neshat/07-munis-and-revolutionary-man-2008.jpg · christies.com/en/lot/lot-5422842 · © Shirin Neshat, image courtesy Christie's | `slow top-down push-in toward the two figures on the written ground` |
+| 8 | *Whispers*, 1997 · art/images/neshat/04-whispers-1997.jpg · christies.com/en/lot/lot-5059537 · © Shirin Neshat, image courtesy Christie's | `slow pull-back from the written face into the black, hold` |
+
+All images downloaded. Spare: *Soliloquy* series, 1999 (06-soliloquy-series-1999.jpg, lot 5059541). Shots 2 and 5 are only 512 px: upscale in Higgsfield, never change the work.
+On-screen (shot 3 only): Shirin Neshat · b. 1957
+Music: a single female voice humming, or a low ney, slow and sparse.
+Grade: pure black and white. Shot 5 keeps its dark colour; nothing else is tinted.
+
+**Caption:**
+She writes poetry on faces.
+Shirin Neshat was born in Qazvin in 1957. As a teenager she left Iran to study art in California, and earned three degrees at UC Berkeley.
+In 1990 she went back to Iran for the first time since the revolution. From that visit came Women of Allah (1993 to 1997): black and white photographs of women, with Persian verse written by hand over skin.
+In 1999 her split-screen videos Turbulent and Rapture won the International Award at the Venice Biennale. In 2009 her first feature film, Women Without Men, won the Silver Lion for Best Director in Venice.
+She lives and works in New York. At Christie's Dubai in 2008, her photograph Whispers sold for USD 265,000.
+Day 18 of 30 · Masters of Modern Iranian Art. Tomorrow: Shirazeh Houshiary.
+© Shirin Neshat · images courtesy Christie's · portrait: Manfred Werner, CC BY-SA 3.0.
+#iranianart #shirinneshat #womenartists
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names her):**
+1. Shirin Neshat writes poetry on photographs of faces.
+2. She was born in Qazvin in 1957, and left Iran as a teenager to study art in California.
+3. In 1990 she went back, and found a country she no longer knew.
+4. From that visit came Women of Allah: Persian verse, written by hand over black and white photographs.
+5. In 1999 she won the International Award at the Venice Biennale.
+6. Her videos split the screen: men on one side, women on the other.
+7. In 2009 her first feature film, Women Without Men, won the Silver Lion in Venice.
+8. She lives in New York, and still makes her work about Iran.

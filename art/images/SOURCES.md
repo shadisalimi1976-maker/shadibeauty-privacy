@@ -187,3 +187,17 @@ Paintings from her official website, https://www.irandarroudi.com/en/paints (tit
 | matine-daftary/06-portrait-of-lydia-sitbon-1975-pompidou.jpg | Portrait of Lydia Sitbon, 1975, oil on canvas, 130 x 97 cm, AM 2014-417 | https://www.centrepompidou.fr/en/ressources/oeuvre/ceza8k | Centre Pompidou, Musée national d'art moderne, gift of Kamran Farman Farmaian, 2014 | downloaded (612 x 800) |
 
 No free photograph of the artist found (Commons search, 19 Dec).
+
+## Shirin Neshat (b. 1957) · Day 18 · © Shirin Neshat (living artist)
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| neshat/00-portrait-neshat-viennale-2009.jpg | Portrait at the Viennale, 1 Nov 2009 | https://commons.wikimedia.org/wiki/File:Viennale_talk_(2),_Shirin_Neshat.jpg | Photo: Manfred Werner (Tsui), CC BY-SA 3.0 / GFDL | downloaded |
+| neshat/01-unveiling-women-of-allah-1993.jpg | Unveiling, 1993, USD 157,000 (Dubai, 31 Oct 2007) | https://www.christies.com/en/lot/lot-4972528 | Image courtesy Christie's | downloaded (512 x 796) |
+| neshat/02-guardians-of-revolution-women-of-allah-1994.jpg | Guardians of Revolution, 1994 | https://www.christies.com/en/lot/lot-5335626 | Image courtesy Christie's | downloaded (2101 x 2278) |
+| neshat/03-offered-eyes-1993.jpg | Offered Eyes, 1993 | https://www.christies.com/en/lot/lot-5839967 | Image courtesy Christie's | downloaded (2127 x 3200) |
+| neshat/04-whispers-1997.jpg | Whispers, 1997, USD 265,000 (Dubai, 30 Apr 2008) | https://www.christies.com/en/lot/lot-5059537 | Image courtesy Christie's | downloaded (2057 x 1350) |
+| neshat/05-rapture-series-1999.jpg | Untitled, Rapture series, 1999 | https://www.christies.com/en/lot/lot-4972529 | Image courtesy Christie's | downloaded (512 x 325) |
+| neshat/06-soliloquy-series-1999.jpg | Untitled, Soliloquy series, 1999 (spare) | https://www.christies.com/en/lot/lot-5059541 | Image courtesy Christie's | downloaded (4518 x 3420) |
+| neshat/07-munis-and-revolutionary-man-2008.jpg | Munis and Revolutionary Man, 2008 | https://www.christies.com/en/lot/lot-5422842 | Image courtesy Christie's | downloaded (5387 x 2960) |
+| neshat/08-fervor-series-2000.jpg | Fervor series, 2000 | https://www.christies.com/en/lot/lot-5994166 | Image courtesy Christie's | downloaded (2556 x 3200) |
