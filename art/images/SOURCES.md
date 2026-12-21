@@ -201,3 +201,16 @@ No free photograph of the artist found (Commons search, 19 Dec).
 | neshat/06-soliloquy-series-1999.jpg | Untitled, Soliloquy series, 1999 (spare) | https://www.christies.com/en/lot/lot-5059541 | Image courtesy Christie's | downloaded (4518 x 3420) |
 | neshat/07-munis-and-revolutionary-man-2008.jpg | Munis and Revolutionary Man, 2008 | https://www.christies.com/en/lot/lot-5422842 | Image courtesy Christie's | downloaded (5387 x 2960) |
 | neshat/08-fervor-series-2000.jpg | Fervor series, 2000 | https://www.christies.com/en/lot/lot-5994166 | Image courtesy Christie's | downloaded (2556 x 3200) |
+
+## Shirazeh Houshiary (b. 1955) · Day 19 · © Shirazeh Houshiary (living artist)
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| houshiary/01-string-2012-met-457785.jpg | String, 2012 | https://www.metmuseum.org/art/collection/search/457785 | The Met, Purchase, 2011 NoRuz at The Met Benefit, 2012 | downloaded (600 x 600) |
+| houshiary/02-door-2006.jpg | Door, 2006, USD 158,500 (Dubai, 23 Oct 2012) | https://www.christies.com/en/lot/lot-5602552 | Image courtesy Christie's | downloaded (3200 x 3189) |
+| houshiary/03-bright-haze-2015.jpg | Bright Haze, 2015 | https://www.christies.com/en/lot/lot-5940025 | Image courtesy Christie's | downloaded (3200 x 3200) |
+| houshiary/04-unfolding-2018.jpg | Unfolding, 2018 | https://www.christies.com/en/lot/lot-6500883 | Image courtesy Christie's | downloaded (3200 x 3183) |
+| houshiary/05-breath-reed-an-invisible-poem-1987.jpg | Breath, Reed, an Invisible Poem, 1987 | https://www.christies.com/en/lot/lot-5533706 | Image courtesy Christie's | downloaded (2804 x 2134) |
+| houshiary/06-isthmus-2007.jpg | Isthmus, 2007 | https://onlineonly.christies.com/sso?ObjectID=23107.169&LotNumber=169 | Image courtesy Christie's | downloaded (3200 x 3178) |
+| houshiary/07-flay-2008.jpg | Flay, 2008 | https://www.christies.com/en/lot/lot-6552965 | Image courtesy Christie's | downloaded (3195 x 3200) |
+| houshiary/08-st-martin-east-window-2008.jpg | East Window, St Martin-in-the-Fields, 2008 (with Pip Horne) | https://commons.wikimedia.org/wiki/File:New_East_window_of_St_Martin%27s_in_the_Fields_-_geograph.org.uk_-_1072810.jpg | Photo: David Hawgood, CC BY-SA 2.0 | to save by hand (Wikimedia 429) |

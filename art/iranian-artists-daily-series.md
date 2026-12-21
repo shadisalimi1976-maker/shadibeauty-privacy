@@ -819,3 +819,44 @@ Day 18 of 30 · Masters of Modern Iranian Art. Tomorrow: Shirazeh Houshiary.
 6. Her videos split the screen: men on one side, women on the other.
 7. In 2009 her first feature film, Women Without Men, won the Silver Lion in Venice.
 8. She lives in New York, and still makes her work about Iran.
+
+### Day 19 · Shirazeh Houshiary (living artist: camera and light motion only)
+
+Facts checked 21 Dec 2026: Wikipedia (sourced to the Guggenheim, Tate, Artnet News and The Guardian), The Met collection page 457785, Christie's lot archive.
+Notes: born 15 January 1955 in Shiraz. Left Iran in 1973 (Artnet). Chelsea School of Art, London, 1976 to 1979; junior fellow at Cardiff College of Art, 1979 to 1980 (Guggenheim). Turner Prize nominee, 1994. East Window of St Martin-in-the-Fields, London, 2008, with Pip Horne. The Met's note on *String*: "As in many of her works, the artist started with a crosshatched rendition of two Persian words", and her words: "where the web has been punctured, there is an absence of breath." Collections: MoMA, The Met, the Guggenheim, Tate. Wikipedia lists her as RA, but we found no second source, so we leave it out. Highest Christie's result found: *Door*, 2006, USD 158,500, Dubai, 23 October 2012.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the fine pencil web, *Door*, 2006, oil and crayon on canvas, 190 x 190 cm · art/images/houshiary/02-door-2006.jpg · christies.com/en/lot/lot-5602552 · © Shirazeh Houshiary, image courtesy Christie's | `extreme slow push-in on the tiny pencil marks, nothing moves` |
+| 2 | *String*, 2012, pencil, pigments and acrylic on canvas and aluminium · art/images/houshiary/01-string-2012-met-457785.jpg · metmuseum.org/art/collection/search/457785 · The Met, Purchase, 2011 NoRuz at The Met Benefit, 2012 | `very slow push-in toward the white point at the centre, soft light` |
+| 3 | *Breath, Reed, an Invisible Poem*, 1987, copper and brass · art/images/houshiary/05-breath-reed-an-invisible-poem-1987.jpg · christies.com/en/lot/lot-5533706 · image courtesy Christie's | `slow orbit to the right around the sculpture, light slides over the metal` |
+| 4 | *Bright Haze*, 2015, pencil, pigment and aquacryl on gesso on aluminium · art/images/houshiary/03-bright-haze-2015.jpg · christies.com/en/lot/lot-5940025 · image courtesy Christie's | `slow drift from the pink centre to the blue edge, soft light` |
+| 5 | *Unfolding*, 2018, pigment, coloured pencil and acrylic on canvas on aluminium · art/images/houshiary/04-unfolding-2018.jpg · christies.com/en/lot/lot-6500883 · image courtesy Christie's | `slow push-in into the blue cloud, nothing else moves` |
+| 6 | *Isthmus*, 2007, black aquacryl and blue pencil on canvas · art/images/houshiary/06-isthmus-2007.jpg · onlineonly.christies.com (sale 23107, lot 169) · image courtesy Christie's | `slow lateral slide along the band of mist, dark light` |
+| 7 | *Flay*, 2008, coloured pencil and acrylic on canvas, 190 x 190 cm · art/images/houshiary/07-flay-2008.jpg · christies.com/en/lot/lot-6552965 · image courtesy Christie's | `slow tilt down across the pale cloud, soft light` |
+| 8 | *Door*, 2006, the whole canvas | `slow pull-back to the full square, hold` |
+
+All 8 shots downloaded (Christie's files up to 3,200 px; The Met's file is 600 px, so upscale it in Higgsfield, never change the work).
+Optional, save by hand (Wikimedia blocked the download today): the East Window of St Martin-in-the-Fields, photo David Hawgood, CC BY-SA 2.0, commons.wikimedia.org/wiki/File:New_East_window_of_St_Martin%27s_in_the_Fields_-_geograph.org.uk_-_1072810.jpg (can replace shot 7). No free photograph of the artist was found, so there is no portrait shot.
+On-screen (shot 2 only): Shirazeh Houshiary · b. 1955
+Music: a slow breath-like drone with a soft ney, no beat.
+Grade: deep blues and blacks, one soft pink in shot 4.
+
+**Caption:**
+Two words, written until they turn into breath.
+Shirazeh Houshiary was born in Shiraz in 1955 and left Iran in 1973. She studied at Chelsea School of Art in London and began as a sculptor, with works that drew on Rumi and Sufi poetry.
+In her paintings she writes two Persian words in pencil, over and over, until they dissolve into mist and light. Up close you can't read them. You can only feel them.
+In 1994 she was shortlisted for the Turner Prize. In 2008 she designed the East Window of St Martin-in-the-Fields in London. Her work is in MoMA, The Met, the Guggenheim and Tate. At Christie's Dubai in 2012, her painting Door sold for USD 158,500.
+Day 19 of 30 · Masters of Modern Iranian Art. Tomorrow: Parastou Forouhar.
+© Shirazeh Houshiary · images courtesy The Met and Christie's.
+#iranianart #shirazehhoushiary #womenartists
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names her):**
+1. Shirazeh Houshiary builds her paintings from words too small to read.
+2. She was born in Shiraz in 1955, and left Iran in 1973.
+3. She studied at Chelsea School of Art in London, and began as a sculptor.
+4. Her early work drew on Rumi and Sufi poetry.
+5. In many paintings she writes two Persian words in pencil, again and again.
+6. Up close they become a mist, a cloud, a breath.
+7. In 1994 she was shortlisted for the Turner Prize.
+8. Today her work is in The Met, the Guggenheim and Tate.
