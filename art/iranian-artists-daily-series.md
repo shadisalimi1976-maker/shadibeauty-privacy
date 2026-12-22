@@ -860,3 +860,45 @@ Day 19 of 30 · Masters of Modern Iranian Art. Tomorrow: Parastou Forouhar.
 6. Up close they become a mist, a cloud, a breath.
 7. In 1994 she was shortlisted for the Turner Prize.
 8. Today her work is in The Met, the Guggenheim and Tate.
+
+### Day 20 · Parastou Forouhar (living artist: camera and light motion only)
+
+Facts checked 22 Dec 2026: Wikipedia (sourced to the artist's own CV, Global Voices, BBC News, *Global Feminisms*), the artist's website parastou-forouhar.de, Christie's lot archive.
+Notes: born 1962 in Tehran. BA, University of Tehran, 1984 to 1990; MA, Hochschule für Gestaltung Offenbach, 1994. Her parents, Dariush Forouhar and Parvaneh Eskandari, were murdered in their home in Tehran on 22 November 1998 (the "chain murders"). Lives in Frankfurt. In 2002 her Blind Spot show in Tehran was banned, and she hung the empty frames. Sophie von La Roche Award, 2012 (BBC). Her mother's name Parvaneh means butterfly, and the Papillon series refers to it (Wikipedia). Collections named in her 2010 Saqi book: Queensland Art Gallery, Belvedere Vienna, Badisches Landesmuseum Karlsruhe, MMK Frankfurt, Deutsche Bank Collection. Highest Christie's result found: *Friday*, 2003, USD 61,000, Dubai, 31 October 2007. We keep the politics to the facts and let the work speak.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the small figures inside a butterfly, *Papillon* series (Kahrizak), 2009 · art/images/forouhar/05-papillon-kahrizak-2009.jpg · parastou-forouhar.de/wp-content/uploads/Papillon_kahrizak.jpg · © Parastou Forouhar, courtesy the artist | `extreme slow push-in on the tiny figures in the wing, nothing moves` |
+| 2 | Another butterfly from the *Papillon* series · art/images/forouhar/10-papillon-22nov.jpg · parastou-forouhar.de/wp-content/uploads/Papillon_22nov.jpg · © Parastou Forouhar, courtesy the artist | `very slow pull-back until the whole butterfly shows, soft light` |
+| 3 | The artist's hand writing on the wall, *Written Room*, Ghent · art/images/forouhar/07-written-room-gent.jpg · parastou-forouhar.de/wp-content/uploads/WrittenRoom_Gent_1.jpg · © Parastou Forouhar, courtesy the artist | `slow drift along the brush stroke, soft daylight` |
+| 4 | *Written Room*, installation view · art/images/forouhar/06-written-room.jpg · parastou-forouhar.de/wp-content/uploads/Written-Room-scaled.jpg · © Parastou Forouhar, courtesy the artist | `slow lateral slide across the black script on the white floor` |
+| 5 | *Friday*, 2003, C-print on aluminium, 149 x 71 cm · art/images/forouhar/01-friday-2003.jpg · christies.com/en/lot/lot-5546448 · image courtesy Christie's | `slow tilt down the dark fabric to the hand, hold` |
+| 6 | *Friday*, Quadripartite, 2003, four panels · art/images/forouhar/02-friday-quadripartite-2003.jpg · christies.com/en/lot/lot-5132369 · image courtesy Christie's | `slow lateral slide across the four panels, soft light` |
+| 7 | *Swan Rider*, 2004 · art/images/forouhar/04-swanrider-no3-2004.jpg · christies.com/en/lot/lot-5665861 · image courtesy Christie's | `very slow push-in on the swan boat, the water stays still` |
+| 8 | *Papillon Collection II*, installation view, Saarbrücken · art/images/forouhar/08-papillon-collection-ii-saarbruecken.jpg · parastou-forouhar.de/wp-content/uploads/PapillonCollectionII_Saarbruecken_1.jpg · © Parastou Forouhar, courtesy the artist | `slow pull-back from the wall of butterflies to the visitors, hold` |
+
+Downloaded: all 8 shots, plus spare *Swan Rider*, 2004 (03-swan-rider-2004.jpg, christies.com/en/lot/lot-5059530). Shots 1, 2, 3 and 8 are 960 px: upscale in Higgsfield, never change the work.
+Optional, save by hand (Wikimedia blocked the download today): portrait of Parastou Forouhar at Museum Gunzenhauser, 2025, by Medea7, CC0, commons.wikimedia.org/wiki/File:Parastou_Forouhar,_Museum_Gunzenhauser.jpg. If saved, it can replace shot 3 and carry the name card.
+On-screen (shot 2 only): Parastou Forouhar · b. 1962
+Music: a slow santur line, very quiet, with long silences.
+Grade: clean white and deep black, the reds of the butterflies left as they are.
+
+**Caption:**
+Beautiful patterns. Look closer.
+Parastou Forouhar was born in Tehran in 1962. She studied art at the University of Tehran, then moved to Germany and finished her studies in Offenbach in 1994.
+In November 1998 her parents, the political activists Dariush Forouhar and Parvaneh Eskandari, were murdered in their home in Tehran. Loss has run through her work ever since.
+Her work borrows the beauty of Persian ornament and calligraphy. Her butterflies look like decoration until you see the small figures inside them. Her mother's name, Parvaneh, means butterfly.
+In 2002 her Blind Spot show in Tehran was banned, so she hung the empty frames. In 2012 she received the Sophie von La Roche Award. She lives in Frankfurt, and her work is in the Belvedere in Vienna and the Queensland Art Gallery. At Christie's Dubai in 2007, her photograph Friday sold for USD 61,000.
+Day 20 of 30 · Masters of Modern Iranian Art. Tomorrow: the women of Iranian modern art.
+© Parastou Forouhar · images courtesy the artist and Christie's.
+#iranianart #parastouforouhar #womenartists
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names her):**
+1. Parastou Forouhar makes beautiful patterns that hide something else.
+2. Look closely at her butterflies, and you see small figures inside.
+3. She was born in Tehran in 1962, and studied art at the University of Tehran.
+4. Then she moved to Germany, and finished her studies in Offenbach.
+5. In 1998 her parents, both political activists, were murdered in their home in Tehran.
+6. Since then, loss runs quietly through her work.
+7. Her mother's name, Parvaneh, means butterfly.
+8. She lives in Frankfurt, and her work is in the Belvedere in Vienna.

@@ -214,3 +214,20 @@ No free photograph of the artist found (Commons search, 19 Dec).
 | houshiary/06-isthmus-2007.jpg | Isthmus, 2007 | https://onlineonly.christies.com/sso?ObjectID=23107.169&LotNumber=169 | Image courtesy Christie's | downloaded (3200 x 3178) |
 | houshiary/07-flay-2008.jpg | Flay, 2008 | https://www.christies.com/en/lot/lot-6552965 | Image courtesy Christie's | downloaded (3195 x 3200) |
 | houshiary/08-st-martin-east-window-2008.jpg | East Window, St Martin-in-the-Fields, 2008 (with Pip Horne) | https://commons.wikimedia.org/wiki/File:New_East_window_of_St_Martin%27s_in_the_Fields_-_geograph.org.uk_-_1072810.jpg | Photo: David Hawgood, CC BY-SA 2.0 | to save by hand (Wikimedia 429) |
+
+## Parastou Forouhar (b. 1962) · Day 20 · © Parastou Forouhar (living artist)
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| forouhar/01-friday-2003.jpg | Friday, 2003, USD 23,750 (Dubai, 18 Apr 2012) | https://www.christies.com/en/lot/lot-5546448 | Image courtesy Christie's | downloaded (1600 x 3200) |
+| forouhar/02-friday-quadripartite-2003.jpg | Friday, Quadripartite, 2003 | https://www.christies.com/en/lot/lot-5132369 | Image courtesy Christie's | downloaded (4617 x 2584) |
+| forouhar/03-swan-rider-2004.jpg | Swan Rider, 2004 (spare) | https://www.christies.com/en/lot/lot-5059530 | Image courtesy Christie's | downloaded (1997 x 2007) |
+| forouhar/04-swanrider-no3-2004.jpg | The Swanrider no. 3, 2004 | https://www.christies.com/en/lot/lot-5665861 | Image courtesy Christie's | downloaded (3200 x 3198) |
+| forouhar/05-papillon-kahrizak-2009.jpg | Papillon series (Kahrizak), 2009 | https://parastou-forouhar.de/wp-content/uploads/Papillon_kahrizak.jpg | Courtesy the artist | downloaded (960 x 960) |
+| forouhar/06-written-room.jpg | Written Room, installation view | https://www.parastou-forouhar.de/wp-content/uploads/Written-Room-scaled.jpg | Courtesy the artist | downloaded (2560 x 1920) |
+| forouhar/07-written-room-gent.jpg | Written Room, Ghent, the artist writing | https://www.parastou-forouhar.de/wp-content/uploads/WrittenRoom_Gent_1.jpg | Courtesy the artist | downloaded (960 x 540) |
+| forouhar/08-papillon-collection-ii-saarbruecken.jpg | Papillon Collection II, Saarbrücken, installation view | https://www.parastou-forouhar.de/wp-content/uploads/PapillonCollectionII_Saarbruecken_1.jpg | Courtesy the artist | downloaded (960 x 640) |
+| forouhar/10-papillon-22nov.jpg | Papillon series | https://www.parastou-forouhar.de/wp-content/uploads/Papillon_22nov.jpg | Courtesy the artist | downloaded (960 x 961) |
+| forouhar/00-portrait-forouhar-2025.jpg | Portrait at Museum Gunzenhauser, 2025 | https://commons.wikimedia.org/wiki/File:Parastou_Forouhar,_Museum_Gunzenhauser.jpg | Photo: Medea7, CC0 | to save by hand (Wikimedia 429) |
+
+The artist's site lists more images through its WordPress media search: parastou-forouhar.de/wp-json/wp/v2/media?search=<word>.
