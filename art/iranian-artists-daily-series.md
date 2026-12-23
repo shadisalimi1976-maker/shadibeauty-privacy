@@ -902,3 +902,46 @@ Day 20 of 30 · Masters of Modern Iranian Art. Tomorrow: the women of Iranian mo
 6. Since then, loss runs quietly through her work.
 7. Her mother's name, Parvaneh, means butterfly.
 8. She lives in Frankfurt, and her work is in the Belvedere in Vienna.
+
+### Day 21 · Recap: six women of Iranian modern art (mixed rights: camera and light motion only)
+
+Built only from images already checked and downloaded for Days 15 to 20, so no new facts. Every fact below comes from those days' fact-checks. All six are living artists or recent estates, so every shot gets camera and light motion only. Order follows birth year, oldest first, so the reel travels through time.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Hook: macro of the eye, Shirin Neshat, *Offered Eyes*, 1993 · art/images/neshat/03-offered-eyes-1993.jpg · christies.com/en/lot/lot-5839967 · © Shirin Neshat, image courtesy Christie's | `extreme slow push-in on the eye, no movement in the photograph` |
+| 2 | Iran Darroudi (1936–2021), *Toghiyan-e Kavir* (Uprising of the Desert) · art/images/darroudi/toghiyan-e-kavir.jpg · irandarroudi.com/en/paints · © Estate of Iran Darroudi | `slow push-in toward the glowing horizon, soft light` |
+| 3 | Leyly Matine-Daftary (1937–2007), *Untitled* (persimmons), 1980 · art/images/matine-daftary/03-untitled-kakis-1980.jpg · christies.com/en/lot/lot-5935146 · © Estate of Leyly Matine-Daftary, image courtesy Christie's | `very slow push-in on the three persimmons, nothing moves` |
+| 4 | Farideh Lashai (1944–2013), *When I count, there are only you… But when I look, there is only a shadow*, 2012–13 · art/images/lashai/02-when-i-count-there-are-only-you-2012-13-lacma.jpg · collections.lacma.org/object/252611 · LACMA, Gift of the 2019 Collectors Committee | `slow lateral slide along the prints toward the spotlight` |
+| 5 | Shirazeh Houshiary (b. 1955), *Unfolding*, 2018 · art/images/houshiary/04-unfolding-2018.jpg · christies.com/en/lot/lot-6500883 · © Shirazeh Houshiary, image courtesy Christie's | `slow push-in into the blue cloud, nothing else moves` |
+| 6 | Shirin Neshat (b. 1957), *Guardians of Revolution*, 1994 · art/images/neshat/02-guardians-of-revolution-women-of-allah-1994.jpg · christies.com/en/lot/lot-5335626 · © Shirin Neshat, image courtesy Christie's | `slow tilt up from the written palms, hold` |
+| 7 | Parastou Forouhar (b. 1962), *Papillon* series · art/images/forouhar/10-papillon-22nov.jpg · parastou-forouhar.de · © Parastou Forouhar, courtesy the artist | `very slow pull-back until the whole butterfly shows` |
+| 8 | Parastou Forouhar, *Papillon Collection II*, installation view, Saarbrücken · art/images/forouhar/08-papillon-collection-ii-saarbruecken.jpg · parastou-forouhar.de · © Parastou Forouhar, courtesy the artist | `slow pull-back from the wall to the visitors, hold` |
+
+On-screen (shot 3 only): Six women · Iranian modern art
+Optional small labels in CapCut, one per shot 2 to 7: the artist's name only, same font as the name card.
+Music: one slow track from start to end, soft santur over a low drone, fade out on the last second.
+Grade: keep each work's own colour; lift blacks slightly so the six shots sit together.
+
+**Caption:**
+Six women, one century.
+1. Iran Darroudi (1936–2021): the light of the desert at dawn.
+2. Leyly Matine-Daftary (1937–2007): quiet still lifes, teapots and persimmons.
+3. Farideh Lashai (1944–2013): paintings that move, light over canvas and Goya's prints.
+4. Shirazeh Houshiary (b. 1955): two Persian words, written until they turn into breath.
+5. Shirin Neshat (b. 1957): poetry written on photographs of faces.
+6. Parastou Forouhar (b. 1962): beautiful butterflies. Look closer.
+Which one would you hang at home? Tell me in the comments.
+Day 21 of 30 · Masters of Modern Iranian Art. Next week: exile, the market and the world, starting with Bahman Mohasses.
+© the artists and their estates · images courtesy Christie's, LACMA, irandarroudi.com and the artist.
+#iranianart #womenartists #modernart
+
+**Voiceover (Shadi records, ~30 s, one line per shot; first line names the subject):**
+1. Six women changed Iranian modern art.
+2. Iran Darroudi painted the light of the desert at dawn.
+3. Leyly Matine-Daftary painted the quiet things: teapots, plants, persimmons.
+4. Farideh Lashai made paintings that move.
+5. Shirazeh Houshiary writes two Persian words until they turn into breath.
+6. Shirin Neshat writes poetry on photographs of faces.
+7. Parastou Forouhar makes butterflies that hide something else.
+8. Six women, one century. Which one would you hang at home?
