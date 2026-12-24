@@ -945,3 +945,46 @@ Day 21 of 30 · Masters of Modern Iranian Art. Next week: exile, the market and 
 6. Shirin Neshat writes poetry on photographs of faces.
 7. Parastou Forouhar makes butterflies that hide something else.
 8. Six women, one century. Which one would you hang at home?
+
+### Day 22 · Bahman Mohasses (estate: camera and light motion only)
+
+Facts checked 24 Dec 2026: The Met collection page 904106 (*Minotauro Morente*), Wikipedia (sourced to TMoCA's 2006 catalogue, the artist's website, BBC Persian, The Guardian, The New York Times), Christie's lot archive.
+Notes: born 1 March 1931 in Rasht, died 28 July 2010 in Rome. Apprenticed at 14 to the painter Habib Mohammadi. In Tehran he joined Jalil Ziapour's Fighting Rooster society (The Met). Went to Rome in 1954 to study at the Accademia di Belle Arti, back in Iran in 1964, settled in Rome for good in 1968 (The Met). Showed at the Venice, São Paulo and Tehran biennials. After 1979 some of his public works in Iran were destroyed or damaged, and he destroyed all his remaining works in Iran (his website, via Wikipedia). Sources say he destroyed "many" of his works, so we say "many", not "most". Documentary *Fifi Howls from Happiness*, Mitra Farahani, 2013. The Met bought *Minotauro Morente* (1966) in 2024 with the Art Jameel Fund; its label reads his minotaurs as "avatars for the artist". Highest Christie's results found: *Untitled*, late 1960s, GBP 252,000, London, 31 October 2024; *Untitled*, 1966, USD 257,000, Dubai, 21 October 2014. We keep his private life out of the voiceover and stay with the work and the facts the museum gives.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the minotaur's head, *Untitled*, 1966, oil on canvas, 70 x 100 cm · art/images/mohasses/01-untitled-1966-dubai-2014.jpg · christies.com/en/lot/lot-5828023 · © Estate of Bahman Mohasses, image courtesy Christie's | `extreme slow push-in on the head in the dark, nothing moves` |
+| 2 | The same work, full frame | `slow lateral slide along the green body, dim light` |
+| 3 | *Minotauro Morente* (Dying Minotaur), 1966, oil on canvas, 106 x 150.5 cm · art/images/mohasses/00-minotauro-morente-1966-met-904106.jpg · metmuseum.org/art/collection/search/904106 · The Met, Art Jameel Fund, 2024 | `very slow push-in, soft museum light` |
+| 4 | *Untitled*, 1970, oil on canvas · art/images/mohasses/07-untitled-1970.jpg · christies.com/en/lot/lot-6192317 · image courtesy Christie's | `slow tilt up from the green ground to the blue sky` |
+| 5 | *Untitled*, late 1960s, oil on canvas, 85.5 x 121.3 cm · art/images/mohasses/02-untitled-late-1960s-london-2024.jpg · christies.com/en/lot/lot-6504983 · image courtesy Christie's | `slow lateral slide across the figure to the red shapes` |
+| 6 | *Untitled*, 1974, oil on canvas · art/images/mohasses/03-untitled-1974.jpg · christies.com/en/lot/lot-5875520 · image courtesy Christie's | `slow tilt up along the seated figure, soft light` |
+| 7 | *Still Life*, 1969, oil on canvas · art/images/mohasses/08-still-life-1969.jpg · christies.com/en/lot/lot-6230372 · image courtesy Christie's | `slow drift across the pomegranates, soft window light` |
+| 8 | *Untitled*, 1966, red ground, oil on canvas, 84 x 63 cm · art/images/mohasses/04-untitled-1966-dubai-2016.jpg · christies.com/en/lot/lot-5977092 · image courtesy Christie's | `slow pull-back from the figure on red, hold` |
+
+Downloaded: all 8 shots. Spares: *Tiresia did not know much about the future*, 1976 triptych (05-tiresia-1976.jpg, 512 px, lot 4972488) and *Young Boy and Bird*, 1966 (06-young-boy-and-bird-1966.jpg, lot 4972487). The Met file is 600 px: upscale in Higgsfield, never change the work.
+Optional, save by hand (Wikimedia blocked the download today): photo of Bahman Mohasses, before 1979, public domain in Iran (PD-Iran), commons.wikimedia.org/wiki/File:Bahman_Mohasses.jpg. If saved, it can replace shot 2 and carry the name card.
+On-screen (shot 3 only): Bahman Mohasses · 1931–2010
+Music: a low cello line, slow and dark, almost still.
+Grade: deep greens, greys and one red, taken from the paintings.
+
+**Caption:**
+He destroyed many of his own paintings. The ones that survived are now in the Met.
+Bahman Mohasses (1931–2010) was born in Rasht. He learned to paint at fourteen, and in Tehran he joined the Fighting Rooster circle of young painters and poets.
+In 1954 he went to Rome to study at the Accademia di Belle Arti. He came back to Iran in 1964, then settled in Rome for good in 1968. He showed at the Venice, São Paulo and Tehran biennials, and he also translated Pirandello and Ionesco and directed plays.
+He painted minotaurs and strange, heavy bodies alone in empty landscapes. The Met calls his minotaurs avatars for the artist himself.
+After 1979 some of his public works in Iran were destroyed, and he destroyed the rest of his works there. He died in Rome in July 2010. The film Fifi Howls from Happiness (2013) tells his story in his own words.
+In 2024 The Met acquired his Minotauro Morente (1966) through the Art Jameel Fund. At Christie's Dubai in 2014 one of his 1966 paintings sold for USD 257,000.
+Day 22 of 30 · Masters of Modern Iranian Art. Tomorrow: Manouchehr Yektai.
+© Estate of Bahman Mohasses · images courtesy The Met and Christie's.
+#iranianart #bahmanmohasses #modernart
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names him):**
+1. Bahman Mohasses destroyed many of his own paintings.
+2. He was born in Rasht in 1931, and learned to paint at fourteen.
+3. In Tehran he joined the Fighting Rooster circle of young painters and poets.
+4. In 1954 he went to Rome to study at the Academy of Fine Arts.
+5. He painted minotaurs and strange bodies, alone in empty landscapes.
+6. After 1979 he destroyed the works he still had in Iran.
+7. He died in Rome in 2010.
+8. In 2024 the Met acquired his Dying Minotaur.

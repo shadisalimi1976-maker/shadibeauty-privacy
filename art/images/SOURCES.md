@@ -231,3 +231,18 @@ No free photograph of the artist found (Commons search, 19 Dec).
 | forouhar/00-portrait-forouhar-2025.jpg | Portrait at Museum Gunzenhauser, 2025 | https://commons.wikimedia.org/wiki/File:Parastou_Forouhar,_Museum_Gunzenhauser.jpg | Photo: Medea7, CC0 | to save by hand (Wikimedia 429) |
 
 The artist's site lists more images through its WordPress media search: parastou-forouhar.de/wp-json/wp/v2/media?search=<word>.
+
+## Bahman Mohasses (1931–2010) · Day 22 · © Estate of Bahman Mohasses
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| mohasses/00-minotauro-morente-1966-met-904106.jpg | Minotauro Morente, 1966 | https://www.metmuseum.org/art/collection/search/904106 | The Met, Art Jameel Fund, 2024 | downloaded (600 x 431) |
+| mohasses/01-untitled-1966-dubai-2014.jpg | Untitled, 1966, USD 257,000 (Dubai, 21 Oct 2014) | https://www.christies.com/en/lot/lot-5828023 | Image courtesy Christie's | downloaded (3200 x 2235) |
+| mohasses/02-untitled-late-1960s-london-2024.jpg | Untitled, late 1960s, GBP 252,000 (London, 31 Oct 2024) | https://www.christies.com/en/lot/lot-6504983 | Image courtesy Christie's | downloaded (3200 x 2243) |
+| mohasses/03-untitled-1974.jpg | Untitled, 1974, USD 173,000 (Dubai, 18 Mar 2015) | https://www.christies.com/en/lot/lot-5875520 | Image courtesy Christie's | downloaded (1997 x 3200) |
+| mohasses/04-untitled-1966-dubai-2016.jpg | Untitled, 1966, USD 161,000 (Dubai, 16 Mar 2016) | https://www.christies.com/en/lot/lot-5977092 | Image courtesy Christie's | downloaded (2363 x 3200) |
+| mohasses/05-tiresia-1976.jpg | Tiresia did not know much about the future, 1976 (spare) | https://www.christies.com/en/lot/lot-4972488 | Image courtesy Christie's | downloaded (512 x 243) |
+| mohasses/06-young-boy-and-bird-1966.jpg | Young Boy and Bird, 1966 (spare) | https://www.christies.com/en/lot/lot-4972487 | Image courtesy Christie's | downloaded (512 x 1479) |
+| mohasses/07-untitled-1970.jpg | Untitled, 1970 | https://www.christies.com/en/lot/lot-6192317 | Image courtesy Christie's | downloaded (3200 x 2281) |
+| mohasses/08-still-life-1969.jpg | Still Life, 1969 | https://www.christies.com/en/lot/lot-6230372 | Image courtesy Christie's | downloaded (3200 x 2304) |
+| mohasses/09-portrait-mohasses-pre-1979.jpg | Photo of the artist, before 1979 | https://commons.wikimedia.org/wiki/File:Bahman_Mohasses.jpg | Public domain in Iran (PD-Iran), author unknown | to save by hand (Wikimedia 429) |
