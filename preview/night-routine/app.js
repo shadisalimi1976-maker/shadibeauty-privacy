@@ -5,6 +5,47 @@ const fa = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wide = () => innerWidth > 820;
 
+/* ---------- products and packages (prices in toman, shop list 3 Dey 1405) ---------- */
+const P = {
+  cleanser: { fa: 'فوم', name: 'Isov Complex AC Bubble Cleanser', size: '۱۵۰ میل', price: 10700000, h: 84, w: 408, H: 1500, how: 'روی پوست خیس، دایره‌ای ماساژ بده و با آب ولرم بشور.', mix: 'عصاره سنتلا، روغن برگ درخت چای، پانتنول، آلانتوئین', pump: '۲ تا ۳ پمپ برای کل صورت کافی است.' },
+  tea: { fa: 'شوینده', name: 'Derma Factory Tea Tree 59% Cleanser', size: '۱۵۰ میل', price: 4300000, h: 86, w: 367, H: 1323, how: 'مقدار کمی روی پوست خیس، دایره‌ای ماساژ بده و با آب ولرم بشور.', mix: '۵۹٪ عصاره درخت چای، ۱٪ پانتنول و ۰٫۵٪ سالیسیلیک اسید', pump: 'مقدار کمی برای کل صورت کافی است.', sal: 'شوینده' },
+  toner: { fa: 'تونر', name: 'Isov Skin Hydration TC Toner', size: '۲۰۰ میل', price: 10700000, h: 100, w: 368, H: 1500, how: '۱ تا ۲ پمپ، صبح و شب، روی پوست تمیز.', mix: 'نیاسینامید، سدیم هیالورونات، آلانتوئین و کمی سالیسیلیک اسید', skin: 'مخصوصاً پوست چرب، مختلط و مستعد جوش', sal: 'تونر' },
+  cica: { fa: 'تونر سیکا', name: 'Derma Factory Cica 90% Water Essence', size: '۱۵۰ میل', price: 4300000, h: 78, w: 430, H: 1273, how: 'بعد از شستن آرام پَت بزن. اگر پوستت خیلی خشک است، چند لایه نازک بزن.', mix: '۹۰٪ عصاره سیکا (سنتلا) و مادکاسوساید', skin: 'پوست حساس و زبر' },
+  retinal: { fa: 'رتینال', name: 'Celimax Retinal Shot Tightening Booster', size: '۱۵ میل', price: 7200000, h: 74, w: 321, H: 1500 },
+  cream: { fa: 'کرم', name: 'Isov Centella TC Cream', size: '۳۰ میل', price: 7500000, h: 66, w: 433, H: 1471, last: 'کرم سنتلا', how: 'به اندازه لازم بردار و آرام ماساژ بده تا جذب شود.', mix: 'سنتلا، پانتنول، نیاسینامید، سدیم هیالورونات و کمی سالیسیلیک اسید', sal: 'کرم' },
+  panth: { fa: 'سرا-پانتنول', name: 'Derma Factory Cera-Panthenol 11% Intensive Ampoule', size: '۳۰ میل', price: 3800000, h: 68, w: 291, H: 1324, last: 'آمپول سرا-پانتنول', how: 'با دست تمیز، آرام روی پوست پخش کن.', mix: '۱۰٪ پانتنول و ۱٪ سرامید. عطر دارد.' }
+};
+const PACK = { vip: { fa: 'VIP', items: ['cleanser', 'toner', 'retinal', 'cream'] }, eco: { fa: 'اقتصادی', items: ['tea', 'cica', 'retinal', 'cream'] } };
+let pack = 'vip', swap = false; const off = new Set();
+const money = n => String(n).replace(/\B(?=(\d{3})+$)/g, '٬').replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+const set = () => PACK[pack].items.map(k => k === 'cream' && swap ? 'panth' : k);
+const total = ks => ks.reduce((s, k) => s + P[k].price, 0);
+const pic = (k, lazy) => `<img src="img/${k}.webp" width="${P[k].w}" height="${P[k].H}" alt="${P[k].name}"${lazy ? ' loading="lazy"' : ''}>`;
+const HREF = ['#cleanse', '#tone', '#retinal', '#cream'];
+function put(sec, k) {
+  const s = document.querySelector(sec), p = P[k], im = s.querySelector('.prod');
+  if (!im.src.endsWith(`/${k}.webp`)) { im.width = p.w; im.height = p.H; im.src = `img/${k}.webp`; im.alt = p.name; }
+  for (const d of s.querySelectorAll('[data-f]')) {
+    const f = d.dataset.f; if (f === 'name') d.innerHTML = `<bdi>${p.name}</bdi>، ${p.size}`; else d.textContent = f === 'price' ? money(p.price) + ' تومان' : p[f];
+  }
+}
+function drawPack() {
+  const ks = set();
+  $('shelf').innerHTML = ks.map((k, i) => `<a class="it" href="${HREF[i]}" style="height:${P[k].h}%;--m:url(img/${k}.webp)"><i></i>${pic(k)}<span class="cost">${money(P[k].price)}<small>تومان</small></span></a>`).join('');
+  put('.cleanse', ks[0]); put('.tone', ks[1]); put('.cream-s', ks[3]);
+  $('limePrice').textContent = money(P.retinal.price); $('lastName').textContent = P[ks[3]].last;
+  const s = ks.map(k => P[k].sal).filter(Boolean); $('sal').textContent = s.join(' و ') + ' این روتین'; $('sal').nextSibling.textContent = s.length > 1 ? ' کمی سالیسیلیک اسید دارند و کنار رتینال ممکن است پوستت را خشک یا تحریک کنند. آهسته‌تر شروع کن یا از پزشک پوستت بپرس.' : ' کمی سالیسیلیک اسید دارد و کنار رتینال ممکن است پوستت را خشک یا تحریک کند. آهسته‌تر شروع کن یا از پزشک پوستت بپرس.';
+  document.querySelector('.alt').hidden = pack !== 'eco';
+  $('altSay').textContent = swap ? 'الان آمپول سرا-پانتنول جای کرم سنتلا نشسته است.' : 'اگر کرم سنتلا الان در بودجه‌ات نیست، آمپول سرا-پانتنول درما فکتوری را جایش بگذار.';
+  $('alt').textContent = swap ? `برگرداندن کرم سنتلا، ${money(P.cream.price)}` : `سرا-پانتنول، ${money(P.panth.price)} تومان`;
+  document.querySelectorAll('.pkname').forEach(e => e.textContent = PACK[pack].fa);
+  document.querySelectorAll('.packs').forEach(e => { if (!e.children.length) e.innerHTML = Object.keys(PACK).map(p => `<button data-p="${p}"><b>پکیج ${PACK[p].fa}</b><span></span></button>`).join('');
+    for (const b of e.children) { const p = b.dataset.p; b.setAttribute('aria-pressed', p === pack); b.lastChild.textContent = money(total(p === pack ? ks : PACK[p].items)) + ' تومان'; } });
+}
+function choose(p, s) { pack = p; swap = p === 'eco' && s; drawPack(); order(); washAgain(); scenes.forEach(x => { x.made = false; x.size(); }); }
+document.addEventListener('click', e => { const b = e.target.closest('.packs button'); if (b && b.dataset.p !== pack) { off.clear(); choose(b.dataset.p, false); } });
+$('alt').onclick = () => choose('eco', !swap);
+
 /* ---------- one lamp for the whole page ---------- */
 let light = -.56; const scenes = [];
 function setLight(v) { light = v; root.style.setProperty('--L', v.toFixed(3)); scenes.forEach(s => s.wake()); }
@@ -27,7 +68,7 @@ float cell(vec2 p){vec2 i=floor(p),f=fract(p);float d=1.;
     d=min(d,length(g+.5+.36*vec2(sin(h*40.),cos(h*70.))-f)/(.45+.75*h));}return d;}
 #ifdef CREAM
 float H(vec2 p){float d=9.,off=0.,w=.1;
-  for(int i=0;i<${N - 1};i++){if(i>=C-1)break;vec2 a=P[i].xy,b=P[i+1].xy,v=b-a,q=p-a;
+  for(int i=0;i<${N - 1};i++){if(i>=C-1)break;if(min(P[i].z,P[i+1].z)<=.0005)continue;vec2 a=P[i].xy,b=P[i+1].xy,v=b-a,q=p-a;
     float t=clamp(dot(q,v)/max(dot(v,v),1e-6),0.,1.),r=mix(P[i].z,P[i+1].z,t),l=length(q-v*t)-r;
     if(l<d){d=l;w=r;off=(v.x*q.y-v.y*q.x)/max(length(v),1e-5);}}
   if(d>0.)return -d; float e=min(-d/w,1.);
@@ -67,6 +108,9 @@ void main(){vec2 p=vec2(gl_FragCoord.x,S.y-gl_FragCoord.y)/S.y;float px=1./S.y;
 #ifdef CREAM
   sc=vec3(.05,.42,.35);sa=sh*.24;
 #endif
+#ifdef LIME
+  sc=vec3(.35,.40,.18);sa=sh*.30;
+#endif
   float a=smoothstep(-px*1.6,px*.6,h);
   float e=px*2.;vec3 n=normalize(vec3(max(h,0.)-max(H(p+vec2(e,0)),0.),max(h,0.)-max(H(p+vec2(0,e)),0.),e));
   vec3 l=normalize(vec3(l2,.75));float df=dot(n,l),sp=max(dot(reflect(-l,n),vec3(0,0,1)),0.);vec3 c;
@@ -88,7 +132,12 @@ void main(){vec2 p=vec2(gl_FragCoord.x,S.y-gl_FragCoord.y)/S.y;float px=1./S.y;
 #ifdef CREAM
   c=mix(vec3(.72,.88,.84),vec3(1.,1.,.99),smoothstep(-.35,.75,df))+pow(sp,40.)*.18;
 #endif
+#ifdef LIME
+  c=mix(vec3(.80,.86,.30),vec3(.955,.985,.66),smoothstep(-.45,.8,df))+pow(sp,34.)*.22;
+#endif
   vec4 o=vec4(sc*sa,sa);o=vec4(c*a,a)+o*(1.-a);gl_FragColor=o;}`;
+
+drawPack();
 
 class Liquid {
   constructor(id, kind, layout) {
@@ -148,10 +197,10 @@ const mound = (x, y, k, list) => list.map(([dx, dy, r]) => ({ x: x + dx * k, y: 
 
 /* hero: foam resting on the ledge between the bottles */
 new Liquid('heroFoam', 'FOAM', s => {
-  const a = box(s, document.querySelector('.hero .cleanser img')), c = box(s, document.querySelector('.hero .cream img')), k = a.w;
+  const a = box(s, document.querySelector('.hero .it:first-child img')), c = box(s, document.querySelector('.hero .it:last-child img')), k = Math.min(a.w, .15) * (wide() ? .78 : .62), up = k * .12;
   return [
-    ...mound(a.x + a.w * .02, a.y + a.h, k, [[.92, .0, .17], [1.12, -.06, .2], [1.34, .03, .14], [1.02, .1, .13], [.76, .07, .1], [.0, .04, .13], [-.16, -.02, .16]]),
-    ...mound(c.x + c.w * 1.0, c.y + c.h, k, [[.0, -.03, .17], [.24, -.08, .23], [.5, .0, .17], [.7, .06, .1], [.3, .09, .14]])
+    ...mound(a.x + a.w - k, a.y + a.h - up, k, [[.92, .0, .17], [1.12, -.06, .2], [1.34, .03, .14], [1.02, .1, .13], [.76, .07, .1], [.0, .04, .13], [-.16, -.02, .16]]),
+    ...mound(c.x + c.w * 1.0, c.y + c.h - up, k, [[.0, -.03, .17], [.24, -.08, .23], [.5, .0, .17], [.7, .06, .1], [.3, .09, .14]])
   ];
 });
 
@@ -163,20 +212,24 @@ const FOAM = [
   [[-.62, -.5, .24], [-1.02, -.24, .25], [.48, -.42, .22], [.92, -.2, .24], [.15, .06, .2], [-.36, .16, .19], [1.25, .05, .14], [.66, .2, .14]],
   [[-.5, -.84, .2], [-.86, -.66, .22], [.72, -.6, .25], [1.18, -.14, .22], [-1.36, -.02, .2], [-.76, .42, .13], [.4, -.76, .15], [-.33, .3, .11]]
 ];
-const pumpFoam = (s, i, now) => { const b = box(s, document.querySelector('.cleanse .prod')); return FOAM[i].map(([x, y, r], j) => ({ x: b.x + b.w * (.5 + x), y: b.y + b.h + b.w * (y - .04), r: now ? r * b.w : 0, to: r * b.w, at: performance.now() + (now ? 0 : j * 60) })); };
+const pumpFoam = (s, i, now) => { const b = box(s, document.querySelector('.cleanse .prod')); b.x += b.w / 2 - b.h * .136; b.w = b.h * .272; return FOAM[i].map(([x, y, r], j) => ({ x: b.x + b.w * (.5 + x), y: b.y + b.h + b.w * (y - .04), r: now ? r * b.w : 0, to: r * b.w, at: performance.now() + (now ? 0 : j * 60) })); };
 const foam = new Liquid('foam', 'FOAM', s => FOAM.slice(0, pumps + 1).flatMap((_, i) => pumpFoam(s, i, true)));
 $('pump').onclick = () => {
   if (pumps === 3) { pumps = 0; foam.b.forEach((b, i) => { if (i >= FOAM[0].length) { b.to = 0; b.at = 0; } }); setTimeout(() => { if (!pumps) foam.b.length = FOAM[0].length; }, 700); }
   else { foam.b.length = Math.min(foam.b.length, FOAM.slice(0, pumps + 1).flat().length); pumps++; if (foam.made) foam.b.push(...pumpFoam(foam, pumps, false)); }
   foam.wake(1500);
-  $('pumpSay').textContent = ['۲ تا ۳ پمپ برای کل صورت کافی است.', 'یکی. از گونه‌ها شروع کن و دور چشم نبر.', 'دو تا. برای بیشتر شب‌ها همین کافی است.', 'سه تا. دیگر نه؛ حالا ماساژ بده و بشور.'][pumps];
-  $('pump').textContent = pumps === 3 ? 'بشور و از اول' : 'پمپ بزن';
+  pumpSay();
 };
+function pumpSay() {
+  $('pumpSay').textContent = [P[set()[0]].pump, 'یکی. از گونه‌ها شروع کن و دور چشم نبر.', 'دو تا. برای بیشتر شب‌ها همین کافی است.', 'سه تا. دیگر نه؛ حالا ماساژ بده و بشور.'][pumps];
+  $('pump').textContent = pumps === 3 ? 'بشور و از اول' : 'پمپ بزن';
+}
+function washAgain() { pumps = 0; pumpSay(); }
 
 /* toner: pat the drops until the skin drinks them */
 const drops = new Liquid('drops', 'GEL', s => {
   const b = box(s, document.querySelector('.tone .prod')), k = wide() ? b.h : b.h * 1.0;
-  const m = wide() ? [[-.17, .17, .135], [.19, .74, .24], [-.34, .87, .065], [.42, .1, .07], [-.13, 1.01, .05]] : [[-.02, .1, .15], [.12, .86, .175], [-.12, .62, .07], [.3, .06, .06], [-.09, 1.01, .05]];
+  const m = wide() ? [[-.17, .17, .135], [.19, .74, .24], [-.34, .87, .065], [.42, .1, .07], [-.13, 1.01, .05]] : [[-.02, .1, .15], [.12, .86, .175], [-.12, .62, .07], [.25, -.035, .035], [-.09, 1.01, .05]];
   const old = s.b; return m.map(([x, y, r], i) => { const R = old[i] && old[i].to === 0 ? 0 : r * k; return { x: b.x + b.w * .5 + x * k, y: b.y + y * b.h, r: R, to: R, full: r * k }; });
 });
 function pat(i) {
@@ -202,17 +255,55 @@ const first = s => {
 };
 const cream = new Liquid('spread', 'CREAM', first);
 let stroke = false;
-$('spread').addEventListener('pointerdown', e => { if (e.button) return; stroke = true; cream.b = []; $('spread').setPointerCapture(e.pointerId); draw(e); });
+/* the tube travels with the cream: tip on the stroke while it moves, then home */
+const tubeBox = document.querySelector('.tube'), tube = tubeBox.firstElementChild, T = { x: 0, y: 0, r: -13, s: 1, raf: 0, tip: null };
+function tubeStep() {
+  let g = { x: 0, y: 0, r: -13, s: 1 };
+  if (T.tip) {
+    const c = cream.cv.getBoundingClientRect(), b = tubeBox.getBoundingClientRect();
+    g = { x: c.left + T.tip.x * c.height - (b.left + b.width / 2), y: c.top + T.tip.y * c.height - b.bottom, s: .62 }; g.r = Math.max(-46, Math.min(34, -14 + (g.x - T.x) * .22));
+  }
+  const e = T.tip ? .3 : .09; let d = 0;
+  for (const k in g) { const m = g[k] - T[k]; T[k] += m * e; d += Math.abs(m); }
+  tube.style.transform = `translate(${T.x.toFixed(1)}px,${T.y.toFixed(1)}px) rotate(${T.r.toFixed(2)}deg) scale(${T.s.toFixed(3)})`;
+  T.raf = T.tip || d > .3 ? requestAnimationFrame(tubeStep) : 0;
+}
+const follow = p => { T.tip = p; if (!T.raf && !still) T.raf = requestAnimationFrame(tubeStep); };
+let show = 0;
+function replay() {
+  cancelAnimationFrame(show); if (still || !cream.made) { cream.b = first(cream); cream.wake(); return; }
+  const all = first(cream); let t0 = 0; cream.b = [];
+  const run = t => { t0 = t0 || t; const q = Math.min((t - t0 - 450) / 1900, 1), n = Math.max(0, Math.ceil((q * q * (3 - 2 * q)) * all.length)); follow(all[Math.max(0, n - 1)]); if (q > 0) { cream.b = all.slice(0, n); cream.wake(); } if (q < 1) show = requestAnimationFrame(run); else follow(null); };
+  show = requestAnimationFrame(run);
+}
+let shown = false;
+const so = new IntersectionObserver(x => { if (x[0].isIntersecting && !shown) { shown = true; replay(); } }, { threshold: .6 }); so.observe(tubeBox);
+$('spread').addEventListener('pointerdown', e => { if (e.button) return; stroke = true; cancelAnimationFrame(show); shown = true; cream.b = []; $('spread').setPointerCapture(e.pointerId); draw(e); });
 $('spread').addEventListener('pointermove', e => stroke && draw(e));
-for (const t of ['pointerup', 'pointercancel']) $('spread').addEventListener(t, () => { stroke = false; if (cream.b.length < 4) { cream.b = first(cream); cream.wake(); } });
+for (const t of ['pointerup', 'pointercancel']) $('spread').addEventListener(t, () => { if (!stroke) return; stroke = false; follow(null); if (cream.b.length < 4) { cream.b = first(cream); cream.wake(); } });
 function draw(e) {
   const r = $('spread').getBoundingClientRect(), x = (e.clientX - r.left) / r.height, y = (e.clientY - r.top) / r.height, b = cream.b, l = b[b.length - 1], z = wide() ? .085 : cream.w * .10;
   if (l && Math.hypot(l.x - x, l.y - y) < z * .3) return;
   const q = l ? { x: l.x + (x - l.x) * .7, y: l.y + (y - l.y) * .7 } : { x, y };
   b.push({ ...q, r: z }); if (b.length > N) b.shift();
-  b.forEach((p, i) => p.r = z * (.42 + .62 * (1 - i / b.length) ** .7)); cream.wake();
+  follow(q); b.forEach((p, i) => p.r = z * (.42 + .62 * (1 - i / b.length) ** .7)); cream.wake();
 }
-$('again').onclick = () => { cream.b = first(cream); cream.wake(); };
+$('again').onclick = replay;
+
+/* celimax: squeeze a dab out of the nozzle */
+let squeezes = 0;
+const limeTube = document.querySelector('.stage .prod');
+const smear = s => { const p = []; for (let i = 0; i < 20; i++) { const t = i / 19; p.push({ x: s.w * (.27 + .47 * t + .03 * Math.sin(t * 3)), y: .60 - .40 * t * t - .05 * t, r: .105 * (1 - t) ** .75 * Math.min(1, .8 + t * 2) + .006 }); } p.push({ x: 0, y: 0, r: 0 }); return p; };
+const DAB = [[[0, .012, .017], [-.012, .03, .021], [.012, .04, .021], [.0, .05, .015]], Array.from({ length: 14 }, (_, i) => { const t = i / 13, w = t * 9.5, R = .05 * (1 - t * .85); return [Math.cos(w + 2.6) * R, .058 + Math.sin(w + 2.6) * R * .5 - t * .02, .027 - .008 * t]; })];
+const dab = (s, i, now) => { const c = s.cv.getBoundingClientRect(), x = (limeTube.offsetLeft + limeTube.offsetWidth / 2) / c.height, y = (limeTube.offsetTop + limeTube.offsetHeight) / c.height; return DAB[i].map(([a, b, r], j) => ({ x: x + a, y: y + b, r: now ? r : 0, to: r, at: performance.now() + (now ? 0 : 90 + j * 55) })); };
+const lime = new Liquid('lime', 'CREAM\n#define LIME', s => [...smear(s), ...DAB.slice(0, squeezes).flatMap((_, i) => dab(s, i, true))]);
+$('squeeze').onclick = () => {
+  if (squeezes === 2) { squeezes = 0; lime.b = smear(lime); }
+  else { lime.b.push(...dab(lime, squeezes, false)); squeezes++; if (!still) limeTube.animate([{ transform: 'none' }, { transform: 'scale(.9,1.012)' }, { transform: 'none' }], { duration: 520, easing: 'ease-out' }); }
+  lime.wake(1600);
+  $('squeezeSay').textContent = ['یک فشار کوچک کافی است.', 'همین. حدود ۲ میلی‌متر برای شروع بس است.', 'این دیگر زیاد است؛ برای شروع همان یک فشار کوچک.'][squeezes];
+  $('squeeze').textContent = squeezes === 2 ? 'پاک کن' : 'فشار بده';
+};
 
 /* ---------- retinal planner: weeks 1-2 alternate nights, then nightly ---------- */
 let night = 1, calm = false;
@@ -232,20 +323,19 @@ $('calm').onclick = () => { calm = !calm; plan(); };
 plan();
 
 /* ---------- order message ---------- */
-const items = [
-  { k: 'cleanser', fa: 'فوم', name: 'Isov Complex AC Bubble Cleanser', h: 72, w: 408, H: 1500 },
-  { k: 'toner', fa: 'تونر', name: 'Isov Skin Hydration TC Toner', h: 84, w: 368, H: 1500 },
-  { k: 'retinal', fa: 'رتینال', name: 'Celimax Retinal Shot Tightening Booster', h: 64, w: 321, H: 1500 },
-  { k: 'cream', fa: 'کرم', name: 'Isov Centella TC Cream', h: 57, w: 433, H: 1471 }];
-const chosen = new Set(items.map(i => i.k));
-$('pick').innerHTML = items.map(i => `<button data-k="${i.k}" aria-label="${i.fa}، ${i.name}"><span class="tick">${i.fa}</span><span class="it" style="--h:calc(clamp(270px,46vw,470px)*${i.h / 100});--m:url(img/${i.k}.webp)"><i></i><img src="img/${i.k}.webp" width="${i.w}" height="${i.H}" alt="" loading="lazy"></span></button>`).join('');
 function order() {
-  for (const b of $('pick').children) b.setAttribute('aria-pressed', chosen.has(b.dataset.k));
-  const l = items.filter(i => chosen.has(i.k));
-  $('msg').textContent = l.length ? `سلام شادی جان، قیمت و موجودی ${l.length === 4 ? 'کل روتین شب' : l.length === 1 ? 'این محصول' : 'این محصولات'} را می‌خواهم:\n${l.map(i => `${i.fa}: \u2066${i.name}\u2069`).join('\n')}` : 'هنوز محصولی انتخاب نکرده‌ای.';
+  const ks = set(), show = pack === 'eco' ? [...ks.slice(0, 3), 'cream', 'panth'] : ks;
+  const live = k => ks.includes(k) && !off.has(ks.indexOf(k)), l = ks.filter(live);
+  $('pick').style.setProperty('--n', show.length);
+  $('pick').innerHTML = show.map(k => `<button data-k="${k}" aria-pressed="${live(k)}" aria-label="${P[k].fa}، ${P[k].name}، ${money(P[k].price)} تومان"><span class="tick">${P[k].fa}<small>${money(P[k].price)}</small></span><span class="it" style="--h:calc(clamp(270px,46vw,470px)*${P[k].h * .0082});--m:url(img/${k}.webp)"><i></i>${pic(k, true)}</span></button>`).join('');
+  $('msg').textContent = l.length ? `سلام شادی جان، ${l.length === 4 ? `پکیج ${PACK[pack].fa} را می‌خواهم` : `از پکیج ${PACK[pack].fa} این‌ها را می‌خواهم`}:\n${l.map(k => `${P[k].fa}: \u2066${P[k].name}\u2069، ${money(P[k].price)}`).join('\n')}\nجمع: ${money(total(l))} تومان` : 'هنوز محصولی انتخاب نکرده‌ای.';
   $('copy').disabled = !l.length; $('copy').style.opacity = l.length ? 1 : .5; $('copySay').textContent = '';
 }
-$('pick').onclick = e => { const b = e.target.closest('button'); if (!b) return; const k = b.dataset.k; chosen.has(k) ? chosen.delete(k) : chosen.add(k); order(); };
+$('pick').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return; const k = b.dataset.k, i = set().indexOf(k);
+  if (i < 0) { off.delete(3); choose('eco', !swap); } else { off.has(i) ? off.delete(i) : off.add(i); order(); }
+  $('pick').querySelector(`[data-k="${k}"]`).focus({ preventScroll: true });
+};
 $('copy').onclick = async () => {
   try { await navigator.clipboard.writeText($('msg').textContent); $('copySay').textContent = 'کپی شد. حالا اینستاگرام را باز کن و در دایرکت بچسبان.'; }
   catch { getSelection().selectAllChildren($('msg')); $('copySay').textContent = 'متن انتخاب شد؛ نگهش دار و کپی را بزن.'; }
