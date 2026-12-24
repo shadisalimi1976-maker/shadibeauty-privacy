@@ -441,7 +441,7 @@ Notes: birth year is 1938 in Wikipedia and Christie's recent catalogues (older c
 |---|---|---|
 | 1 | Macro of the dove and the gold halo in *My Blue Heaven*, 1972 · art/images/tabrizi/01-my-blue-heaven-1972.jpg · greyartmuseum.nyu.edu/collection?artist=sadegh-tabrizi · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.120 | `extreme slow push-in on the white dove and gold halo, a soft line of light slides across the gold, nothing else moves` |
 | 2 | *My Blue Heaven*, the lovers, full screen inside the round painting · same source | `slow dolly back from the two faces, gentle parallax, cool blue light` |
-| 3 | Portrait photo of Tabrizi, undated · Mehr News photo used by Tehran Times: media.mehrnews.com/d/2018/01/31/4/2703972.jpg (page: tehrantimes.com/news/420884) · credit "Photo: Mehr News Agency" | `very slow push-in, soft film grain, no change to the face` |
+| 3 | Portrait photo of Tabrizi, undated · Mehr News photo used by Tehran Times: media.mehrnews.com/d/2018/01/31/4/2703972.jpg (page: tehrantimes.com/news/420884) · credit "Photo: Mehr News Agency" · art/images/tabrizi/00-portrait-tabrizi.jpg (downloaded) | `very slow push-in, soft film grain, no change to the face` |
 | 4 | Macro of the two horses' heads in *Riders*, 1972 · art/images/tabrizi/02-riders-1972.jpg · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.119 | `slow lateral slide from the white horse to the black horse, warm light passes over the painted dots` |
 | 5 | *Riders*, the two riders full screen | `slow vertical pan from the crowns down to the horses' hooves, light glows on the red and turquoise robes` |
 | 6 | *Untitled (The Horses of Cypress Battle)*, 1965, ink and gouache on parchment · christies.com/en/lot/lot-6024947 · image courtesy Christie's (save from the lot page) | `slow drift right across the parchment, low raking light, nothing else moves` |
@@ -486,14 +486,14 @@ Notes: the British Museum gives a BA from the College of Decorative Arts in 1965
 |---|---|---|
 | 1 | Macro of the silver figure with the round gold head, top centre of *Untitled*, 1962–64 · art/images/arabshahi/01-untitled-1962-64-met-817407.jpg · metmuseum.org/art/collection/search/817407 · The Met, Gift of the heirs of Eric and Sheila Azari, 2020 | `extreme slow push-in on the silver figure, a thin line of light slides down the metallic paint, nothing else moves` |
 | 2 | The same work, full screen | `slow vertical pan from the top row of figures to the bottom row, soft light grazes the surface` |
-| 3 | Portrait photo of Arabshahi · photo in the BBC Persian obituary, bbc.com/persian/arts-49754614 (save by hand, credit as given on the page) | `very slow push-in, soft film grain, no change to the face` |
+| 3 | Portrait photo of Arabshahi · photo in the BBC Persian obituary, bbc.com/persian/arts-49754614 · art/images/arabshahi/00-portrait-arabshahi.jpg (downloaded, credit: BBC Persian) | `very slow push-in, soft film grain, no change to the face` |
 | 4 | Macro of the arched gate, lower right of *Untitled*, 1962–64 · art/images/arabshahi/02-untitled-1962-64-met-817408.jpg · metmuseum.org/art/collection/search/817408 · The Met, Gift of the heirs of Eric and Sheila Azari, 2020 | `slow push-in toward the arch, cool silver light passes from left to right` |
 | 5 | The same work, full screen | `slow lateral slide across the silver and rust shapes, light catches the raised edges` |
-| 6 | *Untitled*, 1978, oil on aluminium on canvas, 230 x 200 cm · christies.com/en/lot/lot-5059597 · image courtesy Christie's (save by hand) | `slow drift right, a soft light sweep across the aluminium` |
-| 7 | *Soleil d'Or*, 1970, oil and metallic paint · onlineonly.christies.com/sso?ObjectID=22443.57&LotNumber=57 · image courtesy Christie's (save by hand) | `slow push-in on the gold disc, light glows on the metallic paint` |
+| 6 | *Untitled*, 1978, oil on aluminium on canvas, 230 x 200 cm · christies.com/en/lot/lot-5059597 · image courtesy Christie's (downloaded) | `slow drift right, a soft light sweep across the aluminium` |
+| 7 | *Soleil d'Or*, 1970, oil and metallic paint · onlineonly.christies.com/sso?ObjectID=22443.57&LotNumber=57 · image courtesy Christie's (downloaded) | `slow push-in on the gold disc, light glows on the metallic paint` |
 | 8 | *Untitled*, 1962–64 (Met 817408), wide | `slow pull-back, hold` |
 
-Images 1, 2, 4, 5 and 8 are downloaded (The Met's display images, about 450 x 600 px, upscale in Higgsfield without changing the work). Shots 3, 6 and 7 need saving by hand.
+Images 1, 2, 4, 5 and 8 are downloaded (The Met's display images, about 450 x 600 px, upscale in Higgsfield without changing the work). Shots 3, 6 and 7 downloaded on 24 Dec: arabshahi/00-portrait-arabshahi.jpg, 03-untitled-1978.jpg, 04-soleil-dor-1970.jpg.
 On-screen (shot 3 only): Massoud Arabshahi · 1935–2019
 Music: low ney and a slow frame-drum pulse, ancient and spacious.
 Grade: silver, bronze and olive gold, taken from the two Met works.
@@ -529,10 +529,10 @@ Notes: "the Picasso of Iran" is a popular nickname, used in quotation marks in t
 
 | Shot | Real image (source · credit) | Motion prompt |
 |---|---|---|
-| 1 | Macro of the head of *Untitled*, c. 1970s, welded scrap iron, 120 cm · christies.com/en/lot/lot-6230354 · image courtesy Christie's (save by hand) | `extreme slow push-in on the welded iron face, a warm light slides over the rusted metal, nothing else moves` |
+| 1 | Macro of the head of *Untitled*, c. 1970s, welded scrap iron, 120 cm · christies.com/en/lot/lot-6230354 · image courtesy Christie's (downloaded) | `extreme slow push-in on the welded iron face, a warm light slides over the rusted metal, nothing else moves` |
 | 2 | The same sculpture, full screen | `slow orbit of the camera, sculpture stays still, soft studio light` |
 | 3 | Tabatabai singing with one of his metal instruments, among his iron works · art/images/tabatabai/00-portrait-tabatabai-bbc.jpg · bbc.com/persian/arts/story/2008/02/080209_m-mz-jazeh-tabatabaei-death · photo: BBC Persian | `very slow push-in, soft film grain, no change to the face` |
-| 4 | *How are you? Dinner is Ready!*, 1981, welded scrap iron, 125 cm · christies.com/en/lot/lot-5976721 · image courtesy Christie's (save by hand) | `slow vertical pan from the head down to the feet, light catches the iron edges` |
+| 4 | *How are you? Dinner is Ready!*, 1981, welded scrap iron, 125 cm · christies.com/en/lot/lot-5976721 · image courtesy Christie's (downloaded) | `slow vertical pan from the head down to the feet, light catches the iron edges` |
 | 5 | Macro of the face hidden in the branches, *Face in the Tree Branches*, 1961 · art/images/tabatabai/01-face-in-the-tree-branches-1961.jpg · greyartmuseum.nyu.edu/collection?artist=jazeh-tabatabai · Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.118 | `slow push-in on the face in the branches, colour glows as soft light passes` |
 | 6 | The same watercolour, full screen | `slow vertical pan from the treetops down to the written lines and his signature` |
 | 7 | Three horses, painting shown in the BBC Persian obituary (title and date not given) · art/images/tabatabai/02-painting-bbc-persian.jpg · photo: BBC Persian | `slow drift right across the three horses' heads, nothing else moves` |
@@ -575,14 +575,14 @@ Notes: born 29 June 1939. The Met and Christie's say Qazvin, the British Museum 
 |---|---|---|
 | 1 | Macro of the green interlaced letters at the centre of *Ruyesh (Growth)*, 2012 · art/images/ehsai/01-ruyesh-growth-2012-met-458738.jpg · metmuseum.org/art/collection/search/458738 · The Metropolitan Museum of Art, Purchase, 2011 NoRuz at The Met Benefit, 2013 | `extreme slow push-in on the green letterforms, a soft line of light slides along one stroke, nothing else moves` |
 | 2 | *Ruyesh (Growth)*, full screen | `slow vertical pan from the top of the green form down into the dark, soft light` |
-| 3 | Portrait of Ehsai, 2007 · photo by Masih Azarakhsh, CC BY-SA 2.0 · flickr.com/photos/masih_azarakhsh/2300074296 (also on Wikimedia Commons: File:Mohammad_Ehsaei.jpg) · save by hand | `very slow push-in, soft film grain, no change to the face` |
-| 4 | *Divine Names*, 1999, oil on canvas, 198 x 133 cm · christies.com/en/lot/lot-4859667 · image courtesy Christie's (save by hand) | `slow vertical pan down the letters, light grazes the paint` |
+| 3 | Portrait of Ehsai, 2007 · photo by Masih Azarakhsh, CC BY-SA 2.0 · flickr.com/photos/masih_azarakhsh/2300074296 (also on Wikimedia Commons: File:Mohammad_Ehsaei.jpg) · art/images/ehsai/00-portrait-ehsai.jpg (downloaded) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Divine Names*, 1999, oil on canvas, 198 x 133 cm · christies.com/en/lot/lot-4859667 · image courtesy Christie's (downloaded) | `slow vertical pan down the letters, light grazes the paint` |
 | 5 | Detail of the long downward strokes in *Ruyesh* | `slow lateral slide along the strokes, nothing else moves` |
-| 6 | *Speak About Companion*, 2011, oil on canvas · christies.com/en/lot/lot-5665798 · image courtesy Christie's (save by hand) | `slow drift right, soft light sweep across the canvas` |
+| 6 | *Speak About Companion*, 2011, oil on canvas · christies.com/en/lot/lot-5665798 · image courtesy Christie's (downloaded) | `slow drift right, soft light sweep across the canvas` |
 | 7 | Close crop of his signature, lower right of *Ruyesh* | `slow push-in` |
 | 8 | *Ruyesh (Growth)*, wide | `slow pull-back, hold` |
 
-Downloaded: shots 1, 2, 5, 7, 8 (The Met's display image, 592 x 600: upscale in Higgsfield, never change the work). Save by hand: shot 3 (Flickr) and shots 4 and 6 (Christie's).
+Downloaded: shots 1, 2, 5, 7, 8 (The Met's display image, 592 x 600: upscale in Higgsfield, never change the work). Shots 3, 4 and 6 downloaded on 24 Dec: ehsai/00-portrait-ehsai.jpg (336 px, upscale), 02-divine-names-1999.jpg (512 px, upscale), 03-speak-about-companion-2011.jpg.
 On-screen (shot 3 only): Mohammad Ehsai · b. 1939
 Music: a single ney over a slow, deep drone, calm and spacious.
 Grade: deep black and leaf green, taken from Ruyesh.
@@ -662,7 +662,7 @@ Notes: born 2 September 1936 in Mashhad, died 29 October 2021 in Tehran, aged 85
 |---|---|---|
 | 1 | Macro of the bright horizon in *Toghiyan-e Kavir* (Uprising of the Desert) · art/images/darroudi/toghiyan-e-kavir.jpg · irandarroudi.com/en/paints · © Estate of Iran Darroudi | `extreme slow push-in toward the glowing horizon, the light softly brightens, nothing else moves` |
 | 2 | *Toghiyan-e Kavir*, full screen | `slow vertical pan from the pale sky down to the white ground, soft light` |
-| 3 | Portrait of Iran Darroudi, 2006 · photo by Romissa Mofidi, CC BY-SA 3.0 · commons.wikimedia.org/wiki/File:ایران_درودی-_Iran_Darroudi.jpg · save by hand (Wikimedia rate-limits this computer) | `very slow push-in, soft film grain, no change to the face` |
+| 3 | Portrait of Iran Darroudi, 2006 · photo by Romissa Mofidi, CC BY-SA 3.0 · commons.wikimedia.org/wiki/File:ایران_درودی-_Iran_Darroudi.jpg · art/images/darroudi/00-portrait-darroudi.jpg (downloaded) | `very slow push-in, soft film grain, no change to the face` |
 | 4 | *Faza* (Space), flowers and ruins · art/images/darroudi/faza.jpg · irandarroudi.com · © Estate of Iran Darroudi | `slow push-in on the red form and floating flowers, light glows softly` |
 | 5 | *Az In Gooneh Rostan* (Growing This Way), red flowers · art/images/darroudi/az-in-gooneh-rostan.jpg | `slow lateral slide from the left flower to the right one, warm light` |
 | 6 | *Marz-e Sookhtan* (The Edge of Burning), city and fire · art/images/darroudi/marz-e-sookhtan.jpg | `slow vertical pan from the dark towers down to the red flames` |
@@ -706,14 +706,14 @@ Notes: born 1944 in Rasht (ArtAsiaPacific, Payvand); one Christie's catalogue sa
 |---|---|---|
 | 1 | Macro of the spotlit print at the centre of *When I count, there are only you… But when I look, there is only a shadow*, 2012–13 · art/images/lashai/02-when-i-count-there-are-only-you-2012-13-lacma.jpg · collections.lacma.org/object/252611 · LACMA, Gift of the 2019 Collectors Committee | `extreme slow push-in on the spotlit print, the circle of light softly breathes, nothing else moves` |
 | 2 | The same work, the wall of 80 prints, full screen | `slow lateral slide along the rows of prints, soft gallery light` |
-| 3 | Portrait of Farideh Lashai, 2009 · photo by Masih Azarakhsh, CC BY-SA 2.0 · commons.wikimedia.org/wiki/File:Farideh_Lashai.jpg (from flickr.com/photos/masih_azarakhsh/8503911743) · save by hand | `very slow push-in, soft film grain, no change to the face` |
-| 4 | *Untitled*, 1994, acrylic on canvas, 212 x 175 cm · christies.com/en/lot/lot-5779826 · image courtesy Christie's (save by hand) | `slow vertical pan, light grazes the brushwork` |
+| 3 | Portrait of Farideh Lashai, 2009 · photo by Masih Azarakhsh, CC BY-SA 2.0 · commons.wikimedia.org/wiki/File:Farideh_Lashai.jpg (from flickr.com/photos/masih_azarakhsh/8503911743) · art/images/lashai/00-portrait-lashai-2009.jpg (downloaded) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Untitled*, 1994, acrylic on canvas, 212 x 175 cm · christies.com/en/lot/lot-5779826 · image courtesy Christie's (downloaded) | `slow vertical pan, light grazes the brushwork` |
 | 5 | *Prelude to Rabbit in Wonderland*, 2012, the white rabbits in the well · art/images/lashai/03-prelude-to-rabbit-in-wonderland-2012-lacma.jpg · collections.lacma.org/object/207229 · LACMA, gift of an anonymous donor | `slow push-in toward the white rabbits, soft light ripples, nothing else moves` |
 | 6 | *Between the motion / And the act / Falls the Shadow*, 2012, installation view · art/images/lashai/01-between-the-motion-and-the-act-falls-the-shadow-2012-lacma.jpg · collections.lacma.org/object/182403 · LACMA | `slow lateral slide from the projected film to the red chairs, dim theatre light` |
-| 7 | *El Amal*, 2011, projected animation on acrylic on canvas · christies.com/en/lot/lot-5486460 · image courtesy Christie's (save by hand) | `slow drift right, light from the projection moves softly over the canvas` |
+| 7 | *El Amal*, 2011, projected animation on acrylic on canvas · christies.com/en/lot/lot-5486460 · image courtesy Christie's (downloaded) | `slow drift right, light from the projection moves softly over the canvas` |
 | 8 | *When I count…*, the whole wall, wide | `slow pull-back, hold` |
 
-Downloaded: shots 1, 2, 5, 6, 8 (LACMA, 750 px: upscale in Higgsfield, never change the work). Save by hand: shot 3 (Commons or Flickr) and shots 4 and 7 (Christie's).
+Downloaded: shots 1, 2, 5, 6, 8 (LACMA, 750 px: upscale in Higgsfield, never change the work). Shots 3, 4 and 7 downloaded on 24 Dec: lashai/00-portrait-lashai-2009.jpg, 04-untitled-1994.jpg, 05-el-amal-2011.jpg.
 On-screen (shot 3 only): Farideh Lashai · 1944–2013
 Music: a single piano line, slow and dark, with a soft cello underneath.
 Grade: black, white and grey with one red accent, taken from the works.
@@ -837,7 +837,7 @@ Notes: born 15 January 1955 in Shiraz. Left Iran in 1973 (Artnet). Chelsea Schoo
 | 8 | *Door*, 2006, the whole canvas | `slow pull-back to the full square, hold` |
 
 All 8 shots downloaded (Christie's files up to 3,200 px; The Met's file is 600 px, so upscale it in Higgsfield, never change the work).
-Optional, save by hand (Wikimedia blocked the download today): the East Window of St Martin-in-the-Fields, photo David Hawgood, CC BY-SA 2.0, commons.wikimedia.org/wiki/File:New_East_window_of_St_Martin%27s_in_the_Fields_-_geograph.org.uk_-_1072810.jpg (can replace shot 7). No free photograph of the artist was found, so there is no portrait shot.
+Optional, downloaded 24 Dec (houshiary/08-st-martin-east-window-2008.jpg, 640 px): the East Window of St Martin-in-the-Fields, photo David Hawgood, CC BY-SA 2.0, commons.wikimedia.org/wiki/File:New_East_window_of_St_Martin%27s_in_the_Fields_-_geograph.org.uk_-_1072810.jpg (can replace shot 7). No free photograph of the artist was found, so there is no portrait shot.
 On-screen (shot 2 only): Shirazeh Houshiary · b. 1955
 Music: a slow breath-like drone with a soft ney, no beat.
 Grade: deep blues and blacks, one soft pink in shot 4.
@@ -878,7 +878,7 @@ Notes: born 1962 in Tehran. BA, University of Tehran, 1984 to 1990; MA, Hochschu
 | 8 | *Papillon Collection II*, installation view, Saarbrücken · art/images/forouhar/08-papillon-collection-ii-saarbruecken.jpg · parastou-forouhar.de/wp-content/uploads/PapillonCollectionII_Saarbruecken_1.jpg · © Parastou Forouhar, courtesy the artist | `slow pull-back from the wall of butterflies to the visitors, hold` |
 
 Downloaded: all 8 shots, plus spare *Swan Rider*, 2004 (03-swan-rider-2004.jpg, christies.com/en/lot/lot-5059530). Shots 1, 2, 3 and 8 are 960 px: upscale in Higgsfield, never change the work.
-Optional, save by hand (Wikimedia blocked the download today): portrait of Parastou Forouhar at Museum Gunzenhauser, 2025, by Medea7, CC0, commons.wikimedia.org/wiki/File:Parastou_Forouhar,_Museum_Gunzenhauser.jpg. If saved, it can replace shot 3 and carry the name card.
+Optional, downloaded 24 Dec (forouhar/00-portrait-forouhar-2025.jpg): portrait of Parastou Forouhar at Museum Gunzenhauser, 2025, by Medea7, CC0, commons.wikimedia.org/wiki/File:Parastou_Forouhar,_Museum_Gunzenhauser.jpg. If saved, it can replace shot 3 and carry the name card.
 On-screen (shot 2 only): Parastou Forouhar · b. 1962
 Music: a slow santur line, very quiet, with long silences.
 Grade: clean white and deep black, the reds of the butterflies left as they are.
@@ -963,7 +963,7 @@ Notes: born 1 March 1931 in Rasht, died 28 July 2010 in Rome. Apprenticed at 14 
 | 8 | *Untitled*, 1966, red ground, oil on canvas, 84 x 63 cm · art/images/mohasses/04-untitled-1966-dubai-2016.jpg · christies.com/en/lot/lot-5977092 · image courtesy Christie's | `slow pull-back from the figure on red, hold` |
 
 Downloaded: all 8 shots. Spares: *Tiresia did not know much about the future*, 1976 triptych (05-tiresia-1976.jpg, 512 px, lot 4972488) and *Young Boy and Bird*, 1966 (06-young-boy-and-bird-1966.jpg, lot 4972487). The Met file is 600 px: upscale in Higgsfield, never change the work.
-Optional, save by hand (Wikimedia blocked the download today): photo of Bahman Mohasses, before 1979, public domain in Iran (PD-Iran), commons.wikimedia.org/wiki/File:Bahman_Mohasses.jpg. If saved, it can replace shot 2 and carry the name card.
+Optional, downloaded 24 Dec (mohasses/09-portrait-mohasses-pre-1979.jpg): photo of Bahman Mohasses, before 1979, public domain in Iran (PD-Iran), commons.wikimedia.org/wiki/File:Bahman_Mohasses.jpg. If saved, it can replace shot 2 and carry the name card.
 On-screen (shot 3 only): Bahman Mohasses · 1931–2010
 Music: a low cello line, slow and dark, almost still.
 Grade: deep greens, greys and one red, taken from the paintings.

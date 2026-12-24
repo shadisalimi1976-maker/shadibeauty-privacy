@@ -101,9 +101,9 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 |---|---|---|---|---|
 | tabrizi/01-my-blue-heaven-1972.jpg | My Blue Heaven, 1972, oil on canvas, 19 in. diameter | https://greyartmuseum.nyu.edu/collection?artist=sadegh-tabrizi | Grey Art Museum, New York University Art Collection, Gift of Abby Weed Grey, G1975.120 | downloaded (500 px) |
 | tabrizi/02-riders-1972.jpg | Riders, 1972, oil on canvas, 19 in. diameter | same page | Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.119 | downloaded (500 px) |
-| tabrizi/00-portrait-tabrizi.jpg | Portrait, undated | https://www.tehrantimes.com/news/420884 (image: https://media.mehrnews.com/d/2018/01/31/4/2703972.jpg) | Photo: Mehr News Agency | to save by hand (site blocked here) |
-| tabrizi/03-horses-of-cypress-battle-1965.jpg | Untitled (The Horses of Cypress Battle), 1965, ink and gouache on parchment | https://www.christies.com/en/lot/lot-6024947 | Image courtesy Christie's | to save by hand |
-| tabrizi/04-calligraphy-c2000.jpg | Untitled, c. 2000, ink on parchment | https://www.christies.com/en/lot/lot-5059512 | Image courtesy Christie's | to save by hand |
+| tabrizi/00-portrait-tabrizi.jpg | Portrait, undated | https://www.tehrantimes.com/news/420884 (image: https://media.mehrnews.com/d/2018/01/31/4/2703972.jpg) | Photo: Mehr News Agency | downloaded 24 Dec |
+| tabrizi/03-horses-of-cypress-battle-1965.jpg | Untitled (The Horses of Cypress Battle), 1965, ink and gouache on parchment | https://www.christies.com/en/lot/lot-6024947 | Image courtesy Christie's | downloaded 24 Dec |
+| tabrizi/04-calligraphy-c2000.jpg | Untitled, c. 2000, ink on parchment | https://www.christies.com/en/lot/lot-5059512 | Image courtesy Christie's | downloaded 24 Dec |
 
 ## Massoud Arabshahi (1935–2019) · Day 11 · © Estate of Massoud Arabshahi
 
@@ -111,9 +111,9 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 |---|---|---|---|---|
 | arabshahi/01-untitled-1962-64-met-817407.jpg | Untitled, 1962–64, oil and silver and gold metallic paints on paper | https://www.metmuseum.org/art/collection/search/817407 | The Metropolitan Museum of Art, Gift of the heirs of Eric and Sheila Azari, 2020 | downloaded (450 x 600) |
 | arabshahi/02-untitled-1962-64-met-817408.jpg | Untitled, 1962–64, silver and copper metallic paints and oil on paper | https://www.metmuseum.org/art/collection/search/817408 | same | downloaded (447 x 600) |
-| arabshahi/00-portrait-arabshahi.jpg | Portrait | https://www.bbc.com/persian/arts-49754614 | as credited on the page | to save by hand (Wikipedia's 2007 photo is not free to reuse) |
-| arabshahi/03-untitled-1978.jpg | Untitled, 1978, oil on aluminium on canvas, USD 277,000 | https://www.christies.com/en/lot/lot-5059597 | Image courtesy Christie's | to save by hand |
-| arabshahi/04-soleil-dor-1970.jpg | Soleil d'Or, 1970 | https://onlineonly.christies.com/sso?ObjectID=22443.57&LotNumber=57 | Image courtesy Christie's | to save by hand |
+| arabshahi/00-portrait-arabshahi.jpg | Portrait | https://www.bbc.com/persian/arts-49754614 | as credited on the page | downloaded 24 Dec |
+| arabshahi/03-untitled-1978.jpg | Untitled, 1978, oil on aluminium on canvas, USD 277,000 | https://www.christies.com/en/lot/lot-5059597 | Image courtesy Christie's | downloaded 24 Dec |
+| arabshahi/04-soleil-dor-1970.jpg | Soleil d'Or, 1970 | https://onlineonly.christies.com/sso?ObjectID=22443.57&LotNumber=57 | Image courtesy Christie's | downloaded 24 Dec |
 
 ## Jazeh Tabatabai (1931–2008) · Day 12 · © Estate of Jazeh Tabatabai
 
@@ -122,8 +122,8 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | tabatabai/00-portrait-tabatabai-bbc.jpg | Tabatabai with one of his metal instruments | https://www.bbc.com/persian/arts/story/2008/02/080209_m-mz-jazeh-tabatabaei-death | Photo: BBC Persian | downloaded (203 x 265) |
 | tabatabai/01-face-in-the-tree-branches-1961.jpg | Face in the Tree Branches, 1961, watercolour and ink on paper | https://greyartmuseum.nyu.edu/collection?artist=jazeh-tabatabai | Grey Art Museum, NYU Art Collection, Gift of Abby Weed Grey, G1975.118 | downloaded (372 x 500) |
 | tabatabai/02-painting-bbc-persian.jpg | Three horses, painting (untitled, undated) | same BBC Persian page | Photo: BBC Persian | downloaded (203 x 152, very small) |
-| tabatabai/03-untitled-scrap-iron-1970s.jpg | Untitled, c. 1970s, welded scrap iron, GBP 50,000 (London, 23 Oct 2019) | https://www.christies.com/en/lot/lot-6230354 | Image courtesy Christie's | to save by hand |
-| tabatabai/04-how-are-you-dinner-is-ready-1981.jpg | How are you? Dinner is Ready!, 1981, welded scrap iron, USD 50,000 (Dubai, 16 Mar 2016) | https://www.christies.com/en/lot/lot-5976721 | Image courtesy Christie's | to save by hand |
+| tabatabai/03-untitled-scrap-iron-1970s.jpg | Untitled, c. 1970s, welded scrap iron, GBP 50,000 (London, 23 Oct 2019) | https://www.christies.com/en/lot/lot-6230354 | Image courtesy Christie's | downloaded 24 Dec |
+| tabatabai/04-how-are-you-dinner-is-ready-1981.jpg | How are you? Dinner is Ready!, 1981, welded scrap iron, USD 50,000 (Dubai, 16 Mar 2016) | https://www.christies.com/en/lot/lot-5976721 | Image courtesy Christie's | downloaded 24 Dec |
 | tabatabai/00-portrait-tabatabai-bbc-upscaled.png | portrait above, upscaled in Higgsfield (2160 x 2801) | | Photo: BBC Persian | made 14 Dec |
 | tabatabai/01-face-in-the-tree-branches-1961-upscaled.png | watercolour above, upscaled in Higgsfield (2160 x 2903) | | Grey Art Museum, NYU | made 14 Dec |
 | tabrizi/01-my-blue-heaven-1972-upscaled.png | My Blue Heaven, upscaled in Higgsfield (2177 x 2160) | | Grey Art Museum, NYU | made 14 Dec |
@@ -134,9 +134,9 @@ Wikimedia portraits: downloaded into each artist folder (see 00-* files) with th
 | File | Work | Source | Credit | Status |
 |---|---|---|---|---|
 | ehsai/01-ruyesh-growth-2012-met-458738.jpg | Ruyesh (Growth), 2012, oil on canvas, 134.6 cm square | https://www.metmuseum.org/art/collection/search/458738 | The Metropolitan Museum of Art, Purchase, 2011 NoRuz at The Met Benefit, 2013 | downloaded (592 x 600) |
-| ehsai/00-portrait-ehsai.jpg | Portrait, 2007 | https://www.flickr.com/photos/masih_azarakhsh/2300074296/ (Commons: File:Mohammad_Ehsaei.jpg) | Photo: Masih Azarakhsh, CC BY-SA 2.0 | to save by hand (Flickr and Wikimedia rate-limited here) |
-| ehsai/02-divine-names-1999.jpg | Divine Names, 1999, USD 102,000 (Dubai, 1 Feb 2007) | https://www.christies.com/en/lot/lot-4859667 | Image courtesy Christie's | to save by hand |
-| ehsai/03-speak-about-companion-2011.jpg | Speak About Companion, 2011, USD 99,750 (Dubai, 16 Apr 2013) | https://www.christies.com/en/lot/lot-5665798 | Image courtesy Christie's | to save by hand |
+| ehsai/00-portrait-ehsai.jpg | Portrait, 2007 | https://www.flickr.com/photos/masih_azarakhsh/2300074296/ (Commons: File:Mohammad_Ehsaei.jpg) | Photo: Masih Azarakhsh, CC BY-SA 2.0 | downloaded 24 Dec |
+| ehsai/02-divine-names-1999.jpg | Divine Names, 1999, USD 102,000 (Dubai, 1 Feb 2007) | https://www.christies.com/en/lot/lot-4859667 | Image courtesy Christie's | downloaded 24 Dec |
+| ehsai/03-speak-about-companion-2011.jpg | Speak About Companion, 2011, USD 99,750 (Dubai, 16 Apr 2013) | https://www.christies.com/en/lot/lot-5665798 | Image courtesy Christie's | downloaded 24 Dec |
 
 ## Day 14 · Saqqakhaneh explainer
 
@@ -162,7 +162,7 @@ Paintings from her official website, https://www.irandarroudi.com/en/paints (tit
 | darroudi/negar-e-javidan.jpg | Negar-e Javidan (Eternal Image) | 800 x 801 | downloaded |
 | darroudi/labriz-e-jan.jpg | Labriz-e Jan (Soul Overflowing) | 728 x 900 | downloaded (spare) |
 | darroudi/goriz.jpg | Goriz (Escape) | 549 x 900 | downloaded (spare) |
-| darroudi/00-portrait-darroudi.jpg | Portrait, 2006, photo Romissa Mofidi, CC BY-SA 3.0 | | to save by hand: https://commons.wikimedia.org/wiki/File:%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D8%AF%D8%B1%D9%88%D8%AF%DB%8C-_Iran_Darroudi.jpg |
+| darroudi/00-portrait-darroudi.jpg | Portrait, 2006, photo Romissa Mofidi, CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D8%AF%D8%B1%D9%88%D8%AF%DB%8C-_Iran_Darroudi.jpg |
 
 ## Farideh Lashai (1944–2013) · Day 16 · © Estate of Farideh Lashai
 
@@ -171,9 +171,9 @@ Paintings from her official website, https://www.irandarroudi.com/en/paints (tit
 | lashai/02-when-i-count-there-are-only-you-2012-13-lacma.jpg | When I count, there are only you… But when I look, there is only a shadow, 2012–13, 80 photo-intaglio prints and video projection | https://collections.lacma.org/object/252611 | LACMA, Gift of the 2019 Collectors Committee | downloaded (750 x 502) |
 | lashai/01-between-the-motion-and-the-act-falls-the-shadow-2012-lacma.jpg | Between the motion / And the act / Falls the Shadow, 2012 | https://collections.lacma.org/object/182403 | LACMA, purchased with funds provided by Hormoz and Fariba Ameri and others | downloaded (750 x 501) |
 | lashai/03-prelude-to-rabbit-in-wonderland-2012-lacma.jpg | Prelude to Rabbit in Wonderland (video version), 2012 | https://collections.lacma.org/object/207229 | LACMA, "For our mothers," gift of an anonymous donor | downloaded (750 x 563) |
-| lashai/00-portrait-lashai-2009.jpg | Portrait, 2009 | https://commons.wikimedia.org/wiki/File:Farideh_Lashai.jpg | Photo: Masih Azarakhsh, CC BY-SA 2.0 | to save by hand |
-| lashai/04-untitled-1994.jpg | Untitled, 1994, USD 105,750 (Dubai, 19 Mar 2014) | https://www.christies.com/en/lot/lot-5779826 | Image courtesy Christie's | to save by hand |
-| lashai/05-el-amal-2011.jpg | El Amal, 2011 | https://www.christies.com/en/lot/lot-5486460 | Image courtesy Christie's | to save by hand |
+| lashai/00-portrait-lashai-2009.jpg | Portrait, 2009 | https://commons.wikimedia.org/wiki/File:Farideh_Lashai.jpg | Photo: Masih Azarakhsh, CC BY-SA 2.0 | downloaded 24 Dec |
+| lashai/04-untitled-1994.jpg | Untitled, 1994, USD 105,750 (Dubai, 19 Mar 2014) | https://www.christies.com/en/lot/lot-5779826 | Image courtesy Christie's | downloaded 24 Dec |
+| lashai/05-el-amal-2011.jpg | El Amal, 2011 | https://www.christies.com/en/lot/lot-5486460 | Image courtesy Christie's | downloaded 24 Dec |
 
 ## Leyly Matine-Daftary (1937–2007) · Day 17 · © Estate of Leyly Matine-Daftary
 
@@ -213,7 +213,7 @@ No free photograph of the artist found (Commons search, 19 Dec).
 | houshiary/05-breath-reed-an-invisible-poem-1987.jpg | Breath, Reed, an Invisible Poem, 1987 | https://www.christies.com/en/lot/lot-5533706 | Image courtesy Christie's | downloaded (2804 x 2134) |
 | houshiary/06-isthmus-2007.jpg | Isthmus, 2007 | https://onlineonly.christies.com/sso?ObjectID=23107.169&LotNumber=169 | Image courtesy Christie's | downloaded (3200 x 3178) |
 | houshiary/07-flay-2008.jpg | Flay, 2008 | https://www.christies.com/en/lot/lot-6552965 | Image courtesy Christie's | downloaded (3195 x 3200) |
-| houshiary/08-st-martin-east-window-2008.jpg | East Window, St Martin-in-the-Fields, 2008 (with Pip Horne) | https://commons.wikimedia.org/wiki/File:New_East_window_of_St_Martin%27s_in_the_Fields_-_geograph.org.uk_-_1072810.jpg | Photo: David Hawgood, CC BY-SA 2.0 | to save by hand (Wikimedia 429) |
+| houshiary/08-st-martin-east-window-2008.jpg | East Window, St Martin-in-the-Fields, 2008 (with Pip Horne) | https://commons.wikimedia.org/wiki/File:New_East_window_of_St_Martin%27s_in_the_Fields_-_geograph.org.uk_-_1072810.jpg | Photo: David Hawgood, CC BY-SA 2.0 | downloaded 24 Dec |
 
 ## Parastou Forouhar (b. 1962) · Day 20 · © Parastou Forouhar (living artist)
 
@@ -228,7 +228,7 @@ No free photograph of the artist found (Commons search, 19 Dec).
 | forouhar/07-written-room-gent.jpg | Written Room, Ghent, the artist writing | https://www.parastou-forouhar.de/wp-content/uploads/WrittenRoom_Gent_1.jpg | Courtesy the artist | downloaded (960 x 540) |
 | forouhar/08-papillon-collection-ii-saarbruecken.jpg | Papillon Collection II, Saarbrücken, installation view | https://www.parastou-forouhar.de/wp-content/uploads/PapillonCollectionII_Saarbruecken_1.jpg | Courtesy the artist | downloaded (960 x 640) |
 | forouhar/10-papillon-22nov.jpg | Papillon series | https://www.parastou-forouhar.de/wp-content/uploads/Papillon_22nov.jpg | Courtesy the artist | downloaded (960 x 961) |
-| forouhar/00-portrait-forouhar-2025.jpg | Portrait at Museum Gunzenhauser, 2025 | https://commons.wikimedia.org/wiki/File:Parastou_Forouhar,_Museum_Gunzenhauser.jpg | Photo: Medea7, CC0 | to save by hand (Wikimedia 429) |
+| forouhar/00-portrait-forouhar-2025.jpg | Portrait at Museum Gunzenhauser, 2025 | https://commons.wikimedia.org/wiki/File:Parastou_Forouhar,_Museum_Gunzenhauser.jpg | Photo: Medea7, CC0 | downloaded 24 Dec |
 
 The artist's site lists more images through its WordPress media search: parastou-forouhar.de/wp-json/wp/v2/media?search=<word>.
 
@@ -245,4 +245,4 @@ The artist's site lists more images through its WordPress media search: parastou
 | mohasses/06-young-boy-and-bird-1966.jpg | Young Boy and Bird, 1966 (spare) | https://www.christies.com/en/lot/lot-4972487 | Image courtesy Christie's | downloaded (512 x 1479) |
 | mohasses/07-untitled-1970.jpg | Untitled, 1970 | https://www.christies.com/en/lot/lot-6192317 | Image courtesy Christie's | downloaded (3200 x 2281) |
 | mohasses/08-still-life-1969.jpg | Still Life, 1969 | https://www.christies.com/en/lot/lot-6230372 | Image courtesy Christie's | downloaded (3200 x 2304) |
-| mohasses/09-portrait-mohasses-pre-1979.jpg | Photo of the artist, before 1979 | https://commons.wikimedia.org/wiki/File:Bahman_Mohasses.jpg | Public domain in Iran (PD-Iran), author unknown | to save by hand (Wikimedia 429) |
+| mohasses/09-portrait-mohasses-pre-1979.jpg | Photo of the artist, before 1979 | https://commons.wikimedia.org/wiki/File:Bahman_Mohasses.jpg | Public domain in Iran (PD-Iran), author unknown | downloaded 24 Dec |
