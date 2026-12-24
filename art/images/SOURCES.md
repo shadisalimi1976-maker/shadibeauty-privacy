@@ -162,7 +162,7 @@ Paintings from her official website, https://www.irandarroudi.com/en/paints (tit
 | darroudi/negar-e-javidan.jpg | Negar-e Javidan (Eternal Image) | 800 x 801 | downloaded |
 | darroudi/labriz-e-jan.jpg | Labriz-e Jan (Soul Overflowing) | 728 x 900 | downloaded (spare) |
 | darroudi/goriz.jpg | Goriz (Escape) | 549 x 900 | downloaded (spare) |
-| darroudi/00-portrait-darroudi.jpg | Portrait, 2006, photo Romissa Mofidi, CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D8%AF%D8%B1%D9%88%D8%AF%DB%8C-_Iran_Darroudi.jpg |
+| darroudi/00-portrait-darroudi.jpg | Portrait, 2006 | https://commons.wikimedia.org/wiki/File:%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D8%AF%D8%B1%D9%88%D8%AF%DB%8C-_Iran_Darroudi.jpg | Photo: Romissa Mofidi, CC BY-SA 3.0 | downloaded 24 Dec |
 
 ## Farideh Lashai (1944–2013) · Day 16 · © Estate of Farideh Lashai
 
