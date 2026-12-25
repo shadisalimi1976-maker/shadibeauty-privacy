@@ -343,6 +343,17 @@ $('copy').onclick = async () => {
 order();
 const mo = new ResizeObserver(([x]) => document.querySelector('.order').style.setProperty('--mh', x.target.offsetHeight + 'px')); mo.observe(document.querySelector('.msg'));
 
+/* ---------- calm music: only after a tap, fades in and out ---------- */
+const tune = $('calmMusic'), mus = $('music'); let want = false, fade = 0;
+function level(to, done) { clearInterval(fade); fade = setInterval(() => { const d = to - tune.volume; if (Math.abs(d) < .03) { tune.volume = to; clearInterval(fade); if (done) done(); } else tune.volume += Math.sign(d) * .025; }, 40); }
+async function music(on) {
+  want = on; mus.setAttribute('aria-pressed', on);
+  if (!on) return level(0, () => tune.pause());
+  try { if (tune.paused) tune.volume = 0; await tune.play(); if (want) level(.55); } catch { want = false; mus.setAttribute('aria-pressed', false); }
+}
+mus.onclick = () => music(!want);
+document.addEventListener('visibilitychange', () => { if (!want) return; if (document.hidden) { clearInterval(fade); tune.pause(); } else tune.play().then(() => level(.55), () => { want = false; mus.setAttribute('aria-pressed', false); }); });
+
 /* ---------- nav highlight ---------- */
 const links = [...document.querySelectorAll('nav a')];
 const no = new IntersectionObserver(es => es.forEach(e => { const a = links.find(l => l.hash === '#' + e.target.id); if (a) a.classList.toggle('on', e.isIntersecting); }), { rootMargin: '-50% 0px -50% 0px' });
