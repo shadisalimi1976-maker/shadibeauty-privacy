@@ -322,24 +322,26 @@ $('nights').onclick = e => { const b = e.target.closest('button'); if (b) { nigh
 $('calm').onclick = () => { calm = !calm; plan(); };
 plan();
 
-/* ---------- order message ---------- */
+/* ---------- order: one button into the Instagram DM ---------- */
 function order() {
   const ks = set(), show = pack === 'eco' ? [...ks.slice(0, 3), 'cream', 'panth'] : ks;
   const live = k => ks.includes(k) && !off.has(ks.indexOf(k)), l = ks.filter(live);
   $('pick').style.setProperty('--n', show.length);
   $('pick').innerHTML = show.map(k => `<button data-k="${k}" aria-pressed="${live(k)}" aria-label="${P[k].fa}، ${P[k].name}، ${money(P[k].price)} تومان"><span class="tick">${P[k].fa}<small>${money(P[k].price)}</small></span><span class="it" style="--h:calc(clamp(270px,46vw,470px)*${P[k].h * .0082});--m:url(img/${k}.webp)"><i></i>${pic(k, true)}</span></button>`).join('');
-  $('msg').textContent = l.length ? `سلام شادی جان، ${l.length === 4 ? `پکیج ${PACK[pack].fa} را می‌خواهم` : `از پکیج ${PACK[pack].fa} این‌ها را می‌خواهم`}:\n${l.map(k => `${P[k].fa}: \u2066${P[k].name}\u2069، ${money(P[k].price)}`).join('\n')}\nجمع: ${money(total(l))} تومان` : 'هنوز محصولی انتخاب نکرده‌ای.';
-  $('copy').disabled = !l.length; $('copy').style.opacity = l.length ? 1 : .5; $('copySay').textContent = '';
+  const full = l.length === 4, alt = ks[3] === 'panth';
+  const word = !l.length ? '' : full ? (pack === 'vip' ? 'VIP' : alt ? 'اقتصادی با سرا-پانتنول' : 'اقتصادی') : l.map(k => P[k].fa + (k === 'cleanser' || k === 'tea' || k === 'toner' ? (pack === 'vip' ? ' آیزو' : ' درما') : '')).join('، ');
+  $('msg').textContent = l.length ? `${l.map(k => `${P[k].fa}: ${money(P[k].price)}`).join('\n')}\nجمع: ${money(total(l))} تومان` : 'هنوز محصولی انتخاب نکرده‌ای.';
+  $('word').textContent = word; document.querySelector('.say').hidden = $('send').hidden = !l.length;
+  /* ref lets a ManyChat "Instagram Ref URL" trigger answer by itself */
+  $('send').href = 'https://ig.me/m/shadibeautyy?ref=' + (!full ? 'custom' : pack === 'vip' ? 'vip' : alt ? 'eco-panthenol' : 'eco');
 }
 $('pick').onclick = e => {
   const b = e.target.closest('button'); if (!b) return; const k = b.dataset.k, i = set().indexOf(k);
   if (i < 0) { off.delete(3); choose('eco', !swap); } else { off.has(i) ? off.delete(i) : off.add(i); order(); }
   $('pick').querySelector(`[data-k="${k}"]`).focus({ preventScroll: true });
 };
-$('copy').onclick = async () => {
-  try { await navigator.clipboard.writeText($('msg').textContent); $('copySay').textContent = 'کپی شد. حالا اینستاگرام را باز کن و در دایرکت بچسبان.'; }
-  catch { getSelection().selectAllChildren($('msg')); $('copySay').textContent = 'متن انتخاب شد؛ نگهش دار و کپی را بزن.'; }
-};
+/* the word is also put on the clipboard, for people who do know how to paste */
+$('send').onclick = () => { try { navigator.clipboard.writeText($('word').textContent).catch(() => {}); } catch {} };
 order();
 const mo = new ResizeObserver(([x]) => document.querySelector('.order').style.setProperty('--mh', x.target.offsetHeight + 'px')); mo.observe(document.querySelector('.msg'));
 
