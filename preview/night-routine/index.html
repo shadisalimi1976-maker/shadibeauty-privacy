@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>روتین شب شادی بیوتی</title>
 <meta name="claude:search" content="Persian skincare product launch page for a four-step night routine: foam cleanser, toner, retinal booster and centella cream. Visitors choose a VIP or economy package with prices, move a lamp, pump foam, pat toner drops, squeeze retinal, plan nights, spread cream, then copy an order message. Emerald, turquoise and lime, with real product photos.">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="routine.css">
 </head>
 <body>
 <header>
@@ -13,7 +13,8 @@
   <nav aria-label="قدم‌های روتین">
     <a href="#cleanse">شستن</a><a href="#tone">تونر</a><a href="#retinal">رتینال</a><a href="#cream">کرم</a>
   </nav>
-  <a class="go" href="#order"><span>سفارش <b class="pkname">VIP</b></span></a>
+  <div class="sw" role="group" aria-label="پکیج"><button data-p="vip" aria-pressed="true">VIP</button><button data-p="eco" aria-pressed="false">اقتصادی</button></div>
+  <a class="go" href="#order">سفارش</a>
 </header>
 
 <main>
@@ -23,7 +24,7 @@
   <div class="words">
     <h1>آخر شب،<br>نوبت پوست توست</h1>
     <p>کل روز چربی، گرما و گردوغبار روی صورتت مانده. چهار قدم کوتاه، و بعد خواب.</p>
-    <div class="packs" role="group" aria-label="انتخاب پکیج"></div>
+    <div class="packs" role="group" aria-label="انتخاب پکیج"><button data-p="vip" aria-pressed="true"><b>پکیج VIP</b><span>۳۶٬۱۰۰٬۰۰۰ تومان</span></button><button data-p="eco" aria-pressed="false"><b>پکیج اقتصادی</b><span>۲۳٬۳۰۰٬۰۰۰ تومان</span></button></div>
     <a class="btn" href="#cleanse">شروع روتین امشب</a>
   </div>
   <div class="shelf" id="shelf"></div>
@@ -125,7 +126,7 @@
   <div class="words">
     <h2>کدام‌ها را برایت کنار بگذارم؟</h2>
     <p>پکیجت را انتخاب کن و روی هر محصولی که نمی‌خواهی بزن تا برداشته شود. بعد پیام را کپی کن و در دایرکت برایم بفرست تا سفارشت را ثبت کنم.</p>
-    <div class="packs" role="group" aria-label="انتخاب پکیج"></div>
+    <div class="packs" role="group" aria-label="انتخاب پکیج"><button data-p="vip" aria-pressed="true"><b>پکیج VIP</b><span>۳۶٬۱۰۰٬۰۰۰ تومان</span></button><button data-p="eco" aria-pressed="false"><b>پکیج اقتصادی</b><span>۲۳٬۳۰۰٬۰۰۰ تومان</span></button></div>
   </div>
   <div id="pick" class="pick" role="group" aria-label="انتخاب محصول"></div>
   <div class="ledge" aria-hidden="true"></div>
@@ -153,6 +154,6 @@
     <a href="https://buybeautykorea.com/products/derma-factory-cera-panthenol-11-intensive-ampoule-30ml">سرا-پانتنول</a>.
     درباره بارداری (برگه ژل ایزوترتینوئین، از همان خانواده رتینوئیدها): <a href="https://medicinesinpregnancy.org/leaflets-a-z/isotretinoin-gel"><bdi>Medicines in Pregnancy</bdi></a></p>
 </footer>
-<script src="app.js"></script>
+<script src="routine.js"></script>
 </body>
 </html>

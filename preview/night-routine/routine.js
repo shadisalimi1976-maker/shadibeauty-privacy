@@ -38,12 +38,12 @@ function drawPack() {
   document.querySelector('.alt').hidden = pack !== 'eco';
   $('altSay').textContent = swap ? 'الان آمپول سرا-پانتنول جای کرم سنتلا نشسته است.' : 'اگر کرم سنتلا الان در بودجه‌ات نیست، آمپول سرا-پانتنول درما فکتوری را جایش بگذار.';
   $('alt').textContent = swap ? `برگرداندن کرم سنتلا، ${money(P.cream.price)}` : `سرا-پانتنول، ${money(P.panth.price)} تومان`;
-  document.querySelectorAll('.pkname').forEach(e => e.textContent = PACK[pack].fa);
+  document.querySelectorAll('.sw button').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === pack));
   document.querySelectorAll('.packs').forEach(e => { if (!e.children.length) e.innerHTML = Object.keys(PACK).map(p => `<button data-p="${p}"><b>پکیج ${PACK[p].fa}</b><span></span></button>`).join('');
     for (const b of e.children) { const p = b.dataset.p; b.setAttribute('aria-pressed', p === pack); b.lastChild.textContent = money(total(p === pack ? ks : PACK[p].items)) + ' تومان'; } });
 }
 function choose(p, s) { pack = p; swap = p === 'eco' && s; drawPack(); order(); washAgain(); scenes.forEach(x => { x.made = false; x.size(); }); }
-document.addEventListener('click', e => { const b = e.target.closest('.packs button'); if (b && b.dataset.p !== pack) { off.clear(); choose(b.dataset.p, false); } });
+document.addEventListener('click', e => { const b = e.target.closest('.packs button, .sw button'); if (b && b.dataset.p !== pack) { off.clear(); choose(b.dataset.p, false); } });
 $('alt').onclick = () => choose('eco', !swap);
 
 /* ---------- one lamp for the whole page ---------- */
