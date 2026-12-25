@@ -1,6 +1,6 @@
-# Night routine: launch page preview
+# Night routine: launch page
 
-Not linked from the live site. Nothing here is deployed.
+Live at https://shadisalimi1976-maker.github.io/shadibeauty-privacy/night-routine/ (GitHub Pages, main branch). Made public with Shadi's approval on 25 Dec 2026.
 
 - Open locally: `python3 -m http.server 8123` in this folder, then http://localhost:8123
 - `index.html` text, `night.css` look, `night.js` light, foam, drops, cream, retinal planner, order message
