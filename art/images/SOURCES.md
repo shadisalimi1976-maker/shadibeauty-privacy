@@ -246,3 +246,18 @@ The artist's site lists more images through its WordPress media search: parastou
 | mohasses/07-untitled-1970.jpg | Untitled, 1970 | https://www.christies.com/en/lot/lot-6192317 | Image courtesy Christie's | downloaded (3200 x 2281) |
 | mohasses/08-still-life-1969.jpg | Still Life, 1969 | https://www.christies.com/en/lot/lot-6230372 | Image courtesy Christie's | downloaded (3200 x 2304) |
 | mohasses/09-portrait-mohasses-pre-1979.jpg | Photo of the artist, before 1979 | https://commons.wikimedia.org/wiki/File:Bahman_Mohasses.jpg | Public domain in Iran (PD-Iran), author unknown | downloaded 24 Dec |
+
+## Manoucher Yektai (1921–2019) · Day 23 · © Manoucher Yektai Estate
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| yektai/00-yektai-painting-estate.jpg | Yektai painting a canvas on the studio floor (photo) | https://yektai.com/biography.php | Courtesy Manoucher Yektai Estate | downloaded (2863 x 2045) |
+| yektai/01-still-life-d-1959-moma.jpg | Still Life D, February 1959 | https://www.moma.org/collection/works/80102 | The Museum of Modern Art, New York | downloaded (2000 x 1414) |
+| yektai/02-portrait-of-robert-monroe-1962.jpg | Portrait of Robert Monroe, 1962, USD 209,000 (Dubai, 20 Oct 2015) | https://www.christies.com/en/lot/lot-5935143 | Image courtesy Christie's | downloaded (3200 x 2722) |
+| yektai/03-sans-titre-1961-paris-2024.jpg | Sans titre, 1961, EUR 214,200 (Paris online, Dec 2024) | https://onlineonly.christies.com/sso?ObjectID=23107.286&LotNumber=286 | Image courtesy Christie's | downloaded (2936 x 3200) |
+| yektai/04-untitled-c1970.jpg | Untitled, c. 1970, USD 173,000 (Dubai, 16 Mar 2016) (spare) | https://www.christies.com/en/lot/lot-5976717 | Image courtesy Christie's | downloaded (3200 x 3200) |
+| yektai/05-untitled-1964.jpg | Untitled, 1964, USD 161,000 (Dubai, 16 Mar 2016) | https://www.christies.com/en/lot/lot-5977090 | Image courtesy Christie's | downloaded (3200 x 2075) |
+| yektai/06-untitled-still-life-1968.jpg | Untitled (Still Life), 1968 | https://onlineonly.christies.com/sso?ObjectID=22443.53&LotNumber=53 | Image courtesy Christie's | downloaded (3200 x 2553) |
+| yektai/07-untitled-tomato-plant-1959.jpg | Untitled (Tomato Plant), 1959 | https://www.christies.com/en/lot/lot-6453600 | Image courtesy Christie's | downloaded (2554 x 3200) |
+| yektai/08-untitled-fruit-on-table-1963.jpg | Untitled (Fruit on Table), 1963 | https://www.christies.com/en/lot/lot-5994915 | Image courtesy Christie's | downloaded (3200 x 2579) |
+| yektai/09-landscape-1967.jpg | Landscape, 1967 (spare) | https://onlineonly.christies.com/sso?ObjectID=24194.6&LotNumber=6 | Image courtesy Christie's | downloaded (3053 x 3200) |

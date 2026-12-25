@@ -77,7 +77,7 @@ Weekly arcs so the page builds a series, not one-off posts.
 
 **Week 4 · Exile, market and the world** (جهانی شدن)
 | 22 | Bahman Mohasses (1931–2010) | "He destroyed most of his own work." |
-| 23 | Manouchehr Yektai (1921–2019) | "An Iranian among New York's abstract painters." |
+| 23 | Manoucher Yektai (1921–2019) | "An Iranian among New York's abstract painters." |
 | 24 | Ardeshir Mohasses (1938–2008) | "Drawings that told the truth with a pen." |
 | 25 | Farhad Moshiri (b.1963) | "Kitsch, jars and crystals: the Dubai auction story." |
 | 26 | Nicky Nodjoumi (b.1942) | "Power, painted as theatre." |
@@ -988,3 +988,44 @@ Day 22 of 30 · Masters of Modern Iranian Art. Tomorrow: Manouchehr Yektai.
 6. After 1979 he destroyed the works he still had in Iran.
 7. He died in Rome in 2010.
 8. In 2024 the Met acquired his Dying Minotaur.
+
+### Day 23 · Manoucher Yektai (estate: camera and light motion only)
+
+Facts checked 25 Dec 2026: the estate's website yektai.com (biography), MoMA artist page 6497, Wikipedia (sourced to MoMA, Mehr News, The New York Times obituary of Monir Farmanfarmaian), Christie's lot archive.
+Notes: spelled "Manoucher" by MoMA, Christie's and the estate, so we use that spelling on screen. Born 22 December 1921 in Tehran (older Christie's catalogues say 1922; MoMA and the estate say 1921). Studied in Paris (Ozenfant, André Lhote, the École des Beaux-Arts), then New York and the Art Students League. The estate says he left for Paris in 1944 and reached New York in 1945; Wikipedia gives study dates in Paris to 1947. So we say "in the 1940s". Part of the early New York School (estate and Wikipedia). Married to Monir Shahroudy Farmanfarmaian 1950 to 1953 (NYT). Died 19 November 2019, aged 97: Wikipedia says New York City, the estate says Sagaponack, New York, so we say "in New York". MoMA owns *Still Life D*, 1959. The estate's claims of first Iranian solo show abroad and of his famous friends rest on one source, so they stay out. Highest Christie's results found: *Sans titre*, 1961, EUR 214,200, Paris online, December 2024; *Portrait of Robert Monroe*, 1962, USD 209,000, Dubai, 20 October 2015.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the thick paint, *Untitled (Tomato Plant)*, 1959 · art/images/yektai/07-untitled-tomato-plant-1959.jpg · christies.com/en/lot/lot-6453600 · © Manoucher Yektai Estate, image courtesy Christie's | `extreme slow push-in on the thick ridges of paint, light grazes the surface` |
+| 2 | *Still Life D*, 1959 · art/images/yektai/01-still-life-d-1959-moma.jpg · moma.org/collection/works/80102 · The Museum of Modern Art, New York | `slow lateral slide across the bright still life, soft light` |
+| 3 | Yektai painting a canvas laid on the studio floor · art/images/yektai/00-yektai-painting-estate.jpg · yektai.com/biography.php · courtesy Manoucher Yektai Estate | `very slow push-in, soft film grain, no change to the photo` |
+| 4 | *Portrait of Robert Monroe*, 1962, oil on canvas, 116.8 x 137.1 cm · art/images/yektai/02-portrait-of-robert-monroe-1962.jpg · christies.com/en/lot/lot-5935143 · image courtesy Christie's | `slow drift from the flowers to the face, soft light` |
+| 5 | *Untitled (Still Life)*, 1968, vase of flowers and fruit · art/images/yektai/06-untitled-still-life-1968.jpg · onlineonly.christies.com (sale 22443, lot 53) · image courtesy Christie's | `slow tilt up from the fruit bowl to the flowers` |
+| 6 | *Sans titre*, 1961, oil on canvas, 208.9 x 188.6 cm, a seated woman · art/images/yektai/03-sans-titre-1961-paris-2024.jpg · onlineonly.christies.com (sale 23107, lot 286) · image courtesy Christie's | `slow push-in toward the seated figure, nothing else moves` |
+| 7 | *Untitled*, 1964, landscape with trees · art/images/yektai/05-untitled-1964.jpg · christies.com/en/lot/lot-5977090 · image courtesy Christie's | `slow lateral slide across the trees and the yellow band of light` |
+| 8 | *Untitled (Fruit on Table)*, 1963 · art/images/yektai/08-untitled-fruit-on-table-1963.jpg · christies.com/en/lot/lot-5994915 · image courtesy Christie's | `slow pull-back to the full canvas, hold` |
+
+Downloaded: all 8 shots, all large (2,000 to 3,200 px). Spares: *Untitled*, c. 1970 (04), *Landscape*, 1967 (09).
+On-screen (shot 3 only): Manoucher Yektai · 1921–2019
+Music: a slow jazz piano, warm and loose, 1950s New York feel.
+Grade: warm cream whites, keep the bright reds, greens and yellows of the paint.
+
+**Caption:**
+An Iranian painter at the heart of New York's abstract scene.
+Manoucher Yektai (1921–2019) was born in Tehran. In the 1940s he studied in Paris with Amédée Ozenfant and André Lhote, then moved to New York and joined the Art Students League.
+He became part of the early New York School, the circle we now call Abstract Expressionism. His paint is thick and fast: flowers, fruit, landscapes and portraits of friends, half abstract, half real.
+From 1950 to 1953 he was married to the artist Monir Shahroudy Farmanfarmaian (Day 3 of this series).
+He died in New York in November 2019, aged 97. MoMA holds his Still Life D (1959). At Christie's Dubai in 2015, his Portrait of Robert Monroe sold for USD 209,000.
+Day 23 of 30 · Masters of Modern Iranian Art. Tomorrow: Ardeshir Mohasses.
+© Manoucher Yektai Estate · images courtesy MoMA, Christie's and the estate.
+#iranianart #manoucheryektai #abstractexpressionism
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names him):**
+1. Manoucher Yektai was an Iranian painter in the heart of New York's art world.
+2. He was born in Tehran in 1921.
+3. In the 1940s he studied in Paris, then moved to New York.
+4. There he joined the circle of painters we now call the Abstract Expressionists.
+5. He laid on paint so thick that flowers seem to grow out of the canvas.
+6. Flowers, fruit, landscapes, friends: half abstract, half real.
+7. For three years he was married to Monir Farmanfarmaian.
+8. He died in New York in 2019, at ninety-seven. MoMA holds his work.
