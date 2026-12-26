@@ -1029,3 +1029,44 @@ Day 23 of 30 · Masters of Modern Iranian Art. Tomorrow: Ardeshir Mohasses.
 6. Flowers, fruit, landscapes, friends: half abstract, half real.
 7. For three years he was married to Monir Farmanfarmaian.
 8. He died in New York in 2019, at ninety-seven. MoMA holds his work.
+
+### Day 24 · Ardeshir Mohasses (estate: camera and light motion only)
+
+Facts checked 26 Dec 2026: The Met (label text on objects 788148, 788169, 788171, 818351), Wikipedia (sourced to Encyclopaedia Iranica and The New York Times obituary of 20 October 2008), Christie's lot archive.
+Notes: born 9 September 1938 in Rasht, grew up in Lahijan; died 9 October 2008 in New York, buried at Green-Wood Cemetery. His mother was a poet and the head of Rasht's first girls' school. Law and political science degree, University of Tehran, 1962; no formal art training. Drew for Towfiq, the leading satirical journal: The Met says from 1951, aged 13; Wikipedia says while at university. So we say "as a young man" and give no year. From 1972 he drew for Jeune Afrique in Paris, and soon for The New York Times (Iranica). Under pressure from the Shah's security service, he left for New York: The Met says 1976, the NYT says 1977, so we say "in the late 1970s". In later life he had Parkinson's disease and kept working (NYT). Asia Society, New York, 2008: Ardeshir Mohassess: Art and Satire in Iran, catalogue edited by Shirin Neshat (Day 18) and Nicky Nodjoumi (Day 26). The Met holds more than 130 of his drawings (anonymous gift, 2018, including a portfolio of 125 drawings). Cousin of Bahman Mohasses (Day 22). Highest Christie's result found: Untitled, 1972, ink on paper, USD 32,500, Dubai, 18 March 2015. The Met's images of *War and Peace* (1985) and *Central Park* (1988) are only served as small thumbnails, so they are left out.
+
+| Shot | Real image (source · credit) | Motion prompt |
+|---|---|---|
+| 1 | Macro of the head and the chair, *Untitled*, 1972, ink on paper, 70 x 50 cm · art/images/ardeshir-mohassess/06-untitled-1972-ink.jpg · christies.com/en/lot/lot-5875525 · © Estate of Ardeshir Mohasses, image courtesy Christie's | `extreme slow push-in on the drawn face, nothing moves` |
+| 2 | The same drawing, full height | `slow tilt down from the head to the chair, dim light` |
+| 3 | Ardeshir Mohasses, photograph by Kamran Shirdel · art/images/ardeshir-mohassess/00-portrait-ardeshir-mohassess.jpg · commons.wikimedia.org/wiki/File:Ardeshir_Mohasses1.jpg · public domain in Iran (PD-Iran) | `very slow push-in, soft film grain, no change to the face` |
+| 4 | *Tavalodi Digar (Another Birth)*, c. 1985, pen and ink · art/images/ardeshir-mohassess/03-another-birth-c1985-met-788169.jpg · metmuseum.org/art/collection/search/788169 · The Met, Anonymous Gift, 2018 | `slow tilt up from the face at the foot to the woman with roses` |
+| 5 | *Untitled*, c. 1983, graphite, watercolour and crayon with ink · art/images/ardeshir-mohassess/04-untitled-c1983-met-788150.jpg · metmuseum.org/art/collection/search/788150 · The Met, Anonymous Gift, 2018 | `slow lateral slide across the court scene, soft light` |
+| 6 | The same work, detail of the heads and the sword | `slow push-in on the stacked heads, hold` |
+| 7 | *Untitled*, 1992, oil on canvas · art/images/ardeshir-mohassess/07-untitled-1992-oil.jpg · christies.com/en/lot/lot-6230358 · image courtesy Christie's | `slow tilt up from the dark field to the yellow hill` |
+| 8 | *Untitled*, 1994, oil on canvas · art/images/ardeshir-mohassess/08-untitled-1994-oil.jpg · christies.com/en/lot/lot-6230357 · image courtesy Christie's | `slow pull-back to the full landscape, hold` |
+
+Downloaded: all 8 shots. The Met files are 600 px and 1,025 px, and the portrait is 425 px: upscale in Higgsfield, never change the work.
+On-screen (shot 3 only): Ardeshir Mohasses · 1938–2008
+Music: a dry, slow tombak pulse with a thin ney line, a little ironic.
+Grade: ink black on warm paper; let the pinks and yellows of shots 5, 7 and 8 stay bright.
+
+**Caption:**
+He told the truth with a pen.
+Ardeshir Mohasses (1938–2008) was born in Rasht and grew up in Lahijan. His mother was a poet and a school head. He studied law in Tehran and never went to art school.
+As a young man he drew for Towfiq, Iran's leading satirical magazine, and later for Kayhan. From 1972 his drawings ran in Jeune Afrique in Paris and in The New York Times. His satire made him trouble at home, and in the late 1970s he moved to New York for good.
+In New York his drawings took on the flat space of Persian miniatures: courts, kings, heads and swords, drawn with a quick, sharp line.
+In his last years he had Parkinson's disease and still kept drawing. He died in New York in October 2008. That year the Asia Society showed his work in Art and Satire in Iran. Today The Met holds more than a hundred of his drawings. He was the cousin of Bahman Mohasses (Day 22).
+Day 24 of 30 · Masters of Modern Iranian Art. Tomorrow: Farhad Moshiri.
+© Estate of Ardeshir Mohasses · images courtesy The Met and Christie's · portrait: Kamran Shirdel, public domain in Iran.
+#iranianart #ardeshirmohasses #satire
+
+**Voiceover with biography (Shadi records, ~30 s, one line per shot; first line names him):**
+1. Ardeshir Mohasses told the truth with a pen.
+2. He was born in Rasht in 1938, and grew up in Lahijan.
+3. He studied law in Tehran, and never went to art school.
+4. His drawings for Iran's satirical magazines made people laugh, and made the powerful angry.
+5. In the 1970s his work ran in Jeune Afrique and The New York Times.
+6. In the late 1970s he moved to New York, and stayed.
+7. Even with Parkinson's, he kept drawing.
+8. He died in New York in 2008. The Met holds more than a hundred of his drawings.

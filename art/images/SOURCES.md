@@ -261,3 +261,16 @@ The artist's site lists more images through its WordPress media search: parastou
 | yektai/07-untitled-tomato-plant-1959.jpg | Untitled (Tomato Plant), 1959 | https://www.christies.com/en/lot/lot-6453600 | Image courtesy Christie's | downloaded (2554 x 3200) |
 | yektai/08-untitled-fruit-on-table-1963.jpg | Untitled (Fruit on Table), 1963 | https://www.christies.com/en/lot/lot-5994915 | Image courtesy Christie's | downloaded (3200 x 2579) |
 | yektai/09-landscape-1967.jpg | Landscape, 1967 (spare) | https://onlineonly.christies.com/sso?ObjectID=24194.6&LotNumber=6 | Image courtesy Christie's | downloaded (3053 x 3200) |
+
+## Ardeshir Mohasses (1938–2008) · Day 24 · © Estate of Ardeshir Mohasses
+
+| File | Work | Source | Credit | Status |
+|---|---|---|---|---|
+| ardeshir-mohassess/00-portrait-ardeshir-mohassess.jpg | Photograph of the artist | https://commons.wikimedia.org/wiki/File:Ardeshir_Mohasses1.jpg | Photo: Kamran Shirdel, public domain in Iran (PD-Iran) | downloaded (425 x 326) |
+| ardeshir-mohassess/03-another-birth-c1985-met-788169.jpg | Tavalodi Digar (Another Birth), c. 1985 | https://www.metmuseum.org/art/collection/search/788169 | The Met, Anonymous Gift, 2018 | downloaded (493 x 600) |
+| ardeshir-mohassess/04-untitled-c1983-met-788150.jpg | Untitled, c. 1983 | https://www.metmuseum.org/art/collection/search/788150 | The Met, Anonymous Gift, 2018 | downloaded (1025 x 765) |
+| ardeshir-mohassess/06-untitled-1972-ink.jpg | Untitled, 1972, ink on paper, USD 32,500 (Dubai, 18 Mar 2015) | https://www.christies.com/en/lot/lot-5875525 | Image courtesy Christie's | downloaded (2284 x 3200) |
+| ardeshir-mohassess/07-untitled-1992-oil.jpg | Untitled, 1992, oil on canvas | https://www.christies.com/en/lot/lot-6230358 | Image courtesy Christie's | downloaded (2438 x 3200) |
+| ardeshir-mohassess/08-untitled-1994-oil.jpg | Untitled, 1994, oil on canvas | https://www.christies.com/en/lot/lot-6230357 | Image courtesy Christie's | downloaded (3200 x 2677) |
+
+The Met's War and Peace (818351), Central Park (788171) and Untitled 1976 (788155) are only served as 150 px thumbnails, too small to use.
