@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>روتین شب شادی بیوتی</title>
+<meta name="claude:search" content="Persian skincare product launch page for a four-step night routine: foam cleanser, toner, retinal booster and centella cream. Visitors choose a VIP or economy package with prices, move a lamp, pump foam, pat toner drops, squeeze retinal, plan nights, spread cream, then open the shop DM to order. Emerald, turquoise and lime, with real product photos.">
+<meta name="description" content="چهار قدم کوتاه برای آخر شب: شستن، تونر، رتینال، کرم. پکیج VIP و اقتصادی با قیمت.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="آخر شب، نوبت پوست توست | Shadi Beauty">
+<meta property="og:description" content="چهار قدم کوتاه برای آخر شب: شستن، تونر، رتینال، کرم. پکیج VIP و اقتصادی با قیمت.">
+<meta property="og:url" content="https://shadisalimi1976-maker.github.io/shadibeauty-privacy/night-routine/">
+<meta property="og:image" content="https://shadisalimi1976-maker.github.io/shadibeauty-privacy/night-routine/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="night-3.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top" dir="ltr">Shadi Beauty</a>
+  <nav aria-label="قدم‌های روتین">
+    <a href="#cleanse">شستن</a><a href="#tone">تونر</a><a href="#retinal">رتینال</a><a href="#cream">کرم</a>
+  </nav>
+  <div class="sw" role="group" aria-label="پکیج"><button data-p="vip" aria-pressed="true">VIP</button><button data-p="eco" aria-pressed="false">اقتصادی</button></div>
+  <button id="music" aria-pressed="false" aria-label="موسیقی آرام"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.7" fill="currentColor"/><circle cx="16.5" cy="16" r="2.7" fill="currentColor"/></svg><span>موسیقی</span></button>
+  <a class="go" href="#order">سفارش</a>
+</header>
+
+<main>
+<section id="top" class="hero">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="ledge" aria-hidden="true"></div>
+  <div class="words">
+    <h1>آخر شب،<br>نوبت پوست توست</h1>
+    <p>کل روز چربی، گرما و گردوغبار روی صورتت مانده. چهار قدم کوتاه، و بعد خواب.</p>
+    <div class="packs" role="group" aria-label="انتخاب پکیج"><button data-p="vip" aria-pressed="true"><b>پکیج VIP</b><span>۳۶٬۱۰۰٬۰۰۰ تومان</span></button><button data-p="eco" aria-pressed="false"><b>پکیج اقتصادی</b><span>۲۳٬۳۰۰٬۰۰۰ تومان</span></button></div>
+    <a class="btn" href="#cleanse">شروع روتین امشب</a>
+  </div>
+  <div class="shelf" id="shelf"></div>
+  <canvas id="heroFoam" aria-hidden="true"></canvas>
+  <label class="lamp"><input id="lamp" type="range" min="0" max="100" value="22" dir="ltr" aria-label="نور صحنه"></label>
+</section>
+
+<section id="cleanse" class="cleanse">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="ledge" aria-hidden="true"></div>
+  <img class="prod" src="img/cleanser.webp" width="408" height="1500" alt="بطری فوم شستشوی Isov Complex AC Bubble Cleanser" loading="lazy">
+  <canvas id="foam" aria-hidden="true"></canvas>
+  <div class="words">
+    <h2>اول، روز را<br>از صورتت بشور</h2>
+    <p>آن لایه چرب و سنگین آخر روز؟ با کف نرم و دست آرام پاکش کن. پوست را نساب.</p>
+    <div class="play">
+      <button id="pump" class="btn">پمپ بزن</button>
+      <p id="pumpSay" role="status">۲ تا ۳ پمپ برای کل صورت کافی است.</p>
+    </div>
+    <dl>
+      <div><dt>چطور</dt><dd data-f="how">روی پوست خیس، دایره‌ای ماساژ بده و با آب ولرم بشور.</dd></div>
+      <div><dt>در فرمولش</dt><dd data-f="mix">عصاره سنتلا، روغن برگ درخت چای، پانتنول، آلانتوئین</dd></div>
+      <div><dt>محصول</dt><dd data-f="name"></dd></div>
+      <div><dt>قیمت</dt><dd data-f="price"></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="tone" class="tone">
+  <canvas id="drops" aria-hidden="true"></canvas>
+  <div class="words">
+    <h2>بعد، به پوستت<br>آب برسان</h2>
+    <p>پوست تازه‌شسته تشنه است. تونر را نمال؛ با کف دست ضربه‌های آرام بزن تا خودش جذب شود.</p>
+    <div class="play">
+      <button id="pat" class="btn">ضربه بزن</button>
+      <p id="patSay" role="status">یا روی خود قطره‌ها بزن.</p>
+    </div>
+  </div>
+  <img class="prod" src="img/toner.webp" width="368" height="1500" alt="بطری تونر Isov Skin Hydration TC Toner" loading="lazy">
+  <dl>
+    <div><dt>چطور</dt><dd data-f="how">۱ تا ۲ پمپ، صبح و شب، روی پوست تمیز.</dd></div>
+    <div><dt>در فرمولش</dt><dd data-f="mix">نیاسینامید، سدیم هیالورونات، آلانتوئین و کمی سالیسیلیک اسید</dd></div>
+    <div><dt>برای چه پوستی</dt><dd data-f="skin">مخصوصاً پوست چرب، مختلط و مستعد جوش</dd></div>
+    <div><dt>محصول</dt><dd data-f="name"></dd></div>
+    <div><dt>قیمت</dt><dd data-f="price"></dd></div>
+  </dl>
+</section>
+
+<section id="retinal" class="retinal-s">
+  <div class="top">
+    <div class="stage"><canvas id="lime" aria-hidden="true"></canvas><img class="prod" src="img/retinal.webp" width="321" height="1500" alt="تیوب Celimax Retinal Shot Tightening Booster" loading="lazy"></div>
+    <div class="words">
+      <h2>رتینال را آهسته<br>به پوستت معرفی کن</h2>
+      <p>خط‌های ریز را می‌بینی و پوستت دیگر مثل قبل سفت نیست؟ می‌فهمم، ولی عجله نکن. دو هفته اول یک شب در میان، به اندازه ۲ میلی‌متر، فقط جاهایی که لازم داری.</p>
+      <div class="play">
+        <button id="squeeze" class="btn">فشار بده</button>
+        <p id="squeezeSay" role="status">یک فشار کوچک کافی است.</p>
+      </div>
+      <ul class="pct" aria-label="ترکیبات اصلی">
+        <li><b>۰٫۱٪</b>رتینال</li><li><b>۳٪</b><bdi>Matrixyl 3000</bdi></li><li><b>۱٪</b>پانتنول</li><li><b id="limePrice"></b>تومان، ۱۵ میل</li>
+      </ul>
+    </div>
+  </div>
+  <div class="plan">
+    <div class="planhead">
+      <h3>امشب شب چندم توست؟</h3>
+      <button id="calm" aria-pressed="false">پوستم حساس شد</button>
+    </div>
+    <div id="nights" role="group" aria-label="۲۸ شب اول رتینال"></div>
+    <div class="tonight" role="status"><strong id="tnTitle"></strong><span id="tnText"></span></div>
+  </div>
+  <ul class="care">
+    <li><b>فردا صبح ضدآفتاب</b>آخرین قدم صبح، حتی اگر هوا ابری است.</li>
+    <li><b>اول تست کن</b>اگر پوستت حساس است، قبل از صورت روی یک نقطه کوچک امتحانش کن. شاید اولش کمی سوزش حس کنی؛ اگر ادامه داشت یا پوستت قرمز شد، بشورش و دیگر نزن.</li>
+    <li><b>پوست خشک یا حساس</b><span id="sal"></span> کمی سالیسیلیک اسید دارند و کنار رتینال ممکن است پوستت را خشک یا تحریک کنند. آهسته‌تر شروع کن یا از پزشک پوستت بپرس.</li>
+    <li><b>بارداری و شیردهی</b>از رتینال استفاده نکن و با پزشکت مشورت کن.</li>
+  </ul>
+</section>
+
+<section id="cream" class="cream-s">
+  <canvas id="spread" aria-hidden="true"></canvas>
+  <div class="words">
+    <h2>آخرین لایه،<br>بعد چراغ را خاموش کن</h2>
+    <p><span id="lastName">کرم سنتلا</span> قدم آخر است؛ رطوبت را نگه می‌دارد تا پوستت راحت بخوابد.</p>
+    <p class="hint"><span>با انگشت بکش؛ تیوب دنبالت می‌آید</span><button id="again">دوباره پخش کن</button></p>
+    <dl>
+      <div><dt>چطور</dt><dd data-f="how">به اندازه لازم بردار و آرام ماساژ بده تا جذب شود.</dd></div>
+      <div><dt>در فرمولش</dt><dd data-f="mix">سنتلا، پانتنول، نیاسینامید، سدیم هیالورونات و کمی سالیسیلیک اسید</dd></div>
+      <div><dt>محصول</dt><dd data-f="name"></dd></div>
+      <div><dt>قیمت</dt><dd data-f="price"></dd></div>
+    </dl>
+    <div class="alt" hidden><p id="altSay"></p><button id="alt"></button></div>
+  </div>
+  <div class="tube"><img class="prod" src="img/cream.webp" width="433" height="1471" alt="تیوب کرم Isov Centella TC Cream"></div>
+</section>
+
+<section id="order" class="order">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="words">
+    <h2>کدام‌ها را برایت کنار بگذارم؟</h2>
+    <p>پکیجت را انتخاب کن و روی هر محصولی که نمی‌خواهی بزن تا برداشته شود. بعد دکمه سفارش را بزن تا دایرکت من باز شود.</p>
+    <div class="packs" role="group" aria-label="انتخاب پکیج"><button data-p="vip" aria-pressed="true"><b>پکیج VIP</b><span>۳۶٬۱۰۰٬۰۰۰ تومان</span></button><button data-p="eco" aria-pressed="false"><b>پکیج اقتصادی</b><span>۲۳٬۳۰۰٬۰۰۰ تومان</span></button></div>
+  </div>
+  <div id="pick" class="pick" role="group" aria-label="انتخاب محصول"></div>
+  <div class="ledge" aria-hidden="true"></div>
+  <div class="msg">
+    <div><p class="lab">سفارش تو</p><p id="msg"></p><p class="note">قیمت‌ها از فهرست فروشگاه، ۳ دی ۱۴۰۵. قبل از پرداخت، قیمت و موجودی را برایت تأیید می‌کنم.</p></div>
+    <div class="acts">
+      <p class="say">در دایرکت فقط همین را بنویس و بفرست:<b id="word"></b></p>
+      <a id="send" class="btn" href="https://ig.me/m/shadibeautyy">سفارش در دایرکت شادی</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Shadi Beauty</b>، <a href="https://www.instagram.com/shadibeautyy/" target="_blank" rel="noopener"><bdi dir="ltr">@shadibeautyy</bdi></a></p>
+  <p>ترکیبات و روش مصرف از صفحه فروشنده‌ها:
+    <a href="https://lacosmetique.com.au/products/complex-ac-bubble-cleanser-150ml">فوم</a>،
+    <a href="https://www.skin-beauty.com/isov-skin-hydration-tc-toner-200-ml">تونر</a>،
+    <a href="https://sokoglam.com/products/celimax-the-vita-a-retinal-shot-tightening-booster">رتینال</a>،
+    <a href="https://lacosmetique.com.au/products/centella-tc-cream-30ml">کرم</a>،
+    <a href="https://www.skinspecialist.cz/derma-factory-tea-tree-59-cleanser-150ml/">شوینده درخت چای</a>،
+    <a href="https://buybeautykorea.com/products/derma-factory-cica-90-water-essence-150ml">تونر سیکا</a>،
+    <a href="https://buybeautykorea.com/products/derma-factory-cera-panthenol-11-intensive-ampoule-30ml">سرا-پانتنول</a>.
+    درباره بارداری (برگه ژل ایزوترتینوئین، از همان خانواده رتینوئیدها): <a href="https://medicinesinpregnancy.org/leaflets-a-z/isotretinoin-gel"><bdi>Medicines in Pregnancy</bdi></a></p>
+</footer>
+<audio id="calmMusic" src="calm-2.mp3" loop preload="none"></audio>
+<script src="night-3.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سرم EGF NAD مدیکیوب</title>
+<meta name="claude:search" content="Persian product page for the Medicube EGF NAD firming serum. The light strolls by itself, red serum drops rest by the bottle, a dropper drips serum onto the brand's real before photo of neck or smile lines and reveals the two-week after photo, a skin-layer diagram animates, ingredient cards explain NAD, EGF and collagen, and one button opens the shop's Instagram DM to order. Deep wine red with the real bottle photo.">
+<meta name="description" content="سرم سفت‌کننده EGF NAD مدیکیوب: یک قطره روی خط خنده و خط گردن، با عکس‌های قبل و بعدِ تست خود برند.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="سرم EGF NAD مدیکیوب | Shadi Beauty">
+<meta property="og:description" content="سرم سفت‌کننده EGF NAD مدیکیوب: یک قطره روی خط خنده و خط گردن، با عکس‌های قبل و بعدِ تست خود برند.">
+<meta property="og:url" content="https://shadisalimi1976-maker.github.io/shadibeauty-privacy/medicube-nad/">
+<meta property="og:image" content="https://shadisalimi1976-maker.github.io/shadibeauty-privacy/medicube-nad/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="serum.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top" dir="ltr">Shadi Beauty</a>
+  <nav aria-label="بخش‌ها"><a href="#drop">قطره</a><a href="#skin">زیر پوست</a><a href="#what">چی توشه</a><a href="#how">روش مصرف</a></nav>
+  <button id="music" aria-pressed="false" aria-label="موسیقی آرام"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.7" fill="currentColor"/><circle cx="16.5" cy="16" r="2.7" fill="currentColor"/></svg><span>موسیقی</span></button>
+  <a class="go" href="#order">سفارش</a>
+</header>
+
+<main>
+<section id="top" class="hero">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="ledge" aria-hidden="true"></div>
+  <div class="words">
+    <h1>پوستت دیگر مثل<br>قبل سفت نیست؟</h1>
+    <p>خط خنده عمیق‌تر شده، گردن خط افتاده و صورتت خسته دیده می‌شود. شب‌ها دو سه قطره از این سرم قرمز، شروعِ برگشتن است.</p>
+    <a class="btn" href="#drop">ببین یک قطره چه می‌کند</a>
+  </div>
+  <div class="b" id="heroB"><i></i><img src="img/bottle.webp" width="655" height="1500" alt="بطری سرم Medicube EGF NAD Firming Serum"></div>
+  <canvas id="pool" aria-hidden="true"></canvas>
+  <label class="lamp"><input id="lamp" type="range" min="0" max="100" value="26" dir="ltr" aria-label="نور صحنه"></label>
+</section>
+
+<section id="drop" class="drop-s">
+  <div class="words">
+    <h2>یک قطره،<br>جلوی چشمِ خودت</h2>
+    <p>سرم آبکی و قرمزروشن است و سریع جذب می‌شود. این عکس‌های واقعیِ تست دو هفته‌ای خود برند است؛ بچکان و خودت ببین.</p>
+    <div class="pf" role="group" aria-label="انتخاب ناحیه"><button data-p="neck" aria-pressed="true">خط گردن</button><button data-p="smile" aria-pressed="false">خط خنده</button></div>
+    <div class="play">
+      <button id="drip" class="btn">بچکان</button>
+      <p id="dripSay" role="status"></p>
+    </div>
+  </div>
+  <div class="skin">
+    <svg id="pip" viewBox="0 0 60 150"><rect x="22" y="4" width="16" height="26" rx="4" fill="#fff"/><rect x="18" y="30" width="24" height="22" rx="6" fill="#7e1b24"/><path d="M26 52h8l-2.2 58a1.8 1.8 0 0 1-3.6 0z" fill="#efc6c2"/><path id="bead" d="M30 112a6.5 8 0 1 0 .01 0z" fill="#c93744" opacity="0"/></svg>
+    <div class="ba">
+      <img id="ba-b" src="img/neck-b.webp" width="500" height="500" alt="پوست گردن قبل از مصرف، از تست برند">
+      <img id="ba-a" src="img/neck-a.webp" width="500" height="500" alt="همان ناحیه بعد از دو هفته، از تست برند">
+      <span class="tag b">قبل</span><span class="tag a" id="ba-tag">بعد از ۲ هفته</span>
+    </div>
+    <canvas id="splash" aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<section id="skin" class="skin-s">
+  <div class="words">
+    <h2>زیر پوست<br>چه خبر می‌شود؟</h2>
+    <p>قطره روی لایه رویی (اپیدرم) می‌نشیند و جذب می‌شود؛ رطوبت و مواد فرمول پایین می‌روند و بالشتک کلاژنی درم پرتر دیده می‌شود. وقتی آن بالشتک پر باشد، خط‌های سطح هم کم‌عمق‌تر دیده می‌شوند.</p>
+    <p class="tiny">نمای ساده‌شده برای فهم بهتر است، نه تصویر واقعی پوست.</p>
+  </div>
+  <figure class="xs" aria-label="نمای ساده‌شده لایه‌های پوست">
+    <svg viewBox="0 0 600 330" preserveAspectRatio="xMidYMid meet">
+      <rect x="0" y="186" width="600" height="144" fill="#e49e97"/>
+      <rect x="0" y="104" width="600" height="86" fill="#f4cdc5"/>
+      <path class="wr1" d="M0 104 Q90 96 170 104 T320 108 Q345 128 372 108 T600 104 L600 112 Q470 118 372 116 Q345 134 320 116 Q240 112 170 112 Q90 112 0 112 Z" fill="#dca79f"/>
+      <path class="wr2" d="M0 104 Q90 99 170 104 T320 106 Q345 110 372 106 T600 104 L600 112 Q470 116 372 112 Q345 116 320 112 Q240 112 170 112 Q90 112 0 112 Z" fill="#dca79f"/>
+      <g class="coil" style="--d:0s"><path d="M150 302 q22 -16 0 -32 q-22 -16 0 -32 q22 -16 0 -32" fill="none" stroke="#c04a52" stroke-width="11" stroke-linecap="round"/></g>
+      <g class="coil" style="--d:.5s"><path d="M300 302 q22 -16 0 -32 q-22 -16 0 -32 q22 -16 0 -32" fill="none" stroke="#c04a52" stroke-width="11" stroke-linecap="round"/></g>
+      <g class="coil" style="--d:1s"><path d="M450 302 q22 -16 0 -32 q-22 -16 0 -32 q22 -16 0 -32" fill="none" stroke="#c04a52" stroke-width="11" stroke-linecap="round"/></g>
+      <circle class="gota" cx="346" cy="84" r="17" fill="#c93744"/>
+      <g class="sink">
+        <circle cx="346" cy="118" r="5" fill="#c93744"/><circle cx="326" cy="132" r="4" fill="#c93744" style="--d:.5s"/>
+        <circle cx="364" cy="140" r="4.5" fill="#c93744" style="--d:1s"/><circle cx="342" cy="158" r="3.6" fill="#c93744" style="--d:1.5s"/>
+        <circle cx="356" cy="176" r="3" fill="#c93744" style="--d:2s"/>
+      </g>
+      </svg>
+    <b class="lb" style="top:34%">اپیدرم، لایه رویی</b>
+    <b class="lb" style="top:66%">درم، خانه کلاژن</b>
+  </figure>
+</section>
+
+<section id="what" class="what">
+  <h2>سه کاره اصلی فرمول</h2>
+  <p class="lead">این‌ها کارهایی است که خود برند برای هر ماده می‌گوید؛ روی ظاهر پوست، نه معجزه.</p>
+  <div class="ing">
+    <article>
+      <div class="viz nad" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+      <h3>NAD+ <small>۱ ppm</small></h3>
+      <p>مثل باتریِ سلول‌های پوست. به کمتر دیده شدن چروک‌ها و بهتر شدن انعطاف پوست کمک می‌کند.</p>
+    </article>
+    <article>
+      <div class="viz egf" aria-hidden="true"><svg viewBox="0 0 200 90"><path class="torn" d="M10 45 q22 -26 44 0 t44 0 t44 0 t44 0" fill="none"/><path class="heal" d="M10 45 q22 -26 44 0 t44 0 t44 0 t44 0" fill="none"/></svg></div>
+      <h3>EGF <small>۲٫۵ ppm</small></h3>
+      <p>پروتئین پیام‌رسان بازسازی (sh-Oligopeptide-1). به ترمیم ظاهر پوست خسته و پیشگیری از پیر دیده شدنش کمک می‌کند.</p>
+    </article>
+    <article>
+      <div class="viz col" aria-hidden="true"><b></b><b></b><b></b></div>
+      <h3>کلاژن <small>+ هیالورونات</small></h3>
+      <p>بالشتک آب و قوام. رطوبت را نگه می‌دارد تا پوست پُرتر و شاداب‌تر دیده شود.</p>
+    </article>
+  </div>
+  <p class="more">در فرمول نیاسینامید، اکتوئین، گلوتاتیون و چند پپتید دیگر هم هست. تست غیرکومدون‌زا و بدون رنگ مصنوعی، طبق اعلام برند.</p>
+</section>
+
+<section id="test" class="test">
+  <h2>تست دو هفته‌ای خود برند</h2>
+  <p class="lead">مدیکیوب این عددها را از تست کلینیکی سفارشی خودش گزارش کرده؛ نتیجه در هر پوستی فرق دارد.</p>
+  <div class="bars">
+    <div class="row"><span>خط خنده</span><div class="t"><i data-w="58"></i></div><b>۸٫۷٪ کمتر دیده شد</b></div>
+    <div class="row"><span>خط گردن</span><div class="t"><i data-w="36"></i></div><b>۵٫۳۸٪ کمتر دیده شد</b></div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="words">
+    <h2>کِی و چطور؟</h2>
+    <dl>
+      <div><dt>کجای روتین</dt><dd>بعد از تونر، قبل از کرم. صبح و شب.</dd></div>
+      <div><dt>چقدر</dt><dd>۲ تا ۳ قطره برای صورت و گردن؛ با کف دست پخش کن و بگذار جذب شود.</dd></div>
+      <div><dt>صبح‌ها</dt><dd>آخرِ روتین صبح، ضدآفتاب یادت نرود.</dd></div>
+      <div><dt>مراقب باش</dt><dd>روی زخم باز یا پوست ملتهب نزن؛ محصول جدید را اول پشت گوش امتحان کن.</dd></div>
+    </dl>
+  </div>
+  <div class="b tilt"><img src="img/bottle.webp" width="655" height="1500" alt="" loading="lazy"></div>
+</section>
+
+<section id="order" class="order">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="words">
+    <h2>برایت کنار بگذارم؟</h2>
+    <p class="price"><b>۱۰٬۲۰۰٬۰۰۰ تومان</b><span>۳۰ میل، با قطره‌چکان</span></p>
+    <p class="say">در دایرکت فقط همین را بنویس و بفرست:<b id="word">سرم NAD</b></p>
+    <a id="send" class="btn" href="https://ig.me/m/shadibeautyy?ref=medicube-nad">سفارش در دایرکت شادی</a>
+    <p class="note">قیمت از فهرست فروشگاه، ۷ دی ۱۴۰۵. قبل از پرداخت، قیمت و موجودی را برایت تأیید می‌کنم.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Shadi Beauty</b>، <a href="https://www.instagram.com/shadibeautyy/" target="_blank" rel="noopener"><bdi dir="ltr">@shadibeautyy</bdi></a></p>
+  <p>ترکیبات، روش مصرف و نتیجه تست از صفحه رسمی <a href="https://medicube.us/products/egf-nad-firming-serum-1" target="_blank" rel="noopener">مدیکیوب</a>.</p>
+</footer>
+<audio id="calmMusic" src="calm-2.mp3" loop preload="none"></audio>
+<script src="serum.js"></script>
+</body>
+</html>
